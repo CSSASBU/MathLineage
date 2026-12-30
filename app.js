@@ -313,7 +313,7 @@
     return { label: `نسل ${toFa(d)} پایین‌تر`, isAdoptive, kind: descKind };
   }
 
-  const CARDS_PER_PAGE = 50;
+  const CARDS_PER_PAGE = 48;
   const state = {
     query: "",
     normQuery: "",
