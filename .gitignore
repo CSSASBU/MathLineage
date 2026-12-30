@@ -1,0 +1,14 @@
+# Raw input lists with student IDs must never be committed
+*.csv
+!scripts/sample_input.example.csv
+*.xlsx
+*.xlsm
+*.db
+*.sqlite
+*.sqlite3
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

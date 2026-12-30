@@ -1,0 +1,4582 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درخت خانوادگی دانشکده علوم ریاضی · دانشگاه شهید بهشتی</title>
+  <meta name="description" content="درخت خانوادگی «والد و فرزند» دانشجویان کارشناسی دانشکده علوم ریاضی دانشگاه شهید بهشتی">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="انجمن علمی علوم کامپیوتر">
+  <meta property="og:title" content="درخت خانوادگی دانشکده علوم ریاضی · دانشگاه شهید بهشتی">
+  <meta property="og:description" content="اسمتو بزن، خانوادتو پیدا کن">
+  <meta property="og:url" content="https://cssasbu.github.io/MathLineage/">
+  <meta property="og:image" content="https://cssasbu.github.io/MathLineage/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="درخت خانوادگی دانشکده علوم ریاضی · دانشگاه شهید بهشتی">
+  <meta name="twitter:description" content="اسمتو بزن، خانوادتو پیدا کن">
+  <meta name="twitter:image" content="https://cssasbu.github.io/MathLineage/og-preview.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%23152b22'/%3E%3Cpath d='M20 8L12 19.5M20 8L28 19.5M12 19.5L7 31.5M12 19.5L16.5 31.5M28 19.5L23.5 31.5M28 19.5L33 31.5' stroke='%23eaf2f8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='8' r='3.8' fill='%23f5b727' stroke='%23152b22' stroke-width='1.3'/%3E%3Ccircle cx='12' cy='19.5' r='2.9' fill='%231c6648' stroke='%23eaf2f8' stroke-width='1.1'/%3E%3Ccircle cx='28' cy='19.5' r='2.9' fill='%231c6648' stroke='%23eaf2f8' stroke-width='1.1'/%3E%3Ccircle cx='7' cy='31.5' r='2.4' fill='%23c8322b'/%3E%3Ccircle cx='16.5' cy='31.5' r='2.4' fill='%23fbfdff'/%3E%3Ccircle cx='23.5' cy='31.5' r='2.4' fill='%23c8322b'/%3E%3Ccircle cx='33' cy='31.5' r='2.4' fill='%23fbfdff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --canvas: #eaf2f8;
+  --dot-color: #c6d7e6;
+  --surface-soft: #e0ecf4;
+  --surface-doc: #fbfdff;
+  --surface-card: #ffffff;
+  --hover-tint: #fdf6e9;
+
+  --ink: #152b22;
+  --body: #365246;
+  --mute: #577367;
+  --ash: #8fa69d;
+  --hairline: #aec4d4;
+  --hairline-soft: #d3e1ec;
+
+  --primary: #c8322b;
+  --primary-hover: #ad2620;
+  --primary-bevel: #7f1b16;
+  --on-primary: #ffffff;
+  --pine: #1c6648;
+  --gold: #f5b727;
+  --gold-bg: #fef3d6;
+  --gold-fg: #7c4f00;
+  --gold-bd: #e5be5c;
+  --focus-ring: rgba(200, 50, 43, 0.25);
+
+  --c405-bg: #fde8e7; --c405-fg: #991b1b; --c405-bd: #f3b4b0; --c405-dot: #c8322b;
+  --c404-bg: #dcf2e7; --c404-fg: #145338; --c404-bd: #9fd4ba; --c404-dot: #1c6648;
+  --c403-bg: #dceefa; --c403-fg: #144a75; --c403-bd: #a0cceb; --c403-dot: #2478b5;
+  --c402-bg: #ece2f5; --c402-fg: #522378; --c402-bd: #ccb0e4; --c402-dot: #7c44a6;
+  --c401-bg: #fce7f3; --c401-fg: #9d174d; --c401-bd: #f4b6d4; --c401-dot: #db2777;
+  --c400-bg: #ffedd5; --c400-fg: #9a3412; --c400-bd: #f6b984; --c400-dot: #d96426;
+  --c99-bg:  #ece4db; --c99-fg:  #4a3525; --c99-bd:  #c5b19d; --c99-dot:  #6b4e37;
+
+  --ribbon: repeating-linear-gradient(-45deg, #c8322b 0 14px, #1c6648 14px 28px, #f5b727 28px 34px);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --font: "IBM Plex Sans Arabic", "Vazirmatn", Tahoma, Arial, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background-color: var(--canvas);
+  background-image: radial-gradient(var(--dot-color) 1.05px, transparent 1.05px);
+  background-size: 24px 24px;
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Snow & frost */
+.snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 90;
+}
+
+.snow-wrap {
+  position: relative;
+}
+
+.snow-wrap-masthead {
+  margin-top: 8px;
+}
+
+.table-wrap {
+  margin-top: 10px;
+}
+
+.modal-snow-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  margin-top: 8px;
+}
+
+.snow-cap {
+  position: absolute;
+  top: -11px;
+  left: 6px;
+  right: 6px;
+  height: 15px;
+  z-index: 25;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 18' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='sg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='68%25' stop-color='%23f4f9fd'/%3E%3Cstop offset='100%25' stop-color='%23d9eaf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0,18 L0,13 Q10,6 22,9 Q36,2 54,8 Q70,4 88,9 Q106,1 128,8 Q144,5 162,9 Q182,2 204,7 Q222,3 242,9 Q260,1 282,8 Q300,5 320,9 Q338,2 358,8 Q376,4 390,10 Q396,12 400,14 L400,18 Z' fill='url(%23sg)' stroke='%2388adc8' stroke-width='1.2' stroke-linejoin='round'/%3E%3Cpath d='M2,13 Q10,7 22,10 Q36,3 54,9 Q70,5 88,10 Q106,2 128,9 Q144,6 162,10 Q182,3 204,8 Q222,4 242,10 Q260,2 282,9 Q300,6 320,10 Q338,3 358,9 Q376,5 390,11' fill='none' stroke='%23ffffff' stroke-width='1.4' stroke-linecap='round' opacity='0.95'/%3E%3C/svg%3E");
+  transform-origin: bottom center;
+  transform: scaleY(0);
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.4s ease;
+}
+
+.snow-cap-md {
+  top: -9px;
+  height: 12px;
+}
+
+.snow-cap-sm {
+  top: -8px;
+  left: 5px;
+  right: 5px;
+  height: 10px;
+}
+
+body.snow-active .snow-cap {
+  transform: scaleY(1);
+  opacity: 1;
+  transition: transform 5.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+}
+
+.icicles-strip {
+  position: absolute;
+  bottom: -14px;
+  left: 16px;
+  right: 16px;
+  height: 16px;
+  z-index: 18;
+  pointer-events: none;
+  background-repeat: repeat-x;
+  background-size: 160px 16px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 16' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='ic' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='0.96'/%3E%3Cstop offset='55%25' stop-color='%23dff0fb' stop-opacity='0.9'/%3E%3Cstop offset='100%25' stop-color='%23b6d6ec' stop-opacity='0.82'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0,0 L8,0 L4,11 Z M12,0 L21,0 L16.5,15 Z M27,0 L33,0 L30,7 Z M44,0 L53,0 L48.5,13 Z M60,0 L66,0 L63,8 Z M76,0 L86,0 L81,16 Z M94,0 L100,0 L97,9 Z M110,0 L118,0 L114,12 Z M126,0 L132,0 L129,6 Z M142,0 L152,0 L147,14 Z' fill='url(%23ic)' stroke='%2388adc8' stroke-width='0.7' stroke-linejoin='round'/%3E%3C/svg%3E");
+  transform-origin: top center;
+  transform: scaleY(0);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.4s ease;
+}
+
+.icicles-strip-sm {
+  bottom: auto;
+  top: 2px;
+  left: 10px;
+  right: 10px;
+  height: 11px;
+  z-index: 24;
+  background-size: 140px 11px;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 12' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='ic2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='0.95'/%3E%3Cstop offset='100%25' stop-color='%23c3dfef' stop-opacity='0.82'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0,0 L7,0 L3.5,10 Z M11,0 L17,0 L14,6 Z M118,0 L125,0 L121.5,9 Z M129,0 L137,0 L133,11 Z' fill='url(%23ic2)' stroke='%2388adc8' stroke-width='0.65' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 100% 11px;
+}
+
+body.snow-active .icicles-strip {
+  transform: scaleY(1);
+  opacity: 0.92;
+  transition: transform 3.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+}
+
+.header-winter-art {
+  display: flex;
+  align-items: flex-end;
+  flex-shrink: 0;
+  pointer-events: none;
+  margin-bottom: -6px;
+}
+
+.family-card,
+.pagination-bar,
+.footer-colophon {
+  position: relative;
+  margin-top: 6px;
+}
+
+.family-card::before,
+.pagination-bar::before,
+.footer-colophon::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 6px;
+  right: 6px;
+  height: 10px;
+  z-index: 6;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 14' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='sg2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='72%25' stop-color='%23f2f8fc'/%3E%3Cstop offset='100%25' stop-color='%23d8e9f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0,14 L0,10 Q14,3 30,7 Q48,1 68,6 Q88,3 108,7 Q130,1 152,7 Q174,3 196,7 Q216,2 236,7 Q250,5 260,10 L260,14 Z' fill='url(%23sg2)' stroke='%2388adc8' stroke-width='1.1' stroke-linejoin='round'/%3E%3C/svg%3E");
+  transform-origin: bottom center;
+  transform: scaleY(0);
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.4s ease;
+}
+
+body.snow-active .family-card::before,
+body.snow-active .pagination-bar::before,
+body.snow-active .footer-colophon::before {
+  transform: scaleY(1);
+  opacity: 1;
+  transition: transform 5.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+}
+
+.frost-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  background-repeat: no-repeat, no-repeat;
+  background-position: right top, left bottom;
+  background-size: 96px 96px, 96px 96px;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg stroke='%238bb5d4' stroke-linecap='round' fill='none' opacity='0.55'%3E%3Cpath d='M96,0 L56,16 M96,0 L68,28 M96,0 L80,44 M78,7 L70,15 M72,18 L60,18 M84,22 L76,30 M88,12 L84,20' stroke-width='1.1'/%3E%3Cpath d='M96,0 L42,6 M96,0 L90,54 M66,3 L62,10 M93,30 L85,34' stroke-width='0.75' opacity='0.7'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.9'%3E%3Ccircle cx='82' cy='10' r='1.5'/%3E%3Ccircle cx='68' cy='16' r='1'/%3E%3Ccircle cx='88' cy='26' r='1.3'/%3E%3Ccircle cx='74' cy='28' r='0.9'/%3E%3Ccircle cx='91' cy='14' r='1.1'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg stroke='%238bb5d4' stroke-linecap='round' fill='none' opacity='0.55'%3E%3Cpath d='M0,96 L40,80 M0,96 L28,68 M0,96 L16,52 M18,89 L26,81 M24,78 L36,78 M12,74 L20,66 M8,84 L12,76' stroke-width='1.1'/%3E%3Cpath d='M0,96 L54,90 M0,96 L6,42 M30,93 L34,86 M3,66 L11,62' stroke-width='0.75' opacity='0.7'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.9'%3E%3Ccircle cx='14' cy='86' r='1.5'/%3E%3Ccircle cx='28' cy='80' r='1'/%3E%3Ccircle cx='8' cy='70' r='1.3'/%3E%3Ccircle cx='22' cy='68' r='0.9'/%3E%3Ccircle cx='5' cy='82' r='1.1'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.frost-overlay-sm {
+  border-radius: var(--radius-md);
+  background-size: 54px 44px, 54px 44px;
+}
+
+body.snow-active .frost-overlay {
+  opacity: 0.78;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow-cap,
+  .family-card::before,
+  .pagination-bar::before,
+  .footer-colophon::before,
+  .frost-overlay {
+    transition: none !important;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding-inline: 20px;
+}
+
+/* Header & controls */
+.site-header {
+  padding-block: 22px 14px;
+}
+
+.masthead-card {
+  position: relative;
+  background: var(--surface-doc);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: 4px 4px 0 var(--hairline);
+  overflow: hidden;
+}
+
+.masthead-card::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 5px;
+  background: var(--ribbon);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 22px 16px;
+}
+
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-emblem {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1.5px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.tree-star-trigger {
+  cursor: pointer;
+  outline: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 180ms ease, filter 180ms ease;
+}
+
+.tree-star-trigger:hover,
+.tree-star-trigger:focus-visible {
+  transform: scale(1.16) rotate(12deg);
+  filter: drop-shadow(0 0 3.5px rgba(245, 183, 39, 0.85));
+}
+
+.tree-star-trigger.is-sparkling {
+  animation: starPop 620ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes starPop {
+  0%   { transform: scale(1) rotate(0deg); }
+  35%  { transform: scale(1.38) rotate(36deg); filter: drop-shadow(0 0 6px rgba(245, 183, 39, 0.95)); }
+  70%  { transform: scale(0.95) rotate(-8deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.2vw, 1.62rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.subtitle {
+  margin: 3px 0 0;
+  font-size: 0.9rem;
+  color: var(--mute);
+  font-weight: 500;
+}
+
+.stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  background: var(--surface-soft);
+  border-top: 1.5px solid var(--hairline);
+}
+
+.stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  font-size: 0.84rem;
+  color: var(--body);
+  font-weight: 500;
+  border-inline-end: 1px solid var(--hairline);
+}
+
+.stat-item:last-child {
+  border-inline-end: none;
+}
+
+.stat-item strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-family: var(--font);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--ink);
+  cursor: pointer;
+  transition: background-color 140ms ease, transform 90ms ease, box-shadow 90ms ease;
+  white-space: nowrap;
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--ink);
+  box-shadow: 0 3px 0 var(--primary-bevel);
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--primary-bevel);
+}
+
+.btn-secondary {
+  background: var(--surface-soft);
+  color: var(--ink);
+  border-color: var(--hairline);
+  box-shadow: 0 2px 0 var(--hairline);
+}
+
+.btn-secondary:hover {
+  background: var(--surface-card);
+  border-color: var(--ink);
+}
+
+.btn-secondary:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 var(--hairline);
+}
+
+.controls-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(234, 242, 248, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1.5px solid var(--hairline);
+  padding-block: 16px 11px;
+}
+
+.controls-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.search-wrapper {
+  position: relative;
+  flex: 1 1 280px;
+  max-width: 520px;
+  margin-top: 2px;
+}
+
+.search-icon {
+  position: absolute;
+  inset-inline-start: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--mute);
+  display: flex;
+  pointer-events: none;
+}
+
+#search-input {
+  width: 100%;
+  font-family: var(--font);
+  font-size: 0.93rem;
+  font-weight: 500;
+  padding: 9px 40px 9px 38px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--hairline);
+  background: var(--surface-card);
+  color: var(--ink);
+  box-shadow: 0 2px 0 var(--hairline-soft);
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+#search-input::placeholder {
+  color: var(--ash);
+}
+
+#search-input:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.search-clear {
+  position: absolute;
+  inset-inline-end: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--hairline);
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.search-clear:hover {
+  background: var(--hairline-soft);
+  border-color: var(--ink);
+}
+
+.search-clear[hidden] {
+  display: none;
+}
+
+.suggestions-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  inset-inline: 0;
+  background: var(--surface-doc);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: 4px 4px 0 var(--hairline);
+  max-height: 310px;
+  overflow-y: auto;
+  z-index: 60;
+  padding: 6px;
+}
+
+.suggestion-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 11px;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-family: var(--font);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: right;
+}
+
+.suggestion-item:hover,
+.suggestion-item.is-active {
+  background: var(--hover-tint);
+  border-color: var(--gold-bd);
+}
+
+.suggestion-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  font-size: 0.78rem;
+  color: var(--mute);
+}
+
+.suggestion-empty {
+  padding: 12px;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--mute);
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: auto;
+  flex-wrap: wrap;
+}
+
+.snow-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--hairline);
+  background: var(--surface-soft);
+  color: var(--mute);
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  white-space: nowrap;
+}
+
+.snow-toggle-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.snow-toggle-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.snow-toggle-btn.is-active {
+  background: var(--pine);
+  color: #ffffff;
+  border-color: var(--ink);
+  font-weight: 700;
+}
+
+.music-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--hairline);
+  background: var(--surface-soft);
+  color: var(--mute);
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  white-space: nowrap;
+}
+
+.music-toggle-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.music-toggle-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.music-toggle-btn.is-active {
+  background: #26428b;
+  color: #ffffff;
+  border-color: var(--ink);
+  font-weight: 700;
+}
+
+.music-toggle-btn .music-icon {
+  display: inline-block;
+  line-height: 1;
+}
+
+.music-toggle-btn.is-active .music-icon {
+  animation: musicBob 1.6s ease-in-out infinite;
+}
+
+@keyframes musicBob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-1.5px) rotate(-8deg); }
+}
+
+.view-toggle {
+  display: inline-flex;
+  background: var(--surface-soft);
+  border: 1.5px solid var(--hairline);
+  border-radius: var(--radius-md);
+  padding: 2px;
+  gap: 2px;
+}
+
+.toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1.5px solid transparent;
+  background: transparent;
+  color: var(--body);
+  font-family: var(--font);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.toggle-btn:hover {
+  color: var(--ink);
+}
+
+.toggle-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.toggle-btn.is-active {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--ink);
+  font-weight: 700;
+}
+
+.main-content {
+  flex: 1;
+  padding-block: 16px 32px;
+}
+
+.print-header {
+  display: none;
+}
+
+.helper-hint {
+  margin: 0 0 12px;
+  font-size: 0.84rem;
+  color: var(--mute);
+  font-weight: 500;
+}
+
+.cohort-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.cohort-405 { background: var(--c405-bg); color: var(--c405-fg); border-color: var(--c405-bd); }
+.cohort-404 { background: var(--c404-bg); color: var(--c404-fg); border-color: var(--c404-bd); }
+.cohort-403 { background: var(--c403-bg); color: var(--c403-fg); border-color: var(--c403-bd); }
+.cohort-402 { background: var(--c402-bg); color: var(--c402-fg); border-color: var(--c402-bd); }
+.cohort-401 { background: var(--c401-bg); color: var(--c401-fg); border-color: var(--c401-bd); }
+.cohort-400 { background: var(--c400-bg); color: var(--c400-fg); border-color: var(--c400-bd); }
+.cohort-99  { background: var(--c99-bg);  color: var(--c99-fg);  border-color: var(--c99-bd);  }
+.cohort-default { background: var(--surface-soft); color: var(--body); border-color: var(--hairline); }
+
+/* Table & cards */
+.table-section {
+  background: var(--surface-card);
+  border: 1.5px solid var(--hairline);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 0 var(--hairline-soft);
+  overflow: hidden;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  max-height: calc(100vh - 210px);
+  overflow-y: auto;
+}
+
+.lineage-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 820px;
+}
+
+.lineage-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 11px 10px;
+  border-bottom: 2px solid var(--ink);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.lineage-table thead th.col-row {
+  width: 108px;
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 20;
+  background: #d3e1ec;
+  border-inline-end: 1px solid var(--hairline);
+}
+
+.th-inner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.th-count {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--mute);
+}
+
+.lineage-table tbody td {
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--hairline-soft);
+  vertical-align: middle;
+  text-align: center;
+  font-size: 0.86rem;
+}
+
+.lineage-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.lineage-table tbody tr:nth-child(even) td {
+  background: var(--surface-doc);
+}
+
+.lineage-table tbody tr:hover td {
+  background: var(--hover-tint);
+}
+
+.lineage-table tbody td.col-row {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 5;
+  background: var(--surface-soft);
+  font-size: 0.81rem;
+  font-weight: 700;
+  color: var(--ink);
+  border-inline-end: 1px solid var(--hairline);
+  white-space: nowrap;
+}
+
+.lineage-table tbody td.col-row.is-house-match {
+  background: #fde68a !important;
+  color: var(--ink);
+}
+
+.lineage-table tbody tr:nth-child(even) td.col-row {
+  background: #e5eff6;
+}
+
+.lineage-table tbody tr:hover td.col-row {
+  background: #f5ebd2;
+  color: var(--ink);
+}
+
+.cell-empty {
+  color: var(--ash);
+  font-size: 0.85rem;
+  user-select: none;
+}
+
+.member-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: stretch;
+}
+
+.member-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  font-family: var(--font);
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  line-height: 1.4;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+  text-align: center;
+}
+
+.member-btn:hover {
+  background: var(--gold-bg);
+  color: var(--ink);
+  border-color: var(--gold-bd);
+}
+
+.member-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.member-btn.is-match {
+  background: #fde68a;
+  color: var(--ink);
+  border-color: #d97706;
+  font-weight: 700;
+}
+
+.member-divider {
+  display: block;
+  width: 48%;
+  height: 1px;
+  margin: 1px auto;
+  background: var(--hairline-soft);
+}
+
+@keyframes flashRow {
+  0%   { background-color: #fde68a; }
+  45%  { background-color: #fef3d6; }
+  100% { background-color: transparent; }
+}
+
+.lineage-table tbody tr.is-highlighted td,
+.family-card.is-highlighted {
+  animation: flashRow 1.8s ease-out;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+  gap: 14px;
+}
+
+.family-card {
+  background: var(--surface-doc);
+  border: 1.5px solid var(--hairline);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  box-shadow: 0 3px 0 var(--hairline-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.family-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1.5px solid var(--hairline-soft);
+}
+
+.card-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.card-gen-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.card-gen-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  flex: 1;
+}
+
+.card-gen-names .member-btn {
+  text-align: right;
+  padding: 2px 8px;
+  background: var(--surface-card);
+  border-color: var(--hairline-soft);
+  font-size: 0.84rem;
+}
+
+.card-gen-names .member-btn:hover {
+  background: var(--gold-bg);
+  border-color: var(--gold-bd);
+}
+
+.card-gen-names .member-btn.is-match {
+  background: #fde68a;
+  border-color: #d97706;
+  color: var(--ink);
+}
+
+.family-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: #26428b;
+  background: #e2eafc;
+  border: 1px solid #abc4ff;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.gen-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--body);
+  background: var(--surface-soft);
+  border: 1px solid var(--hairline);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.empty-state {
+  text-align: center;
+  background: var(--surface-doc);
+  border: 1.5px dashed var(--hairline);
+  border-radius: var(--radius-md);
+  padding: 52px 20px;
+}
+
+.empty-icon {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1.5px solid var(--hairline);
+  color: var(--mute);
+  display: grid;
+  place-items: center;
+}
+
+.empty-state h3 {
+  margin: 0 0 6px;
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+.empty-state p {
+  margin: 0 0 18px;
+  color: var(--mute);
+  font-size: 0.9rem;
+}
+
+.pagination-bar {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--surface-doc);
+  border: 1.5px solid var(--hairline);
+  border-radius: var(--radius-md);
+  box-shadow: 0 3px 0 var(--hairline-soft);
+}
+
+.pagination-bar[hidden] {
+  display: none;
+}
+
+.pagination-info {
+  font-size: 0.84rem;
+  color: var(--body);
+  font-weight: 500;
+}
+
+.pagination-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  appearance: none;
+  font-family: var(--font);
+  font-size: 0.84rem;
+  font-weight: 600;
+  min-width: 36px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--hairline);
+  background: var(--surface-soft);
+  color: var(--ink);
+  box-shadow: 0 2px 0 var(--hairline);
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, transform 90ms ease;
+}
+
+.page-btn:hover:not(:disabled) {
+  background: var(--surface-card);
+  border-color: var(--ink);
+}
+
+.page-btn:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 var(--hairline);
+}
+
+.page-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.page-btn.is-active {
+  background: var(--primary);
+  border-color: var(--ink);
+  color: var(--on-primary);
+  font-weight: 700;
+  box-shadow: 0 2px 0 var(--primary-bevel);
+}
+
+.page-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.site-footer {
+  padding-block: 16px 26px;
+}
+
+.footer-colophon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 8px;
+  padding: 11px 18px;
+  background: var(--surface-doc);
+  border: 1.5px solid var(--hairline);
+  border-radius: var(--radius-md);
+  box-shadow: 0 3px 0 var(--hairline-soft);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.footer-mark {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  border: 1.25px solid var(--ink);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.footer-label {
+  color: var(--mute);
+  font-weight: 500;
+}
+
+.footer-org {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px dashed var(--hairline);
+  transition: color 120ms ease, border-color 120ms ease;
+}
+
+.footer-org:hover {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.footer-org:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--focus-ring);
+  border-radius: 3px;
+}
+
+.footer-sep {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.footer-uni {
+  color: var(--body);
+  font-weight: 500;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(21, 43, 34, 0.56);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  background: var(--surface-doc);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: 6px 6px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: modalIn 140ms ease-out;
+}
+
+.modal-dialog::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 5px;
+  background: var(--ribbon);
+  flex-shrink: 0;
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px 14px;
+  background: var(--surface-soft);
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.modal-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.modal-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.modal-subtitle {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: var(--body);
+}
+
+.icon-close-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--ink);
+  background: var(--surface-card);
+  color: var(--ink);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 0 var(--hairline);
+}
+
+.icon-close-btn:hover {
+  background: var(--hover-tint);
+}
+
+.modal-bio-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 20px;
+  background: #edf5fb;
+  border-bottom: 1px solid var(--hairline);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--body);
+}
+
+.modal-bio-bar[hidden] {
+  display: none;
+}
+
+.modal-bio-text {
+  min-width: 0;
+}
+
+.modal-bio-label {
+  color: var(--mute);
+  font-weight: 600;
+  margin-inline-end: 4px;
+}
+
+.modal-bio-name {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.modal-bio-sep {
+  color: var(--ash);
+  margin-inline: 4px;
+}
+
+.modal-bio-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  border: 1px solid var(--hairline);
+  color: #26428b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 120ms ease, background-color 120ms ease, color 120ms ease;
+}
+
+.modal-bio-link:hover {
+  background: #e2eafc;
+  border-color: #26428b;
+  color: #1b326c;
+}
+
+.modal-bio-link:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.modal-body {
+  padding: 18px 20px;
+  overflow-y: auto;
+  background: var(--surface-doc);
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  bottom: 14px;
+  inset-inline-start: 11px;
+  width: 2px;
+  background: var(--hairline);
+}
+
+.timeline-item {
+  position: relative;
+  padding-inline-start: 34px;
+  padding-bottom: 13px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-node {
+  position: absolute;
+  inset-inline-start: 5px;
+  top: 13px;
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--ink);
+}
+
+.timeline-item.is-selected .timeline-node {
+  width: 16px;
+  height: 16px;
+  inset-inline-start: 4px;
+  top: 12px;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.timeline-card {
+  border: 1.5px solid var(--hairline);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  background: var(--surface-card);
+}
+
+.timeline-item.is-selected .timeline-card {
+  background: var(--hover-tint);
+  border-color: var(--ink);
+}
+
+.timeline-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+
+.timeline-names {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.timeline-member {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  font-family: var(--font);
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--surface-doc);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-sm);
+  padding: 7px 11px;
+  cursor: pointer;
+  text-align: right;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.timeline-member:hover {
+  border-color: var(--ink);
+  background: var(--hover-tint);
+}
+
+.timeline-member.is-current {
+  background: #fffdf7;
+  color: var(--ink);
+  border: 1.5px solid var(--gold-bd);
+  box-shadow: none;
+  font-weight: 700;
+}
+
+.timeline-member.is-current:hover {
+  background: #ffffff;
+  border-color: var(--ink);
+}
+
+.role-chip {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  color: var(--body);
+  border: 1px solid var(--hairline);
+  white-space: nowrap;
+}
+
+.role-chip.cohort-405 { background: var(--c405-bg); color: var(--c405-fg); border-color: var(--c405-bd); }
+.role-chip.cohort-404 { background: var(--c404-bg); color: var(--c404-fg); border-color: var(--c404-bd); }
+.role-chip.cohort-403 { background: var(--c403-bg); color: var(--c403-fg); border-color: var(--c403-bd); }
+.role-chip.cohort-402 { background: var(--c402-bg); color: var(--c402-fg); border-color: var(--c402-bd); }
+.role-chip.cohort-401 { background: var(--c401-bg); color: var(--c401-fg); border-color: var(--c401-bd); }
+.role-chip.cohort-400 { background: var(--c400-bg); color: var(--c400-fg); border-color: var(--c400-bd); }
+.role-chip.cohort-99  { background: var(--c99-bg);  color: var(--c99-fg);  border-color: var(--c99-bd); }
+.role-chip.cohort-default { background: var(--surface-soft); color: var(--body); border-color: var(--hairline); }
+
+.role-chip.is-adoptive {
+  background: var(--gold-bg);
+  color: var(--gold-fg);
+  border-color: var(--gold-bd);
+}
+
+.timeline-member.is-current .role-chip {
+  background: var(--gold);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.modal-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px 18px;
+  background: var(--surface-soft);
+  border-top: 1.5px solid var(--hairline);
+  flex-wrap: wrap;
+}
+
+.modal-footer .btn {
+  flex: 1 1 110px;
+}
+
+.modal-footer .btn-primary {
+  flex: 1.5 1 180px;
+}
+
+.sunrise-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  cursor: pointer;
+}
+
+.sunrise-curtain[hidden] {
+  display: none;
+}
+
+.sunrise-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: transform 780ms cubic-bezier(0.22, 1, 0.36, 1), opacity 420ms ease;
+  will-change: transform, opacity;
+}
+
+.sunrise-curtain.is-open .sunrise-stage {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sunrise-curtain.is-leaving .sunrise-stage {
+  opacity: 0;
+  transform: translateY(100%);
+  transition: transform 620ms cubic-bezier(0.4, 0, 0.2, 1), opacity 460ms ease;
+}
+
+.sunrise-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.toast {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+  background: var(--ink);
+  color: var(--surface-doc);
+  border: 1.5px solid var(--gold);
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: var(--radius-sm);
+  box-shadow: 3px 3px 0 rgba(21, 43, 34, 0.35);
+}
+
+.toast[hidden] {
+  display: none;
+}
+
+.toast.is-festive {
+  background: linear-gradient(135deg, #152b22 0%, #1c4e39 100%);
+  border-color: var(--gold);
+  color: #fbfdff;
+  box-shadow: 0 4px 16px rgba(21, 43, 34, 0.28), 3px 3px 0 rgba(245, 183, 39, 0.45);
+  max-width: calc(100vw - 28px);
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .container {
+    padding-inline: 14px;
+  }
+
+  .site-header {
+    padding-block: 14px 12px;
+  }
+
+  .header-inner {
+    padding: 15px 16px 13px;
+  }
+
+  .brand-emblem {
+    width: 42px;
+    height: 42px;
+  }
+
+  .stat-item {
+    padding: 7px 12px;
+    font-size: 0.8rem;
+  }
+
+  .toolbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search-wrapper {
+    max-width: none;
+    flex-basis: 100%;
+  }
+
+  .table-scroll {
+    max-height: none;
+  }
+
+  .modal-dialog {
+    max-height: 92vh;
+  }
+
+  .modal-header, .modal-body, .modal-footer {
+    padding-inline: 15px;
+  }
+
+  .modal-bio-bar {
+    padding-inline: 15px;
+    flex-wrap: wrap;
+  }
+
+  .header-winter-art svg {
+    width: 108px;
+    height: 49px;
+  }
+}
+
+@media (max-width: 620px) {
+  .header-winter-art {
+    display: none;
+  }
+}
+
+/* Print */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #000000;
+    font-size: 8.5pt;
+    line-height: 1.35;
+  }
+
+  .no-print,
+  .snow-canvas,
+  .snow-cap,
+  .icicles-strip,
+  .header-winter-art,
+  .frost-overlay,
+  .sunrise-curtain,
+  .site-header,
+  .controls-bar,
+  .site-footer,
+  .helper-hint,
+  .cards-section,
+  .empty-state,
+  .modal-backdrop,
+  .toast {
+    display: none !important;
+  }
+
+  .family-card::before,
+  .pagination-bar::before,
+  .footer-colophon::before {
+    display: none !important;
+  }
+
+  .container {
+    max-width: none;
+    padding: 0;
+  }
+
+  .main-content {
+    padding: 0;
+  }
+
+  .print-header {
+    display: flex !important;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 1.5pt solid #152b22;
+  }
+
+  .print-header h2 {
+    margin: 0;
+    font-size: 13pt;
+    color: #152b22;
+  }
+
+  .print-header p {
+    margin: 0;
+    font-size: 8.5pt;
+    color: #365246;
+  }
+
+  .table-section {
+    display: block !important;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  .table-scroll {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .lineage-table {
+    min-width: 0;
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+  .lineage-table thead {
+    display: table-header-group;
+  }
+
+  .lineage-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .lineage-table thead th,
+  .lineage-table tbody td {
+    position: static !important;
+    border: 0.6pt solid #8fa69d;
+    padding: 3.5pt 4pt;
+    font-size: 7.5pt;
+    background: transparent !important;
+    color: #152b22;
+  }
+
+  .lineage-table thead th {
+    background: #e0ecf4 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-weight: 700;
+  }
+
+  .lineage-table thead th.col-row,
+  .lineage-table tbody td.col-row {
+    width: 54pt;
+    white-space: nowrap;
+  }
+
+  .member-btn {
+    padding: 1pt 0;
+    font-size: 7.3pt;
+    border: none !important;
+    background: transparent !important;
+    color: #152b22 !important;
+  }
+
+  .member-stack {
+    gap: 1.5pt;
+  }
+
+  .member-divider {
+    width: 60%;
+    height: 0.5pt;
+    margin: 1pt auto;
+    background: #aec4d4;
+  }
+}
+
+</style>
+</head>
+<body>
+  <canvas id="snow-canvas" class="snow-canvas no-print" aria-hidden="true"></canvas>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container">
+        <div class="snow-wrap snow-wrap-masthead">
+          <span class="snow-cap" aria-hidden="true"></span>
+          <span class="icicles-strip" aria-hidden="true"></span>
+          <div class="masthead-card">
+            <span class="frost-overlay" aria-hidden="true"></span>
+            <div class="header-inner">
+              <div class="brand-block">
+                <div class="brand-emblem">
+                  <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                    <path d="M20 8L12 19.5M20 8L28 19.5M12 19.5L7 31.5M12 19.5L16.5 31.5M28 19.5L23.5 31.5M28 19.5L33 31.5" stroke="#152b22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+                    <g id="tree-star-trigger" class="tree-star-trigger" role="button" tabindex="0" aria-label="ستاره سال نو">
+                      <title>✨</title>
+                      <circle cx="20" cy="8.2" r="8.5" fill="transparent"/>
+                      <polygon points="20,2.8 21.6,6.1 25.2,6.6 22.6,9.1 23.2,12.7 20,11 16.8,12.7 17.4,9.1 14.8,6.6 18.4,6.1" fill="#f5b727" stroke="#152b22" stroke-width="1.35" stroke-linejoin="round"/>
+                    </g>
+                    <circle cx="12" cy="19.5" r="2.9" fill="#1c6648" stroke="#152b22" stroke-width="1.8" aria-hidden="true"/>
+                    <circle cx="28" cy="19.5" r="2.9" fill="#1c6648" stroke="#152b22" stroke-width="1.8" aria-hidden="true"/>
+                    <circle cx="7" cy="31.5" r="2.4" fill="#c8322b" stroke="#152b22" stroke-width="1.7" aria-hidden="true"/>
+                    <circle cx="16.5" cy="31.5" r="2.4" fill="#fbfdff" stroke="#152b22" stroke-width="1.7" aria-hidden="true"/>
+                    <circle cx="23.5" cy="31.5" r="2.4" fill="#c8322b" stroke="#152b22" stroke-width="1.7" aria-hidden="true"/>
+                    <circle cx="33" cy="31.5" r="2.4" fill="#fbfdff" stroke="#152b22" stroke-width="1.7" aria-hidden="true"/>
+                  </svg>
+                </div>
+                <div class="brand-text">
+                  <h1 id="page-title">درخت خانوادگی دانشکده علوم ریاضی</h1>
+                  <p id="page-subtitle" class="subtitle">دانشگاه شهید بهشتی · دوره کارشناسی</p>
+                </div>
+              </div>
+
+              <div class="header-winter-art" aria-hidden="true">
+                <svg viewBox="0 0 144 64" width="128" height="58" fill="none">
+                  <path d="M6 61 Q34 54 68 58 Q106 53 138 61 Z" fill="#e0ecf4" stroke="#88adc8" stroke-width="1.1"/>
+                  <rect x="108" y="42" width="20" height="16" rx="2.5" fill="#c8322b" stroke="#152b22" stroke-width="1.5"/>
+                  <rect x="106" y="38" width="24" height="5" rx="1.5" fill="#e0463f" stroke="#152b22" stroke-width="1.4"/>
+                  <rect x="115.5" y="38" width="5" height="20" fill="#f5b727" stroke="#152b22" stroke-width="1.1"/>
+                  <path d="M118 38 C113 31 109 35 114 38 M118 38 C123 31 127 35 122 38" fill="#f5b727" stroke="#152b22" stroke-width="1.2" stroke-linejoin="round"/>
+                  <g transform="translate(22, 16) rotate(-14)">
+                    <path d="M8 42 L8 13 C8 6 18 6 18 13" stroke="#152b22" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M8 42 L8 13 C8 6 18 6 18 13" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M5.5 34 L10.5 30 M5.5 26 L10.5 22 M5.5 18 L10.5 14 M9.5 9.5 L15 11 M16 11.5 L19.5 14.5" stroke="#c8322b" stroke-width="2.3" stroke-linecap="round"/>
+                  </g>
+                  <g transform="translate(36, 48)">
+                    <path d="M0 7 C-6 2 -11 5 -11 10 C-6 10 -2 10 0 7 Z" fill="#1c6648" stroke="#152b22" stroke-width="1.2"/>
+                    <path d="M2 7 C8 2 13 5 13 10 C8 10 4 10 2 7 Z" fill="#1c6648" stroke="#152b22" stroke-width="1.2"/>
+                    <circle cx="-1" cy="7" r="2.3" fill="#c8322b" stroke="#152b22" stroke-width="1"/>
+                    <circle cx="3" cy="7.4" r="2.3" fill="#c8322b" stroke="#152b22" stroke-width="1"/>
+                    <circle cx="1" cy="4.4" r="2.2" fill="#e0463f" stroke="#152b22" stroke-width="1"/>
+                  </g>
+                  <path d="M62 35 L49 27 M52 29 L49 22 M84 35 L97 26 M94 28 L98 22" stroke="#6b4e37" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="73" cy="47" r="13.5" fill="#ffffff" stroke="#152b22" stroke-width="1.6"/>
+                  <circle cx="73" cy="44" r="1.5" fill="#152b22"/>
+                  <circle cx="73" cy="50" r="1.5" fill="#152b22"/>
+                  <circle cx="73" cy="31" r="10.2" fill="#ffffff" stroke="#152b22" stroke-width="1.6"/>
+                  <path d="M63.5 24 Q73 28.5 82.5 24 L82 28.5 Q73 32.5 64 28.5 Z" fill="#c8322b" stroke="#152b22" stroke-width="1.3" stroke-linejoin="round"/>
+                  <path d="M77 28 L80 39 L74.5 38 L73 28 Z" fill="#c8322b" stroke="#152b22" stroke-width="1.25" stroke-linejoin="round"/>
+                  <path d="M74.5 36.2 L79.5 36.8" stroke="#f5b727" stroke-width="1.5"/>
+                  <circle cx="73" cy="18.5" r="7.8" fill="#ffffff" stroke="#152b22" stroke-width="1.6"/>
+                  <circle cx="70.2" cy="16.8" r="1.15" fill="#152b22"/>
+                  <circle cx="75.8" cy="16.8" r="1.15" fill="#152b22"/>
+                  <circle cx="70.4" cy="21.4" r="0.7" fill="#152b22"/>
+                  <circle cx="72.4" cy="22.4" r="0.7" fill="#152b22"/>
+                  <circle cx="74.6" cy="22.1" r="0.7" fill="#152b22"/>
+                  <polygon points="73,18.4 81.5,19.9 73,20.9" fill="#d96426" stroke="#152b22" stroke-width="0.9" stroke-linejoin="round"/>
+                  <rect x="63" y="10.8" width="20" height="3" rx="1.2" fill="#152b22"/>
+                  <rect x="66.5" y="2.5" width="13" height="9" rx="1.5" fill="#152b22"/>
+                  <rect x="66.5" y="8.2" width="13" height="2.4" fill="#c8322b"/>
+                  <path d="M102 14 L103 17 L106 18 L103 19 L102 22 L101 19 L98 18 L101 17 Z" fill="#f5b727"/>
+                  <path d="M46 11 L46.7 13.3 L49 14 L46.7 14.7 L46 17 L45.3 14.7 L43 14 L45.3 13.3 Z" fill="#f5b727"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="stats-row" id="stats-row" aria-label="خلاصه"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="controls-bar no-print" id="controls-bar">
+      <div class="container controls-inner">
+        <div class="search-wrapper">
+          <span class="snow-cap snow-cap-sm" aria-hidden="true"></span>
+          <span class="frost-overlay frost-overlay-sm" aria-hidden="true"></span>
+          <label for="search-input" class="sr-only">جستجوی نام و نام خانوادگی</label>
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"/>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+            </svg>
+          </span>
+          <input
+            id="search-input"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="جستجوی نام دانشجو یا خاندان..."
+            aria-controls="search-suggestions"
+            aria-expanded="false"
+          >
+          <button id="search-clear" class="search-clear" type="button" hidden aria-label="پاک کردن جستجو">×</button>
+          <div id="search-suggestions" class="suggestions-dropdown" role="listbox" hidden></div>
+        </div>
+
+        <div class="toolbar-right">
+          <button id="music-toggle-btn" class="music-toggle-btn" type="button" aria-pressed="false" title="پخش یا قطع موزیک زمستونی">
+            <span class="music-icon" aria-hidden="true">♫</span>
+            <span>موزیک</span>
+          </button>
+          <button id="snow-toggle-btn" class="snow-toggle-btn is-active" type="button" aria-pressed="true" title="توقف یا شروع بارش برف">
+            <span aria-hidden="true">❄</span>
+            <span>برف</span>
+          </button>
+          <div class="view-toggle" role="group" aria-label="تغییر نما">
+            <button id="view-table-btn" class="toggle-btn is-active" type="button" aria-pressed="true" title="نمای جدولی">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+                <line x1="9" y1="10" x2="9" y2="20"/>
+              </svg>
+              <span>جدول</span>
+            </button>
+            <button id="view-cards-btn" class="toggle-btn" type="button" aria-pressed="false" title="نمای کارتی">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+              </svg>
+              <span>کارت</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="container main-content">
+      <div class="print-header">
+        <h2 id="print-title">درخت خانوادگی دانشکده علوم ریاضی — دانشگاه شهید بهشتی</h2>
+        <p id="print-meta"></p>
+      </div>
+
+      <p class="helper-hint no-print">
+        برای مشاهده درخت خانوادگی، نقش‌های نسلی و دانلود کارت تصویری، روی نام هر دانشجو کلیک کنید.
+      </p>
+
+      <section id="table-view" class="snow-wrap table-wrap" aria-label="جدول خانواده‌ها">
+        <span class="snow-cap snow-cap-md" aria-hidden="true"></span>
+        <span class="icicles-strip icicles-strip-sm" aria-hidden="true"></span>
+        <div class="table-section">
+          <div class="table-scroll">
+            <table class="lineage-table">
+              <thead id="table-head"></thead>
+              <tbody id="table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="cards-view" class="cards-section" hidden aria-label="کارت‌های خانواده‌ها">
+        <div id="cards-grid" class="cards-grid"></div>
+        <nav id="cards-pagination" class="pagination-bar no-print" aria-label="صفحه‌بندی کارت‌ها" hidden></nav>
+      </section>
+
+      <section id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+            <line x1="8.5" y1="11" x2="13.5" y2="11"/>
+          </svg>
+        </div>
+        <h3>نتیجه‌ای پیدا نشد</h3>
+        <p>نام دیگری را امتحان کنید.</p>
+        <button id="reset-filters-btn" class="btn btn-primary" type="button">پاک کردن جستجو</button>
+      </section>
+    </main>
+
+    <footer class="site-footer no-print">
+      <div class="container">
+        <div class="footer-colophon">
+          <span class="footer-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+              <path d="M12 5.5L7.5 12M12 5.5L16.5 12M7.5 12L5 18M7.5 12L10 18M16.5 12L14 18M16.5 12L19 18" stroke="#152b22" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="12" cy="5.5" r="2.6" fill="#f5b727" stroke="#152b22" stroke-width="1.35"/>
+              <circle cx="7.5" cy="12" r="2" fill="#1c6648" stroke="#152b22" stroke-width="1.25"/>
+              <circle cx="16.5" cy="12" r="2" fill="#1c6648" stroke="#152b22" stroke-width="1.25"/>
+              <circle cx="5" cy="18" r="1.6" fill="#c8322b" stroke="#152b22" stroke-width="1.1"/>
+              <circle cx="10" cy="18" r="1.6" fill="#fbfdff" stroke="#152b22" stroke-width="1.1"/>
+              <circle cx="14" cy="18" r="1.6" fill="#c8322b" stroke="#152b22" stroke-width="1.1"/>
+              <circle cx="19" cy="18" r="1.6" fill="#fbfdff" stroke="#152b22" stroke-width="1.1"/>
+            </svg>
+          </span>
+          <span class="footer-label">تهیه‌شده در</span>
+          <a class="footer-org" href="https://t.me/CSSASBU" target="_blank" rel="noopener noreferrer">انجمن علمی علوم کامپیوتر</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="lineage-modal" class="modal-backdrop no-print" hidden>
+    <div class="modal-snow-wrap">
+      <span class="snow-cap" aria-hidden="true"></span>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <span class="frost-overlay" aria-hidden="true"></span>
+        <div class="modal-header">
+          <div>
+            <div class="modal-badges">
+              <span id="modal-family-badge" class="family-badge"></span>
+              <span id="modal-gen-badge" class="gen-badge"></span>
+            </div>
+            <h2 id="modal-title" class="modal-title"></h2>
+            <p id="modal-subtitle" class="modal-subtitle"></p>
+          </div>
+          <button id="modal-close-btn" class="icon-close-btn" type="button" aria-label="بستن پنجره">×</button>
+        </div>
+
+        <div id="modal-bio-bar" class="modal-bio-bar" hidden>
+          <div class="modal-bio-text">
+            <span class="modal-bio-label">سرنیای خاندان:</span>
+            <strong id="modal-bio-name" class="modal-bio-name"></strong>
+            <span class="modal-bio-sep" aria-hidden="true">—</span>
+            <span id="modal-bio-desc" class="modal-bio-desc"></span>
+          </div>
+          <a id="modal-bio-link" class="modal-bio-link" href="#" target="_blank" rel="noopener noreferrer">
+            <span>ویکی‌پدیا</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="modal-body">
+          <ol id="modal-timeline" class="timeline" aria-label="خط نسلی خانواده"></ol>
+        </div>
+
+        <div class="modal-footer">
+          <button id="download-card-btn" class="btn btn-primary" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>دانلود عکس کارت (PNG)</span>
+          </button>
+          <button id="copy-text-btn" class="btn btn-secondary" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span>کپی متن</span>
+          </button>
+          <button id="copy-link-btn" class="btn btn-secondary" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            </svg>
+            <span>کپی لینک</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="sunrise-modal" class="sunrise-curtain no-print" role="dialog" aria-modal="true" aria-label="Happy New Year 2027" hidden>
+    <div id="sunrise-stage" class="sunrise-stage">
+      <canvas id="sunrise-canvas" class="sunrise-canvas"></canvas>
+    </div>
+  </div>
+
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" hidden></div>
+
+  <script>window.MATH_LINEAGE_DATA={"meta":{"title":"درخت خانوادگی دانشکده علوم ریاضی","subtitle":"دانشگاه شهید بهشتی · دوره کارشناسی","cohorts":["405","404","403","402","401","400","99"],"totalStudents":603,"totalFamilies":134,"maxGenerations":6,"cohortCounts":{"405":106,"404":116,"403":170,"402":130,"401":71,"400":9,"99":1}},"families":[{"id":1,"name":"اویلر","members":{"405":["امیرمحمد نورچناربو"],"404":["سهیل نصیری"],"403":["محمدمهدی ریواز"],"402":["مهدی علم بیکی"],"401":["عرشیا کوهی"],"400":["رسول وفای زنجانی"]}},{"id":2,"name":"گاوس","members":{"405":["حانیه شفاه"],"404":["زینب سلیمانی نسب"],"403":["رومینا ایمانی"],"402":["سارا خوش نامی"],"401":["محمدجواد رحیم پور"],"400":["امیر عقیقی"]}},{"id":3,"name":"تورینگ","members":{"405":["حمیدرضا وزیری فر"],"404":["زهراسادات نیاکیانی تهرانی"],"403":["مهشید زاهدی","یسنا میرهادی"],"402":["امیرمحمد غلامی"],"401":["شمیسا لطفی"],"400":["محمدطاها ولی زاده"]},"placed":{"403":["یسنا میرهادی"]}},{"id":4,"name":"ریمان","members":{"405":["مانا منصوری"],"404":["فاطمه مختاری گلچالسری"],"403":["محمدپارسا درودیان"],"402":["فاطمه طرخانی"],"401":["پرنیان فریور"],"400":["محسن میرزائی راد"]}},{"id":5,"name":"نیوتن","members":{"405":["آرمینا آریان مهر"],"404":["ارین افقی"],"403":["امیرارسلان مدرس"],"402":["صبا امینی"],"401":["امیرحسین بابایوسفی"]},"placed":{"403":["امیرارسلان مدرس"]}},{"id":6,"name":"اقلیدس","members":{"405":["اترینا حمزه زاده ارشادی"],"404":["فرنام جهانگرد"],"403":["سینا کمال کندزی"],"402":["پریسا جمشیدی"],"401":["غزال چراغعلی"]},"placed":{"403":["سینا کمال کندزی"]}},{"id":7,"name":"فرما","members":{"405":["اتنا علی محمدی"],"404":["آرمیتا طغانی"],"403":["پارسا تاجیک خاوه"],"402":["یوسف زندی نظامی"],"401":["نیما سنگ سفیدی"]}},{"id":8,"name":"فیبوناچی","members":{"405":["اریا نوعدوست"],"404":["محمدرضا نصیری"],"403":["آرش زارعی جن قشلاقی"],"402":["دیانا علی زاده یگانه"],"401":["ابوالفضل کی پور"]}},{"id":9,"name":"کوشی","members":{"405":["امیرحسین تاج ابادی"],"404":["رامتین جعفری"],"403":["طاها ازادی"],"402":["دانیال تقی پور"],"401":["محمد تیموری"]}},{"id":10,"name":"فوریه","members":{"405":["امیرحسین رنجبر"],"404":["روژان اریانپور"],"403":["فراز اردهء"],"402":["سیدامین آصف آگاه"],"401":["بردیا اکبری"]}},{"id":11,"name":"لاپلاس","members":{"405":["امیرمهدی لکستانی اصل"],"404":["زهرا قراگوزلومزلقان"],"403":["عادل صورتی","علی خاتمی زنوزیان"],"402":["مهرداد شیروانی"],"401":["نوید عبادی زگلکی"]},"placed":{"403":["عادل صورتی"]}},{"id":12,"name":"شانون","members":{"405":["اوا محمدزاده"],"404":["فرشته کاکاوندی"],"403":["علیرضا مهدوی","محمدرضا خان محمدی"],"402":["ارش شیری"],"401":["مائده عباسی"]},"placed":{"403":["علیرضا مهدوی"]}},{"id":13,"name":"دیکسترا","members":{"405":["ایلیا تشیعی"],"404":["سعید جمالی زواره"],"403":["محمدامین اسدی"],"402":["روناک جاوید"],"401":["ایدا جمال"]}},{"id":14,"name":"نوتر","members":{"405":["ایلین بیوک پور"],"404":["فائزه بهروز"],"403":["عرفان احمدی برنا"],"402":["حامد پوراغنیائی"],"401":["کامیار پورمحمد"]}},{"id":15,"name":"لاولیس","members":{"405":["باران بهرامی"],"404":["سیدارین ایت"],"403":["بهار صفری","علی قائیدرحمت"],"402":["آرمیتا مهری صومعه"],"401":["علیرضا بهرامپوری"]},"placed":{"403":["علی قائیدرحمت"]},"groups":{"آرمیتا مهری صومعه":1,"بهار صفری":1}},{"id":16,"name":"بیز","members":{"405":["تینا غیاثی اناری"],"404":["ارمینا عباسی"],"403":["سپهر توکلی"],"402":["مهدی زینلی قهرودی"],"401":["سارینا سیاح"]}},{"id":17,"name":"کلموگروف","members":{"405":["حانیه فوائدی"],"404":["فاطمه عزیزی"],"403":["ابوالفضل عرب فشافویه"],"402":["زهرا سعادت"],"401":["فرنیا شاملوعلی ابادی"]},"placed":{"403":["ابوالفضل عرب فشافویه"]}},{"id":18,"name":"هیلبرت","members":{"405":["حسین رمضانی"],"404":["محمدمتین خیرمحمد"],"403":["محمدمهدی اقانژاد"],"402":["سارینا حسنی لاکمه سری"],"401":["حسام حصاری"]}},{"id":19,"name":"پوانکاره","members":{"405":["دینا زنگنه"],"404":["حسین رنجبری قاضیجهانی"],"403":["علی شاملی دورابی","نرگس امانی"],"402":["محمدامین قورچیان"],"401":["پرهام خوش بین اجارستاق"]},"groups":{"محمدامین قورچیان":1,"علی شاملی دورابی":1}},{"id":20,"name":"گالوا","members":{"405":["رزا فغفوری"],"404":["شایان عدالت جو"],"403":["امیرعلی جعفری سیاوشانی"],"402":["امیرمحمد سرمدی"],"401":["مبین شاکری"]}},{"id":21,"name":"گودل","members":{"405":["سارینا روحانی"],"404":["آیلین خیری پویا"],"403":["سهیل وجدانی توبکانلو","سیدصدرا سیدطبائی"],"402":["محمدپارسا قراجه"],"401":["مهدی حیدری"]},"placed":{"403":["سهیل وجدانی توبکانلو"]},"groups":{"سیدصدرا سیدطبائی":1,"محمدپارسا قراجه":1}},{"id":22,"name":"فون نویمان","members":{"405":["سبحان اقائی"],"404":["ابوالفضل اکبری"],"403":["فاطمه مشایخی"],"402":["مبینا انتظاری بلفه تیموری"],"401":["خشایار بدخشان"]},"placed":{"403":["فاطمه مشایخی"]}},{"id":23,"name":"رامانوجان","members":{"405":["ستاره ذورقی زارع"],"404":["نورا خسروی"],"403":["الینا افشاررضائی"],"402":["محمد حبیب پور"],"401":["علی حسنی"]}},{"id":24,"name":"کنوث","members":{"405":["سوگند خزائی نژاد"],"404":["ارمان حضوری"],"403":["ستاره فرخی"],"402":["محمدجواد چوپانی زنجانی"],"401":["امیر حاجی فتاحی"]},"placed":{"403":["ستاره فرخی"]}},{"id":25,"name":"اردوش","members":{"405":["سیدسجاد هاشمی"],"404":["روژین نیرومند"],"403":["متین زنوبی"],"402":["ایلیا فرخی"],"401":["محمد ماکنالی"]}},{"id":26,"name":"لاگرانژ","members":{"405":["سینا بهزادی"],"404":["آتریسا برادران صفار"],"403":["پارسا ابراهیمی"],"402":["امیررضا پاک نهاد"],"401":["هومن پارسائی"]}},{"id":27,"name":"لایبنیتس","members":{"405":["سینا زاهدی"],"404":["ریحانه رضائی"],"403":["محمد الیاسی"],"402":["موژان حلال زاده"],"401":["ابوالفضل خوانچه سپهر"]}},{"id":28,"name":"دکارت","members":{"405":["شیلا مرندی"],"404":["شکوفا کوچک"],"403":["صبا سیف"],"402":["محمدامین صالحی"],"401":["محمدعرفان علم طلب"]},"placed":{"403":["صبا سیف"]}},{"id":29,"name":"پاسکال","members":{"405":["طلا بخشیانی"],"404":["عسل امینی ریسه"],"403":["محمدمبین بهارزاده"],"402":["ساغر برزگری مولان"],"401":["کیان براتلی"]}},{"id":30,"name":"ارشمیدس","members":{"405":["عرشیا شادان فر"],"404":["ژینا زینلی"],"403":["محمد ایزدی"],"402":["حسن خواجه طالخونچه"],"400":["سپهر عبدالملکی"]}},{"id":31,"name":"فیثاغورس","members":{"405":["عرفان فرزان فرد"],"404":["صدرا عجم"],"403":["احمدرضا جعفری"],"402":["سهیل ساعدفر"],"401":["دنیا شادمنامن"]}},{"id":32,"name":"کانتور","members":{"405":["عهدیه عباس زاده"],"404":["ریحانه شمشادی"],"403":["ابوالفضل بهدانی"],"402":["علی رحیمی بلطاقی"],"401":["الهه زمانی"]}},{"id":33,"name":"مارکوف","members":{"405":["فاطمه کبیری"],"404":["پارمیس فردحبیبی"],"403":["ریحانه نوروزی","شیرین حسین نیا"],"402":["زهرا شفیعی سرمزده"],"401":["شایان شهرابی فراهانی"]},"placed":{"403":["ریحانه نوروزی"]}},{"id":34,"name":"پواسون","members":{"405":["مبینا سلطانی"],"404":["اسما زاهدی"],"403":["سنا نجاتی","مهدی امیرزکریائی"],"402":["محمدرضا خادمی روشن"],"401":["رومینا دولتشاهی"]},"placed":{"403":["سنا نجاتی"]}},{"id":35,"name":"برنولی","members":{"405":["متینه چالاکی"],"404":["یلدا جنگ جوی سابق"],"403":["مهسا اسلامی"],"402":["مریم جمال"],"401":["شایان چابوک"]}},{"id":36,"name":"چبیشف","members":{"405":["محمد صارمی نژاد"],"404":["امیرحسین شعبانیان"],"403":["علی سجاد بلاغی"],"402":["سهراب ربیعی"],"400":["امید غفارکنی"]}},{"id":37,"name":"یاکوبی","members":{"405":["محمدمهدی بخشی"],"404":["مهدی آموزگار"],"403":["لیلی محمدی"],"402":["ماهان ایزدپور"],"401":["سروش برات پور"]},"placed":{"403":["لیلی محمدی"]}},{"id":38,"name":"لژاندر","members":{"405":["محمدپارسا محمودی فرد"],"404":["زهرا کرمی"],"403":["شایان خسروانجم کارسیدانی"],"402":["امیرمهدی ابراهیمی"],"401":["پرهام عسگری"]},"placed":{"402":["امیرمهدی ابراهیمی"]}},{"id":39,"name":"دیریکله","members":{"405":["محمدیاسین اقتصادی سرجمعی"],"404":["اواسادات امام جمعه"],"403":["زهرا فروزش"],"402":["امیرمحمد ایران دوست"],"401":["سولماز بدلی"]},"placed":{"403":["زهرا فروزش"]}},{"id":40,"name":"ددکیند","members":{"405":["محنا درویش"],"404":["محمدمتین خادم مشکانی"],"403":["آریا کارگرنیاول"],"402":["احسان رضا حبیب اگهی"],"401":["پارسا حسن نیای رودبنه"]},"placed":{"403":["آریا کارگرنیاول"]}},{"id":41,"name":"وایرشتراس","members":{"405":["مهدی یار کاظمی"],"404":["سبا فرامرزی کنیمی"],"403":["مهدی حسین پور"],"402":["ملیکا شالیکارمرزنگو"],"401":["نیما شفیعی نژاد"]}},{"id":42,"name":"لبگ","members":{"405":["مهرداد ملک محمدی"],"404":["محمدمهدی گودرزی"],"403":["هلیاسادات فلسفی"],"402":["امیرحسین ضیائی فر"],"99":["رومینا مهذب بلاغی"]},"placed":{"403":["هلیاسادات فلسفی"]}},{"id":43,"name":"باناخ","members":{"405":["نرگس مهدی زاده"],"404":["پارسا مردانلو"],"403":["کارین ذوالفقاری مقدم"],"402":["فاطمه لشکری"],"401":["دیبا قاسمی"]},"placed":{"402":["فاطمه لشکری"]}},{"id":44,"name":"مندل‌بروت","members":{"405":["نگین نورجو"],"404":["شادی نخستین حلم"],"403":["ریحانه رهی شهرکی"],"402":["پرنیان عقیلی کشه"],"401":["سیما کمندلو"]}},{"id":45,"name":"موبیوس","members":{"405":["گلاره ترکاشوندمرادابادی"],"404":["سینا جعفری"],"403":["سیدعرفان اسداللهی"],"402":["مدیسا جان فدا"],"401":["پارمین جلیل نتاج امیری"]}},{"id":46,"name":"تالس","members":{"404":["سیده کیمیا موسوی فرد"],"403":["دلارام ایزانلو","شکیبا رضائی جعفری"],"402":["راستین عبدزاده"],"401":["محمدجواد ابراهیمی کلاریجانی"],"400":["یاشار نصیری"]},"placed":{"403":["دلارام ایزانلو"],"401":["محمدجواد ابراهیمی کلاریجانی"]}},{"id":47,"name":"بول","members":{"405":["آتنا ملکی"],"404":["محمدرضا محمودی"],"403":["روژان دانشور","علی هوشیار"],"402":["علی طاهرزاده"]},"placed":{"403":["علی هوشیار"]}},{"id":48,"name":"چرچ","members":{"405":["اریا بیات"],"404":["سما بلوچ"],"403":["امیرمحمد عنابستانی"],"402":["رامیلا پروینی نیا"]},"placed":{"403":["امیرمحمد عنابستانی"]}},{"id":49,"name":"هاپر","members":{"405":["امیرارسلان منصوری"],"404":["آوا صنعت کار"],"403":["فاطمه سلمانی قیداری","معراج درفشی"],"402":["سپیده قاسمی"]},"groups":{"امیرارسلان منصوری":1,"معراج درفشی":1}},{"id":50,"name":"توروالدز","members":{"405":["امیررضا خوش مرام"],"404":["علیرضا حیدری"],"403":["ارغوان عرب امیری","امیررضا اعتمادی"],"402":["فاطمه نیکجو"]},"groups":{"ارغوان عرب امیری":1,"فاطمه نیکجو":1}},{"id":51,"name":"ریچی","members":{"405":["امیررضا قرنفلی"],"404":["مانی علی پورمحبوب ابادی"],"403":["حامد علی بیکی"],"402":["محمدمتین سنایی نیک"]},"placed":{"403":["حامد علی بیکی"]}},{"id":52,"name":"لامپورت","members":{"405":["امیررضا نکونام"],"404":["زهراسادات میروکیلی"],"403":["یکتا رمضان نسب"],"402":["محمدمبین عسکری ندوشن"]}},{"id":53,"name":"تارژان","members":{"405":["امیرعباس یزدانی"],"404":["مهسا یاری"],"403":["محمدمهدی ساجدی"],"402":["تانیاسادات فرهید"]}},{"id":54,"name":"کوک","members":{"405":["امیرعلی بهرامی"],"404":["محمدعرشیا انصاری"],"403":["محمدسجاد ساعت ساز"],"402":["امیرحسین پارساء"]}},{"id":55,"name":"کارپ","members":{"405":["امیرعلی بوژمهرانی"],"403":["آریا شکوئی","کیارش گلولانی"],"402":["پارسا اخبار"],"401":["ابوالفضل منصوری"]},"placed":{"403":["کیارش گلولانی"]},"groups":{"آریا شکوئی":1,"ابوالفضل منصوری":1}},{"id":56,"name":"ریوست","members":{"405":["امیرمحمد سنجری بنستان"],"404":["جواد زحمت کش"],"403":["ارین قاسمی","حسین انباز"],"402":["رادمهر رحیم پور"]},"groups":{"ارین قاسمی":1,"رادمهر رحیم پور":1}},{"id":57,"name":"شامیر","members":{"405":["ایمان شفارودی"],"404":["سیده سمیه سجادی"],"403":["امیرمهدی ایمانی"],"402":["فائزه خوش ایند"]}},{"id":58,"name":"آدلمن","members":{"405":["بهار نصرتی"],"404":["سیدمحمدامین میرقاسمی"],"403":["امیررضا مومنی کوهستانی","سیده رها رکنی"],"402":["روزبه عسکری"]},"placed":{"403":["امیررضا مومنی کوهستانی"]}},{"id":59,"name":"دیفی","members":{"405":["بهاره ادبی"],"404":["محمدرضا اشرفیان"],"403":["امیرحسین گودرزی زاده"],"402":["تیناسادات اقامیری"]},"placed":{"403":["امیرحسین گودرزی زاده"]}},{"id":60,"name":"هلمن","members":{"405":["تارادخت تیماجی"],"404":["پارمیس جمامی نوح"],"403":["محمدمهدی اسدی"],"402":["محمدحسین جعفری"]}},{"id":61,"name":"کالمن","members":{"405":["حامد میرزایی"],"404":["سام یلاج جو"],"403":["امیرمهدی ساعدی"],"402":["ایناز فکری"]}},{"id":62,"name":"نش","members":{"405":["دنیا صوفی سیاوش"],"404":["مبیناسادات شمسا"],"403":["زهرا بهارلوئی"],"402":["طاها رحمانی"]}},{"id":63,"name":"بلمن","members":{"405":["رادین ساروی"],"404":["باران رودی"],"403":["امیرحسین امیدی","امیرحسین صمدی"],"402":["سیدامیرمهدی میرعابدینی"]},"groups":{"امیرحسین صمدی":1,"سیدامیرمهدی میرعابدینی":1}},{"id":64,"name":"دانتزیگ","members":{"405":["روژان وحدت شایان"],"404":["نرگس نویدادهم"],"403":["ریحانه عادلی نیا"],"402":["چکامه علیمرادی"]},"placed":{"403":["ریحانه عادلی نیا"]}},{"id":65,"name":"پیرسون","members":{"405":["ریحانه بیاتی"],"404":["اسماء بلوکی سبزوار"],"403":["محمدپارسا احمدی"],"402":["حنانه پنجه خامنه"]}},{"id":66,"name":"فیشر","members":{"405":["زهرا پهلوان دوست"],"404":["عماد توسلی"],"403":["شاداب سعادت مند","صدرا ارین"],"402":["همتا قائمی داریانی"]},"groups":{"شاداب سعادت مند":1,"همتا قائمی داریانی":1}},{"id":67,"name":"نیمن","members":{"405":["زینب سادات میرزازاده حسینی"],"403":["ابتین رسولی","علی نادی"],"402":["امیرحسین عبدالمالکی"],"400":["امیرحسین نصیری"]},"placed":{"403":["علی نادی"]}},{"id":68,"name":"توکی","members":{"405":["زینب مولائی بیرگانی"],"404":["متین مرتضوی"],"403":["امیرمحمد مرادی بروج"],"402":["ماهان طهماسبی"]},"placed":{"403":["امیرمحمد مرادی بروج"]}},{"id":69,"name":"والد","members":{"405":["سارینا خباززاده مقدم"],"404":["بیتا حاجتی رودبرده"],"403":["سما اسماعیلی فر","عسل عربی"],"402":["زهرا ولی بیگی درویشوند"]},"placed":{"403":["سما اسماعیلی فر"]},"groups":{"عسل عربی":1,"زهرا ولی بیگی درویشوند":1}},{"id":70,"name":"مکلورن","members":{"405":["سیدعلی عظیمی"],"403":["مبین عابدیان","مهسا پوراسمعیل اجیرلو"],"402":["سیدمحمدمهدی رضوی"],"401":["مریم همتی تیرابادی"]},"groups":{"مبین عابدیان":1,"مریم همتی تیرابادی":1}},{"id":71,"name":"تیلور","members":{"405":["سیده مطهره میرابراهیمی"],"404":["مطهره ملامحسن الماسی"],"403":["امیرعلی رحیم مافی"],"402":["فاطمه عبداللهی فوزی"]}},{"id":72,"name":"رول","members":{"405":["سیدپارسا علی حق نژاد"],"404":["شروین صمدی کوچکسرائی"],"403":["شیما مروج الشریعه"],"402":["پرتو روشنی"]},"placed":{"403":["شیما مروج الشریعه"]}},{"id":73,"name":"هوپیتال","members":{"405":["شادی رضائی ماربینی"],"404":["نرگس خسروی فرد"],"403":["ارشیا مهدویانی","ریحانه افشاررضائی"],"402":["مهدی حسنی سعدی"]},"placed":{"403":["ارشیا مهدویانی"]}},{"id":74,"name":"کرامر","members":{"405":["شیدا سالمی"],"404":["عارفه روستا"],"403":["ایلیا امیرافضلی"],"402":["آرزو احسانی"],"401":["امیرحسین دنیائی"]},"placed":{"402":["آرزو احسانی"]}},{"id":75,"name":"کیلی","members":{"405":["طاها نثاری"],"404":["ریحانه موسی جوکاری"],"403":["ارشام رضائی راوری"],"402":["امیرعلی عراقی"]}},{"id":76,"name":"همیلتون","members":{"405":["طاهره شاد"],"404":["سارا زویداویان پور"],"403":["فاطمه مستوفیان"],"402":["ندا خسروجردی"]},"placed":{"403":["فاطمه مستوفیان"]}},{"id":77,"name":"گراسمان","members":{"405":["علی اصغر پودینه"],"404":["امیرمحمد پوراخوان"],"403":["سیدمهدی اذرپندار"],"402":["سارو پوریا"]}},{"id":78,"name":"وایل","members":{"405":["علی نجف پور"],"404":["مهدی میرخانی"],"403":["زهرا ولی پور","ساحل رضاآساء"],"401":["رزا کردبچه"]},"placed":{"403":["زهرا ولی پور"]}},{"id":79,"name":"گروتندیک","members":{"405":["علیرضا لطیفی علویجه"],"403":["عسل حلواکار"],"402":["امید شیخ عطاری"],"401":["هوتن طهان ها"]}},{"id":80,"name":"آتیا","members":{"405":["علیرضا لک"],"404":["امیرمحمد طلائی"],"403":["سروش حیدرپور","هیراد ترابی"],"402":["محمدسجاد زنگنه"]},"groups":{"علیرضا لک":1,"سروش حیدرپور":1}},{"id":81,"name":"میلنور","members":{"405":["فاطمه غلام پورباینوجی"],"404":["ستایش عبادتی"],"403":["روژین تقوی"],"400":["ساناز قزلباش"]}},{"id":82,"name":"تائو","members":{"405":["مانیا روشن فکر"],"404":["سام دستان"],"403":["حسین اکبری"],"402":["سیداحمدرضا حسینی"]}},{"id":83,"name":"پرلمان","members":{"405":["مبین مهرابی نژاد"],"403":["هانا رحمانی"],"402":["متین عابدی"],"401":["هاله قدیانی"]}},{"id":84,"name":"وایلز","members":{"405":["محسن عظیم زاده میانجی"],"404":["پانیذ صداقتی"],"403":["یاسین بیدلی"],"402":["نرگس رضائی"]}},{"id":85,"name":"کووالفسکایا","members":{"405":["محمد پاینده"],"404":["فائزه پازوکی"],"403":["علی عینعلی","مهدی احمدی لگموج"],"402":["ارمیا آقابابائی"]},"groups":{"علی عینعلی":1,"ارمیا آقابابائی":1}},{"id":86,"name":"ژرمن","members":{"405":["محمدایلیا جلیلی هنرمند"],"404":["محمد جندقی امیرابادی"],"403":["ایلین اسدی ساریجالو"],"402":["هلیا جعفریان"]}},{"id":87,"name":"هیپاتیا","members":{"405":["محمدمهدی سوری"],"404":["بهار زرپی"],"403":["علیرضا ایرج زاده"],"402":["هما خدارحمی"]}},{"id":88,"name":"ببج","members":{"405":["محمدمهدی صدرعلوی"],"404":["مائده شکری زاده"],"403":["ائین بلندیان کاشی"],"402":["ستاره رحمانی"]}},{"id":89,"name":"پیکار","members":{"405":["محمدمهدی لطفی"],"404":["ریحانه قاسمی"],"403":["محمدهادی حقیقتی بروجنی"],"402":["علی شهرابی فراهانی"]}},{"id":90,"name":"لیوویل","members":{"405":["معصومه کربلائی شعبانی"],"404":["آرین فرسی"],"403":["ارمیتا حسینی"],"402":["فائزه شمس"]}},{"id":91,"name":"بسل","members":{"405":["مهدی سلوکی بنیس"],"404":["ریحانه زحلی پیله رود"],"403":["نگین امیری"],"402":["ضحی خانلری"]}},{"id":92,"name":"هرمیت","members":{"405":["مهدیس اسماعیل زاده نوغانی"],"404":["سدنا اقائی کیاسرائی"],"403":["شهریار مقیمی زاده"],"402":["محمدرضا امینی"]},"placed":{"403":["شهریار مقیمی زاده"]}},{"id":93,"name":"تورستون","members":{"405":["نسترن عبادی"],"404":["محمدمتین اردستانی"],"403":["امیرحسان عطاریان"],"402":["حانیه اسوده"]}},{"id":94,"name":"مورس","members":{"405":["نگار گودرزی سرخی"],"404":["یزدان فهیمی"],"403":["محمد حسینی"],"402":["حمیدرضا شهبازی"]}},{"id":95,"name":"مینکوفسکی","members":{"405":["نیکی برادران دیلمقانی"],"404":["سروش امینی منش"],"403":["فاطمه شیاسی ارانی","مهدی تمیمی"],"402":["ملینا مردی کورائیم"]},"groups":{"فاطمه شیاسی ارانی":1,"ملینا مردی کورائیم":1}},{"id":96,"name":"کرونکر","members":{"405":["پویا علا"],"404":["اریو صلح طلب"],"403":["آرمیتا مجذوب حسینی"],"402":["امیرحسام رفیعی"]},"placed":{"403":["آرمیتا مجذوب حسینی"]}},{"id":97,"name":"آبل","members":{"405":["پویا مدیری"],"404":["آنیتا کریمی"],"403":["حانیه خیرخواه تبریزی"],"402":["آرین صادقی"]}},{"id":98,"name":"سوبولف","members":{"405":["کانیا کرمی"],"404":["سوگند فلاحی"],"403":["علی حسینی"],"402":["علیرضا شمشیری"]}},{"id":99,"name":"لورنتس","members":{"405":["کوثرسادات قهاری"],"404":["رومینا فخراحمدی"],"403":["محمد حبیبی منش"],"401":["آیدا شریفی"]}},{"id":100,"name":"استوکس","members":{"405":["کوشا شیعه دوست"],"404":["مهدی سمنانی"],"403":["سیدمانی برزگرحسینی"],"402":["اریابد دوستی قلاتی"]}},{"id":101,"name":"گرین","members":{"405":["کیانا زارع منصوری"],"404":["مهسا رزمی"],"403":["امیرمحمد الوندی"],"402":["سپیده حسینی ابرده"]}},{"id":102,"name":"سلبرگ","members":{"405":["یاسین عطائی"],"404":["کسری صابری"],"403":["پارسا محقق"],"402":["کورش رشیدی مژدهی"]},"placed":{"403":["پارسا محقق"]}},{"id":103,"name":"توران","members":{"405":["یسنا محمودی"],"404":["رضا کامکارخانکوک"],"403":["فاطمه لطفی","پارسا خرقانی"],"402":["سروش صابری"]},"placed":{"403":["فاطمه لطفی"]}},{"id":104,"name":"رمزی","members":{"405":["یوسف مطهری"],"404":["مبینا کیوان ارا"],"403":["محمد داعی زاده اردکانی"],"402":["محسن صالحی دلاور"]}},{"id":105,"name":"پولیا","members":{"404":["آرشیدا آزادواری"],"403":["حسام الدین نظری","پارسا قاسم رشید"],"402":["سیدحسین اصفیائی"],"401":["سیدارین اکبریان"]},"placed":{"403":["حسام الدین نظری","پارسا قاسم رشید"]}},{"id":106,"name":"استرلینگ","members":{"404":["امیررضا پورجمشید"],"403":["کیا شیخی"],"402":["محمدطاها مسن ابادی"],"401":["دیانا ناصح"]}},{"id":107,"name":"مواور","members":{"404":["ایلیا اسدی"],"403":["سیدحسام الدین قاضی دزفولی"],"402":["علیرضا ابانی صفت"],"401":["یلدا امین زاده"]},"placed":{"402":["علیرضا ابانی صفت"]}},{"id":108,"name":"راسل","members":{"404":["بهار ابراهیمی باپیروند"],"403":["محمد کامیابی"],"402":["مهشید اسماعیلی"],"401":["مائده افزون"]},"placed":{"403":["محمد کامیابی"]}},{"id":109,"name":"فرگه","members":{"404":["ستاره محمدپور"],"403":["فاطمه محجوبی نصفچی"],"402":["پارسا محمدی"],"401":["اوا میسری امنیه"]},"placed":{"403":["فاطمه محجوبی نصفچی"]}},{"id":110,"name":"تارسکی","members":{"404":["سیدعرفان مرتضوی اسکوئی"],"403":["دانیال مهرابی داودابادی","صوفیا صالحی"],"402":["ارسلان ممتازیان"],"401":["سیده رها نخلی"]},"placed":{"403":["دانیال مهرابی داودابادی"]}},{"id":111,"name":"کلینی","members":{"404":["علی دمیرچی"],"403":["هستی اکبری"],"402":["سیده مبینا حسینی"],"401":["محمدمهدی خسروی"]}},{"id":112,"name":"باکوس","members":{"404":["محمد ابراهیمی"],"403":["زهرا عطایی","مریم السادات طهوری"],"402":["آنیتا نوحیان بیدگلی"],"401":["کیانا ابراهیمی"]},"placed":{"404":["محمد ابراهیمی"]},"groups":{"مریم السادات طهوری":1,"آنیتا نوحیان بیدگلی":1}},{"id":113,"name":"ویرت","members":{"404":["محمدحسین قره داغی"],"403":["سهراب محدثی"],"402":["آیلین قریشی نیاکی"],"401":["شایان مصطفی زاده کافی"]},"placed":{"403":["سهراب محدثی"],"402":["آیلین قریشی نیاکی"]}},{"id":114,"name":"هوار","members":{"404":["محمدکسری طوافی اسمعیلی"],"403":["تارا عباس زاده","محیا میرزاحسین"],"402":["پیمان نیک روان"],"401":["سامان یوسفی"]},"placed":{"404":["محمدکسری طوافی اسمعیلی"],"403":["محیا میرزاحسین"]}},{"id":115,"name":"مک‌کارتی","members":{"405":["عرشیا آقاجانی حمزه کلائی"],"403":["راضیه محسنی"],"402":["عسل احمدزاده"]},"placed":{"405":["عرشیا آقاجانی حمزه کلائی"]}},{"id":116,"name":"مینسکی","members":{"405":["فاطمه احمدی اتوئی"],"403":["امیرعلی امیری","فرناز نمازی"],"402":["ریحانه اقابگلو"]},"placed":{"403":["فرناز نمازی"]}},{"id":117,"name":"هینتون","members":{"405":["کوثر صادقی"],"404":["الینا شریفیان"],"403":["ارین بشیری گودرزی","سروش یداله پور"]},"placed":{"403":["سروش یداله پور"]}},{"id":118,"name":"بنجیو","members":{"404":["ریحانه مجاهدی موخر"],"403":["امید غلامیان","نادیا شمشکی"],"402":["علی گیتی زاده"]},"placed":{"403":["امید غلامیان"]}},{"id":119,"name":"لکان","members":{"404":["شهاب یوسفعلی"],"403":["امیرعلی ساکت","نیایش نهانی"],"402":["رکساناسادات قائم مقامی"]},"placed":{"403":["نیایش نهانی"]}},{"id":120,"name":"واپنیک","members":{"404":["علیرضا ارام"],"403":["ارنیکا ناطقی"],"402":["فاطمه اسمعیلی"]},"placed":{"403":["ارنیکا ناطقی"]}},{"id":121,"name":"افرون","members":{"404":["محمد اعتمادی"],"403":["کامله هاشمی"],"402":["نازنین زینب الیاسی"]}},{"id":122,"name":"کاکس","members":{"404":["محمد هاشمی"],"403":["پارسا زیادلو"],"402":["نگین فرهادی جهرودی"]}},{"id":123,"name":"هافمن","members":{"404":["محمدپارسا الهوردی"],"403":["علی سعادتی"],"402":["ارین قاسمی"]}},{"id":124,"name":"لمپل","members":{"403":["آترین ضرابی"],"402":["محسن میناوندچال"],"401":["محمدامین نوردهری"]}},{"id":125,"name":"فلوید","members":{"403":["ایلیا علی نژاد"],"402":["حمیدرضا همتی اهوئی"],"401":["ارغوان فداکار املشی"]}},{"id":126,"name":"وارشال","members":{"403":["سارا یوسفی","محمدفاضل صادقی زاد"],"402":["زهرا مقدسی"],"401":["نوید ناصرازاد"]},"placed":{"403":["سارا یوسفی"]}},{"id":127,"name":"پریم","members":{"403":["ساناز صالحی تبار","مرتضی مهدوی"],"402":["مهساسادات موسوی"],"401":["کیمیا نظری"]},"placed":{"403":["مرتضی مهدوی"]}},{"id":128,"name":"کروسکال","members":{"403":["سروش ضیائی فرد"],"402":["آیلین نجفی"],"401":["ارغوان وقاری فرد"]}},{"id":129,"name":"هاردی","members":{"403":["سیدعلی طباطبائی"],"402":["امیرعلی نصیری ونداقاباقر"],"401":["شادی هاشمی"]}},{"id":130,"name":"ایتو","members":{"403":["شیوا شگار"],"402":["محدثه گنج خانلو"],"401":["علی منصوری"]}},{"id":131,"name":"هاوسدورف","members":{"403":["نازنین زهرا فاطمی"],"402":["سیدسپنتا حسینی"],"401":["بهاره معتمدی"]},"placed":{"402":["سیدسپنتا حسینی"]}},{"id":132,"name":"کلاین","members":{"403":["نرگس شعبانی"],"402":["رقیه کلیج"],"401":["ایرانا معمارزاده"]}},{"id":133,"name":"هویگنس","members":{"403":["نرگس صالحی"],"402":["سیده پارمیس موحدشریعت پناهی"],"401":["امیرحسین نظرنژاد"]}},{"id":134,"name":"کاردانو","members":{"403":["یوسف صداقتی یکتا"],"402":["نوید مهدوی اسیابر"],"401":["مائده نقی ئی"]}}]};</script>
+  <script>
+(function () {
+  "use strict";
+
+  const DATA = window.MATH_LINEAGE_DATA;
+  if (!DATA || !Array.isArray(DATA.families) || !DATA.meta) {
+    document.body.innerHTML =
+      '<div style="padding:40px;font-family:Tahoma,sans-serif;text-align:center;direction:rtl;">خطا در بارگذاری داده‌ها (فایل <code>data.js</code> یافت نشد یا معتبر نیست).</div>';
+    return;
+  }
+
+  const META = DATA.meta;
+  const FAMILIES = DATA.families;
+  const COHORTS = META.cohorts;
+
+  const COHORT_COLORS = {
+    "405": { bg: "#FDE8E7", fg: "#991B1B", dot: "#C8322B", border: "#F3B4B0" },
+    "404": { bg: "#DCF2E7", fg: "#145338", dot: "#1C6648", border: "#9FD4BA" },
+    "403": { bg: "#DCEEFA", fg: "#144A75", dot: "#2478B5", border: "#A0CCEB" },
+    "402": { bg: "#ECE2F5", fg: "#522378", dot: "#7C44A6", border: "#CCB0E4" },
+    "401": { bg: "#FCE7F3", fg: "#9D174D", dot: "#DB2777", border: "#F4B6D4" },
+    "400": { bg: "#FFEDD5", fg: "#9A3412", dot: "#D96426", border: "#F6B984" },
+    "99":  { bg: "#ECE4DB", fg: "#4A3525", dot: "#6B4E37", border: "#C5B19D" },
+  };
+  const DEFAULT_COLOR = { bg: "#E0ECF4", fg: "#365246", dot: "#577367", border: "#AEC4D4" };
+
+  const HOUSE_BIOS = {
+    "اویلر": ["لئونارد اویلر", "ریاضی‌دان سوئیسی؛ پیشگام نظریه گراف، آنالیز و توپولوژی"],
+    "گاوس": ["کارل فریدریش گاوس", "شاهزاده ریاضی‌دانان؛ خالق توزیع نرمال و نظریه نوین اعداد"],
+    "تورینگ": ["آلن تورینگ", "پدر علوم کامپیوتر و هوش مصنوعی؛ طراح ماشین تورینگ"],
+    "ریمان": ["برنهارت ریمان", "ریاضی‌دان آلمانی؛ بنیان‌گذار هندسه ریمانی و فرضیه ریمان"],
+    "نیوتن": ["آیزاک نیوتن", "فیزیک‌دان و ریاضی‌دان انگلیسی؛ هم‌بنیان‌گذار حساب دیفرانسیل و انتگرال"],
+    "اقلیدس": ["اقلیدس", "پدر هندسه؛ نویسنده کتاب جاودانه اصول"],
+    "فرما": ["پیر دو فرما", "ریاضی‌دان فرانسوی؛ بنیان‌گذار نظریه مدرن اعداد و قضیه آخر فرما"],
+    "فیبوناچی": ["لئوناردو فیبوناچی", "ریاضی‌دان ایتالیایی؛ معرف اعداد هندو-عربی به اروپا و دنباله فیبوناچی"],
+    "کوشی": ["آگوستن لویی کوشی", "ریاضی‌دان فرانسوی؛ پایه‌گذار دقت صوری در آنالیز حقیقی و مختلط"],
+    "فوریه": ["ژوزف فوریه", "ریاضی‌دان و فیزیک‌دان فرانسوی؛ ابداع‌کننده سری و تبدیل فوریه"],
+    "لاپلاس": ["پیر سیمون لاپلاس", "ریاضی‌دان و اخترشناس فرانسوی؛ خالق تبدیل لاپلاس و نظریه احتمال کلاسیک"],
+    "شانون": ["کلود شانون", "پدر نظریه اطلاعات؛ بنیان‌گذار طراحی مدارهای دیجیتال"],
+    "دیکسترا": ["ادسخر دیکسترا", "دانشمند کامپیوتر هلندی؛ خالق الگوریتم کوتاه‌ترین مسیر"],
+    "نوتر": ["امی نوتر", "ریاضی‌دان آلمانی؛ بنیان‌گذار جبر مجرد نوین و قضیه نوتر"],
+    "لاولیس": ["ایدا لاولیس", "ریاضی‌دان انگلیسی و نخستین برنامه‌نویس تاریخ"],
+    "بیز": ["توماس بیز", "آماردان و ریاضی‌دان انگلیسی؛ خالق قضیه و استنباط بیزی"],
+    "کلموگروف": ["آندری کلموگروف", "ریاضی‌دان روسی؛ بنیان‌گذار اصول موضوعی نظریه احتمال"],
+    "هیلبرت": ["داوید هیلبرت", "ریاضی‌دان آلمانی؛ معرف فضاهای هیلبرت و ۲۳ مسئله قرن بیستم"],
+    "پوانکاره": ["آنری پوانکاره", "ریاضی‌دان فرانسوی؛ بنیان‌گذار توپولوژی جبری و نظریه آشوب"],
+    "گالوا": ["اواریست گالوا", "ریاضی‌دان فرانسوی؛ خالق نظریه گروه‌ها و نظریه گالوا"],
+    "گودل": ["کورت گودل", "منطق‌دان اتریشی؛ خالق قضایای ناتمامیت در منطق ریاضی"],
+    "فون نویمان": ["جان فون نویمان", "ریاضی‌دان مجاری-آمریکایی؛ معمار رایانه مدرن و نظریه بازی‌ها"],
+    "رامانوجان": ["سرینیواسا رامانوجان", "نابغه ریاضی هند؛ خالق فرمول‌های شگفت‌انگیز در نظریه اعداد و سری‌ها"],
+    "کنوث": ["دونالد کنوث", "دانشمند کامپیوتر آمریکایی؛ نویسنده «هنر برنامه‌نویسی» و خالق TeX"],
+    "اردوش": ["پال اردوش", "ریاضی‌دان پرکار مجارستانی؛ پیشگام ترکیبیات و نظریه گراف"],
+    "لاگرانژ": ["ژوزف لویی لاگرانژ", "ریاضی‌دان ایتالیایی-فرانسوی؛ پایه‌گذار مکانیک تحلیلی و حساب تغییرات"],
+    "لایبنیتس": ["گوتفرید ویلهلم لایبنیتس", "ریاضی‌دان و فیلسوف آلمانی؛ هم‌بنیان‌گذار حساب دیفرانسیل و سیستم دودویی"],
+    "دکارت": ["رنه دکارت", "فیلسوف و ریاضی‌دان فرانسوی؛ بنیان‌گذار هندسه تحلیلی و دستگاه دکارتی"],
+    "پاسکال": ["بلز پاسکال", "ریاضی‌دان فرانسوی؛ از بنیان‌گذاران نظریه احتمال و مثلث پاسکال"],
+    "ارشمیدس": ["ارشمیدس", "بزرگ‌ترین ریاضی‌دان و مهندس باستان؛ پیشگام محاسبه مساحت و عدد پی"],
+    "فیثاغورس": ["فیثاغورس", "ریاضی‌دان و فیلسوف یونان باستان؛ مشهور به قضیه فیثاغورس"],
+    "کانتور": ["گئورگ کانتور", "ریاضی‌دان آلمانی؛ بنیان‌گذار نظریه مجموعه‌ها و مفهوم بی‌نهایت‌های متمایز"],
+    "مارکوف": ["آندری مارکوف", "ریاضی‌دان روسی؛ خالق زنجیره‌های مارکوف در فرآیندهای تصادفی"],
+    "پواسون": ["سیمون دنیس پواسون", "ریاضی‌دان فرانسوی؛ طراح توزیع پواسون و معادله پواسون"],
+    "برنولی": ["یاکوب برنولی", "ریاضی‌دان سوئیسی؛ از پیشگامان حساب تغییرات و قانون اعداد بزرگ"],
+    "چبیشف": ["پافنوتی چبیشف", "ریاضی‌دان روسی؛ خالق نامساوی چبیشف و پیشگام نظریه احتمال"],
+    "یاکوبی": ["کارل گوستاف یاکوب یاکوبی", "ریاضی‌دان آلمانی؛ معرف دترمینان ژاکوبین و توابع بیضوی"],
+    "لژاندر": ["آدرین-ماری لژاندر", "ریاضی‌دان فرانسوی؛ خالق چندجمله‌ای‌های لژاندر و روش کمترین مربعات"],
+    "دیریکله": ["پیتر گوستاو لژون دیریکله", "ریاضی‌دان آلمانی؛ پیشگام نظریه تحلیلی اعداد و سری دیریکله"],
+    "ددکیند": ["ریشارد ددکیند", "ریاضی‌دان آلمانی؛ سازنده دقیق اعداد حقیقی با برش‌های ددکیند"],
+    "وایرشتراس": ["کارل وایرشتراس", "پدر آنالیز نوین؛ تدوین‌کننده تعریف اپسیلون-دلتای حد"],
+    "لبگ": ["آنری لبگ", "ریاضی‌دان فرانسوی؛ خالق نظریه اندازه و انتگرال لبگ"],
+    "باناخ": ["استفان باناخ", "ریاضی‌دان لهستانی؛ بنیان‌گذار آنالیز تابعی و فضاهای باناخ"],
+    "مندل‌بروت": ["بنوا مندل‌بروت", "ریاضی‌دان فرانسوی-لهستانی؛ پدر هندسه فراکتال"],
+    "موبیوس": ["آگوست فردیناند موبیوس", "ریاضی‌دان آلمانی؛ کاشف نوار یک‌رویه موبیوس و تابع موبیوس"],
+    "تالس": ["تالس میلتوسی", "ریاضی‌دان و فیلسوف یونانی؛ پیشگام استدلال هندسی و قضیه تالس"],
+    "بول": ["جرج بول", "ریاضی‌دان انگلیسی؛ خالق جبر بول و پایه منطق دیجیتال"],
+    "چرچ": ["آلونزو چرچ", "منطق‌دان آمریکایی؛ خالق حساب لاندا و قضیه چرچ-تورینگ"],
+    "هاپر": ["گریس هاپر", "پیشگام علوم کامپیوتر آمریکا؛ خالق نخستین کامپایلر"],
+    "توروالدز": ["لینوس توروالدز", "مهندس نرم‌افزار فنلاندی؛ خالق هسته لینوکس و گیت"],
+    "ریچی": ["دنیس ریچی", "دانشمند کامپیوتر آمریکایی؛ خالق زبان C و هم‌بنیان‌گذار یونیکس"],
+    "لامپورت": ["لزلی لامپورت", "دانشمند کامپیوتر آمریکایی؛ پیشگام سیستم‌های توزیع‌شده و خالق LaTeX"],
+    "تارژان": ["رابرت تارژان", "دانشمند کامپیوتر آمریکایی؛ خالق الگوریتم‌های بنیادی گراف و داده‌ساختارها"],
+    "کوک": ["استیون کوک", "دانشمند کامپیوتر آمریکایی؛ پایه‌گذار نظریه NP-کامل بودن"],
+    "کارپ": ["ریچارد کارپ", "دانشمند کامپیوتر آمریکایی؛ معرف ۲۱ مسئله کلاسیک NP-کامل"],
+    "ریوست": ["رونالد ریوست", "رمزنگار آمریکایی؛ از طراحان الگوریتم رمزنگاری RSA"],
+    "شامیر": ["آدی شامیر", "رمزنگار اسرائیلی؛ از طراحان RSA و طرح تقسیم راز"],
+    "آدلمن": ["لئونارد آدلمن", "دانشمند کامپیوتر آمریکایی؛ از طراحان RSA و پیشگام رایانش DNA"],
+    "دیفی": ["ویتفیلد دیفی", "رمزنگار آمریکایی؛ هم‌بنیان‌گذار رمزنگاری کلید عمومی و تبادل کلید دیفی-هلمن"],
+    "هلمن": ["مارتین هلمن", "رمزنگار آمریکایی؛ هم‌بنیان‌گذار پروتکل تبادل کلید دیفی-هلمن"],
+    "کالمن": ["رودلف کالمن", "مهندس و ریاضی‌دان مجاری-آمریکایی؛ خالق فیلتر کالمن"],
+    "نش": ["جان فوربز نش", "ریاضی‌دان آمریکایی؛ خالق تعادل نش در نظریه بازی‌ها"],
+    "بلمن": ["ریچارد بلمن", "ریاضی‌دان کاربردی آمریکایی؛ بنیان‌گذار برنامه‌نویسی پویا"],
+    "دانتزیگ": ["جرج دانتزیگ", "ریاضی‌دان آمریکایی؛ خالق الگوریتم سیمپلکس در بهینه‌سازی خطی"],
+    "پیرسون": ["کارل پیرسون", "آماردان انگلیسی؛ بنیان‌گذار آمار ریاضی نوین و ضریب همبستگی"],
+    "فیشر": ["رونالد فیشر", "آماردان انگلیسی؛ پیشگام طراحی آزمایش‌ها، ANOVA و درست‌نمایی ماکزیمم"],
+    "نیمن": ["یرژی نیمن", "آماردان لهستانی-آمریکایی؛ هم‌بنیان‌گذار آزمون فرض و بازه اطمینان"],
+    "توکی": ["جان توکی", "آماردان آمریکایی؛ خالق نمودار جعبه‌ای و الگوریتم تبدیل سریع فوریه (FFT)"],
+    "والد": ["آبراهام والد", "ریاضی‌دان و آماردان؛ پیشگام نظریه تصمیم آماری و تحلیل متوالی"],
+    "مکلورن": ["کالین مکلورن", "ریاضی‌دان اسکاتلندی؛ معرف سری مکلورن در حساب دیفرانسیل"],
+    "تیلور": ["بروک تیلور", "ریاضی‌دان انگلیسی؛ خالق بسط سری تیلور برای تقریب توابع"],
+    "رول": ["میشل رول", "ریاضی‌دان فرانسوی؛ معرف قضیه رول و نماد امروزی ریشه nام"],
+    "هوپیتال": ["گیوم دو لوپیتال", "ریاضی‌دان فرانسوی؛ مؤلف نخستین کتاب حساب دیفرانسیل و قاعده هوپیتال"],
+    "کرامر": ["گابریل کرامر", "ریاضی‌دان سوئیسی؛ خالق قاعده کرامر برای حل دستگاه‌های خطی"],
+    "کیلی": ["آرتور کیلی", "ریاضی‌دان انگلیسی؛ از پایه‌گذاران جبر ماتریسی و نظریه گروه‌ها"],
+    "همیلتون": ["ویلیام روآن همیلتون", "ریاضی‌دان ایرلندی؛ کاشف چهارگان‌ها و مکانیک همیلتونی"],
+    "گراسمان": ["هرمان گراسمان", "ریاضی‌دان آلمانی؛ پیشگام جبر خطی و جبر خارجی"],
+    "وایل": ["هرمان وایل", "ریاضی‌دان آلمانی؛ پیشگام نظریه نمایش، تقارن و هندسه دیفرانسیل"],
+    "گروتندیک": ["الکساندر گروتندیک", "ریاضی‌دان فرانسوی؛ انقلابی‌ترین چهره هندسه جبری قرن بیستم"],
+    "آتیا": ["مایکل آتیا", "ریاضی‌دان بریتانیایی؛ هم‌بنیان‌گذار K-نظریه و قضیه شاخص آتیا-سینگر"],
+    "میلنور": ["جان میلنور", "ریاضی‌دان آمریکایی؛ پیشگام توپولوژی دیفرانسیل و کاشف کره‌های عجیب"],
+    "تائو": ["ترنس تائو", "ریاضی‌دان استرالیایی-آمریکایی؛ پیشگام آنالیز هارمونیک و نظریه اعداد"],
+    "پرلمان": ["گریگوری پرلمان", "ریاضی‌دان روسی؛ اثبات‌کننده حدس پوانکاره"],
+    "وایلز": ["اندرو وایلز", "ریاضی‌دان انگلیسی؛ اثبات‌کننده قضیه آخر فرما پس از ۳۵۸ سال"],
+    "کووالفسکایا": ["سوفیا کووالفسکایا", "ریاضی‌دان روسی؛ نخستین زن دارنده دکتری ریاضی نوین و پیشگام معادلات دیفرانسیل"],
+    "ژرمن": ["سوفی ژرمن", "ریاضی‌دان فرانسوی؛ پیشگام نظریه کشسانی و اعداد اول سوفی ژرمن"],
+    "هیپاتیا": ["هیپاتیا", "ریاضی‌دان و فیلسوف اسکندریه؛ نخستین ریاضی‌دان زن شناخته‌شده تاریخ"],
+    "ببج": ["چارلز ببج", "ریاضی‌دان انگلیسی؛ طراح موتور تحلیلی و پدر مفهوم کامپیوتر"],
+    "پیکار": ["شارل امیل پیکار", "ریاضی‌دان فرانسوی؛ خالق قضایای یکتایی معادلات دیفرانسیل"],
+    "لیوویل": ["ژوزف لیوویل", "ریاضی‌دان فرانسوی؛ نخستین اثبات‌کننده وجود اعداد متعالی"],
+    "بسل": ["فریدریش بسل", "ریاضی‌دان و اخترشناس آلمانی؛ معرف توابع بسل در فیزیک ریاضی"],
+    "هرمیت": ["شارل هرمیت", "ریاضی‌دان فرانسوی؛ اثبات‌کننده متعالی بودن عدد e و ماتریس‌های هرمیتی"],
+    "تورستون": ["ویلیام تورستون", "ریاضی‌دان آمریکایی؛ پیشگام توپولوژی کم‌بُعد و نظریه هندسی‌سازی"],
+    "مورس": ["مارستون مورس", "ریاضی‌دان آمریکایی؛ بنیان‌گذار نظریه مورس در توپولوژی دیفرانسیل"],
+    "مینکوفسکی": ["هرمان مینکوفسکی", "ریاضی‌دان آلمانی؛ معرفی‌کننده فضازمان مینکوفسکی و هندسه اعداد"],
+    "کرونکر": ["لئوپولد کرونکر", "ریاضی‌دان آلمانی؛ معرف دلتا و ضرب کرونکر در جبر خطی"],
+    "آبل": ["نیلس هنریک آبل", "ریاضی‌دان نروژی؛ اثبات‌کننده حل‌ناپذیری معادله درجه پنج و گروه‌های آبلی"],
+    "سوبولف": ["سرگئی سوبولف", "ریاضی‌دان روسی؛ بنیان‌گذار فضاهای سوبولف در معادلات دیفرانسیل جزئی"],
+    "لورنتس": ["ادوارد لورنتس", "ریاضی‌دان و هواشناس آمریکایی؛ پدر نظریه آشوب و جاذب لورنتس"],
+    "استوکس": ["جرج گابریل استوکس", "ریاضی‌دان و فیزیک‌دان ایرلندی؛ خالق قضیه استوکس و معادلات ناویر-استوکس"],
+    "گرین": ["جرج گرین", "ریاضی‌دان انگلیسی؛ خالق قضیه گرین و تابع گرین در آنالیز برداری"],
+    "سلبرگ": ["آتله سلبرگ", "ریاضی‌دان نروژی؛ پیشگام نظریه تحلیلی اعداد و فرمول اثر سلبرگ"],
+    "توران": ["پال توران", "ریاضی‌دان مجارستانی؛ بنیان‌گذار نظریه اکسترمال گراف"],
+    "رمزی": ["فرانک رمزی", "ریاضی‌دان انگلیسی؛ خالق نظریه رمزی در ترکیبیات"],
+    "پولیا": ["جرج پولیا", "ریاضی‌دان مجارستانی؛ نویسنده کتاب کلاسیک «چگونه مسئله را حل کنیم»"],
+    "استرلینگ": ["جیمز استرلینگ", "ریاضی‌دان اسکاتلندی؛ خالق تقریب فاکتوریل و اعداد استرلینگ"],
+    "مواور": ["آبراهام دو مواور", "ریاضی‌دان فرانسوی؛ خالق فرمول دو مواور در اعداد مختلط"],
+    "راسل": ["برتراند راسل", "فیلسوف و منطق‌دان بریتانیایی؛ کاشف پارادوکس راسل و مؤلف مبادی ریاضیات"],
+    "فرگه": ["گوتلوب فرگه", "منطق‌دان آلمانی؛ بنیان‌گذار منطق محمولات و فلسفه تحلیلی"],
+    "تارسکی": ["آلفرد تارسکی", "منطق‌دان لهستانی-آمریکایی؛ پیشگام نظریه مدل و تعریف صوری صدق"],
+    "کلینی": ["استیون کول کلینی", "منطق‌دان آمریکایی؛ خالق نظریه محاسبه‌پذیری و ستاره کلینی"],
+    "باکوس": ["جان باکوس", "دانشمند کامپیوتر آمریکایی؛ طراح زبان فرترن و نماد BNF"],
+    "ویرت": ["نیکلاوس ویرت", "دانشمند کامپیوتر سوئیسی؛ طراح زبان پاسکال و پیشگام برنامه‌نویسی ساخت‌یافته"],
+    "هوار": ["تونی هوار", "دانشمند کامپیوتر انگلیسی؛ خالق الگوریتم مرتب‌سازی سریع (Quicksort)"],
+    "مک‌کارتی": ["جان مک‌کارتی", "دانشمند کامپیوتر آمریکایی؛ ابداع‌کننده اصطلاح هوش مصنوعی و زبان Lisp"],
+    "مینسکی": ["ماروین مینسکی", "دانشمند علوم شناختی آمریکا؛ از بنیان‌گذاران آزمایشگاه هوش مصنوعی MIT"],
+    "هینتون": ["جفری هینتون", "پدرخوانده یادگیری عمیق؛ برنده نوبل فیزیک و جایزه تورینگ"],
+    "بنجیو": ["یوشوا بنجیو", "دانشمند کامپیوتر کانادایی؛ از پیشگامان یادگیری عمیق و برنده تورینگ"],
+    "لکان": ["یان لکان", "دانشمند کامپیوتر فرانسوی؛ خالق شبکه‌های عصبی کانولوشنال (CNN)"],
+    "واپنیک": ["ولادیمیر واپنیک", "آماردان روسی؛ هم‌بنیان‌گذار ماشین بردار پشتیبان (SVM) و نظریه یادگیری آماری"],
+    "افرون": ["بردلی افرون", "آماردان آمریکایی؛ ابداع‌کننده روش بازنمونه‌گیری بوت‌استرپ"],
+    "کاکس": ["دیوید کاکس", "آماردان بریتانیایی؛ طراح مدل رگرسیون بقا (کاکس)"],
+    "هافمن": ["دیوید هافمن", "دانشمند کامپیوتر آمریکایی؛ ابداع‌کننده کدگذاری هافمن برای فشرده‌سازی"],
+    "لمپل": ["آبراهام لمپل", "دانشمند کامپیوتر؛ از خالقان الگوریتم‌های فشرده‌سازی LZ77 و LZ78"],
+    "فلوید": ["رابرت فلوید", "دانشمند کامپیوتر آمریکایی؛ هم‌بنیان‌گذار الگوریتم کوتاه‌ترین مسیر فلوید-وارشال"],
+    "وارشال": ["استیون وارشال", "دانشمند کامپیوتر آمریکایی؛ هم‌بنیان‌گذار الگوریتم بستار متعدی و فلوید-وارشال"],
+    "پریم": ["رابرت پریم", "ریاضی‌دان و دانشمند کامپیوتر؛ طراح الگوریتم پریم برای درخت پوشای کمینه"],
+    "کروسکال": ["جوزف کروسکال", "ریاضی‌دان و آماردان آمریکایی؛ طراح الگوریتم کروسکال برای درخت پوشای کمینه"],
+    "هاردی": ["گادفری هارولد هاردی", "ریاضی‌دان انگلیسی؛ پیشگام آنالیز، نظریه اعداد و کاشف رامانوجان"],
+    "ایتو": ["کیوشی ایتو", "ریاضی‌دان ژاپنی؛ بنیان‌گذار حساب تصادفی و لم ایتو"],
+    "هاوسدورف": ["فلیکس هاوسدورف", "ریاضی‌دان آلمانی؛ بنیان‌گذار توپولوژی عمومی و فضاهای هاوسدورف"],
+    "کلاین": ["فلیکس کلاین", "ریاضی‌دان آلمانی؛ معرفی‌کننده بطری کلاین و برنامه ارلانگن"],
+    "هویگنس": ["کریستیان هویگنس", "فیزیک‌دان و ریاضی‌دان هلندی؛ پیشگام نظریه احتمال و موج‌شناسی"],
+    "کاردانو": ["جرولامو کاردانو", "ریاضی‌دان ایتالیایی؛ پیشگام حل معادله درجه سه و اعداد مختلط"],
+  };
+
+  function getCohortColor(cohort) {
+    return COHORT_COLORS[cohort] || DEFAULT_COLOR;
+  }
+
+  function getCohortClass(cohort) {
+    return COHORT_COLORS[cohort] ? "cohort-" + cohort : "cohort-default";
+  }
+
+  const FA_DIGITS = ["۰", "۱", "۲", "۳", "۴", "۵", "۶", "۷", "۸", "۹"];
+  function toFa(value) {
+    return String(value).replace(/\d/g, (d) => FA_DIGITS[Number(d)]);
+  }
+
+  function cohortYearNum(cohort) {
+    const s = String(cohort);
+    return s.length === 2 ? Number("13" + s) : Number("14" + s);
+  }
+
+  function normalizeFa(str) {
+    return String(str || "")
+      .replace(/ي/g, "ی")
+      .replace(/ك/g, "ک")
+      .replace(/ئ/g, "ی")
+      .replace(/[آأإ]/g, "ا")
+      .replace(/ة/g, "ه")
+      .replace(/[\u064b-\u065f\u0670]/g, "")
+      .replace(/\u200c/g, " ")
+      .replace(/\s+/g, " ")
+      .trim()
+      .toLowerCase();
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function getFamilyShortName(fam) {
+    return fam && fam.name ? fam.name : toFa(fam.id);
+  }
+
+  function getFamilyLabel(fam) {
+    return fam && fam.name ? `خاندان ${fam.name}` : `خانواده ${toFa(fam.id)}`;
+  }
+
+  function getNewestMember(fam) {
+    for (const c of COHORTS) {
+      const names = fam.members[c];
+      if (names && names.length > 0) return { cohort: c, name: names[0] };
+    }
+    return null;
+  }
+
+  const FAMILY_MAP = new Map();
+  const STUDENT_INDEX = [];
+
+  for (const fam of FAMILIES) {
+    FAMILY_MAP.set(fam.id, fam);
+    for (const c of COHORTS) {
+      const names = fam.members[c];
+      if (!names) continue;
+      for (const name of names) {
+        STUDENT_INDEX.push({
+          name,
+          norm: normalizeFa(name),
+          cohort: c,
+          cohortNum: cohortYearNum(c),
+          familyId: fam.id,
+        });
+      }
+    }
+  }
+  STUDENT_INDEX.sort((a, b) => b.cohortNum - a.cohortNum || a.name.localeCompare(b.name, "fa"));
+
+  function isPlacedMember(family, cohort, name) {
+    return Boolean(
+      family &&
+      family.placed &&
+      Array.isArray(family.placed[cohort]) &&
+      family.placed[cohort].includes(name)
+    );
+  }
+
+  // 0 = host family, 1+ = merged pair, -1 = placed
+  function getMemberGroup(family, cohort, name) {
+    if (isPlacedMember(family, cohort, name)) return -1;
+    if (family && family.groups && typeof family.groups[name] === "number") {
+      return family.groups[name];
+    }
+    return 0;
+  }
+
+  function computeRole(memberCohort, selectedCohort, family, isSelectedExact, memberName, selectedName) {
+    if (isSelectedExact) return { label: "شما", isAdoptive: false, kind: "self" };
+
+    const memberGroup = getMemberGroup(family, memberCohort, memberName);
+    const selectedGroup = getMemberGroup(family, selectedCohort, selectedName);
+    const isAdoptive = memberGroup === -1 || selectedGroup === -1 || memberGroup !== selectedGroup;
+    const memberIsAdoptedChild =
+      memberGroup === -1 || (selectedGroup === 0 && memberGroup > 0);
+
+    if (memberCohort === selectedCohort) {
+      return { label: isAdoptive ? "همزاد" : "هم‌ورودی", isAdoptive, kind: "peer" };
+    }
+    const activeAsc = Object.keys(family.members).sort((a, b) => cohortYearNum(a) - cohortYearNum(b));
+    const selIdx = activeAsc.indexOf(selectedCohort);
+    const memIdx = activeAsc.indexOf(memberCohort);
+    const stepDiff = memIdx - selIdx;
+
+    if (stepDiff < 0) {
+      const d = Math.abs(stepDiff);
+      const ancKind = isAdoptive ? "adoptive" : "ancestor";
+      if (isAdoptive) {
+        if (d === 1) return { label: "والد ناتنی", isAdoptive, kind: ancKind };
+        if (d === 2) return { label: "جد ناتنی", isAdoptive, kind: ancKind };
+        if (d === 3) return { label: "فرجد ناتنی", isAdoptive, kind: ancKind };
+        if (d === 4) return { label: "نیای ناتنی", isAdoptive, kind: ancKind };
+        if (d === 5) return { label: "جد اعلای ناتنی", isAdoptive, kind: ancKind };
+        if (d === 6) return { label: "سرنیای ناتنی", isAdoptive, kind: ancKind };
+        return { label: `نیای ناتنی نسل ${toFa(d)}`, isAdoptive, kind: ancKind };
+      }
+      if (d === 1) return { label: "والد", isAdoptive, kind: ancKind };
+      if (d === 2) return { label: "جد", isAdoptive, kind: ancKind };
+      if (d === 3) return { label: "فرجد", isAdoptive, kind: ancKind };
+      if (d === 4) return { label: "نیا", isAdoptive, kind: ancKind };
+      if (d === 5) return { label: "جد اعلا", isAdoptive, kind: ancKind };
+      if (d === 6) return { label: "سرنیا", isAdoptive, kind: ancKind };
+      return { label: `نیای نسل ${toFa(d)}`, isAdoptive, kind: ancKind };
+    }
+    const d = stepDiff;
+    const descKind = isAdoptive ? "adoptive" : "descendant";
+    if (isAdoptive) {
+      if (d === 1) return { label: memberIsAdoptedChild ? "فرزندخوانده" : "فرزند ناتنی", isAdoptive, kind: descKind };
+      if (d === 2) return { label: memberIsAdoptedChild ? "نوه‌خوانده" : "نوه ناتنی", isAdoptive, kind: descKind };
+      if (d === 3) return { label: "نتیجه ناتنی", isAdoptive, kind: descKind };
+      if (d === 4) return { label: "نبیره ناتنی", isAdoptive, kind: descKind };
+      if (d === 5) return { label: "ندیده ناتنی", isAdoptive, kind: descKind };
+      if (d === 6) return { label: "کلوخ‌انداز ناتنی", isAdoptive, kind: descKind };
+      return { label: `نسل ${toFa(d)} ناتنی`, isAdoptive, kind: descKind };
+    }
+    if (d === 1) return { label: "فرزند", isAdoptive, kind: descKind };
+    if (d === 2) return { label: "نوه", isAdoptive, kind: descKind };
+    if (d === 3) return { label: "نتیجه", isAdoptive, kind: descKind };
+    if (d === 4) return { label: "نبیره", isAdoptive, kind: descKind };
+    if (d === 5) return { label: "ندیده", isAdoptive, kind: descKind };
+    if (d === 6) return { label: "کلوخ‌انداز", isAdoptive, kind: descKind };
+    return { label: `نسل ${toFa(d)} پایین‌تر`, isAdoptive, kind: descKind };
+  }
+
+  const CARDS_PER_PAGE = 48;
+  const state = {
+    query: "",
+    normQuery: "",
+    view: window.innerWidth <= 680 ? "cards" : "table",
+    cardsPage: 1,
+    activeSuggestionIdx: -1,
+    currentSuggestions: [],
+    modalFamilyId: null,
+    modalCohort: null,
+    modalName: null,
+    lastFocused: null,
+    suppressSuggestionsOnFocus: false,
+  };
+
+  const el = {
+    pageTitle: document.getElementById("page-title"),
+    pageSubtitle: document.getElementById("page-subtitle"),
+    printTitle: document.getElementById("print-title"),
+    printMeta: document.getElementById("print-meta"),
+    statsRow: document.getElementById("stats-row"),
+    searchWrapper: document.querySelector(".search-wrapper"),
+    searchInput: document.getElementById("search-input"),
+    searchClear: document.getElementById("search-clear"),
+    suggestions: document.getElementById("search-suggestions"),
+    snowToggleBtn: document.getElementById("snow-toggle-btn"),
+    musicToggleBtn: document.getElementById("music-toggle-btn"),
+    snowCanvas: document.getElementById("snow-canvas"),
+    treeStarTrigger: document.getElementById("tree-star-trigger"),
+    viewTableBtn: document.getElementById("view-table-btn"),
+    viewCardsBtn: document.getElementById("view-cards-btn"),
+    tableView: document.getElementById("table-view"),
+    tableHead: document.getElementById("table-head"),
+    tableBody: document.getElementById("table-body"),
+    cardsView: document.getElementById("cards-view"),
+    cardsGrid: document.getElementById("cards-grid"),
+    cardsPagination: document.getElementById("cards-pagination"),
+    emptyState: document.getElementById("empty-state"),
+    resetFiltersBtn: document.getElementById("reset-filters-btn"),
+    modal: document.getElementById("lineage-modal"),
+    modalCloseBtn: document.getElementById("modal-close-btn"),
+    modalFamilyBadge: document.getElementById("modal-family-badge"),
+    modalGenBadge: document.getElementById("modal-gen-badge"),
+    modalTitle: document.getElementById("modal-title"),
+    modalSubtitle: document.getElementById("modal-subtitle"),
+    modalBioBar: document.getElementById("modal-bio-bar"),
+    modalBioName: document.getElementById("modal-bio-name"),
+    modalBioDesc: document.getElementById("modal-bio-desc"),
+    modalBioLink: document.getElementById("modal-bio-link"),
+    modalTimeline: document.getElementById("modal-timeline"),
+    downloadCardBtn: document.getElementById("download-card-btn"),
+    copyTextBtn: document.getElementById("copy-text-btn"),
+    copyLinkBtn: document.getElementById("copy-link-btn"),
+    sunriseModal: document.getElementById("sunrise-modal"),
+    sunriseStage: document.getElementById("sunrise-stage"),
+    sunriseCanvas: document.getElementById("sunrise-canvas"),
+    toast: document.getElementById("toast"),
+  };
+
+  let toastTimer = null;
+  function showToast(msg, opts) {
+    const isFestive = Boolean(opts && opts.festive);
+    const duration = (opts && opts.duration) || 2600;
+    el.toast.textContent = msg;
+    el.toast.classList.toggle("is-festive", isFestive);
+    el.toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.toast.hidden = true;
+      el.toast.classList.remove("is-festive");
+    }, duration);
+  }
+
+  function renderHeader() {
+    el.pageTitle.textContent = META.title;
+    el.pageSubtitle.textContent = META.subtitle;
+    el.printTitle.textContent = `${META.title} — ${META.subtitle}`;
+    el.printMeta.textContent = `${toFa(META.totalStudents)} دانشجو · ${toFa(META.totalFamilies)} خانواده · طولانی‌ترین سلسله: ${toFa(META.maxGenerations)} نسل`;
+
+    el.statsRow.innerHTML = [
+      `<span class="stat-item"><strong>${toFa(META.totalStudents)}</strong> دانشجو</span>`,
+      `<span class="stat-item"><strong>${toFa(META.totalFamilies)}</strong> خانواده</span>`,
+      `<span class="stat-item">طولانی‌ترین سلسله: <strong>${toFa(META.maxGenerations)} نسل</strong></span>`,
+    ].join("");
+  }
+
+  function renderTableHead() {
+    const ths = [`<th class="col-row">خاندان</th>`];
+    for (const c of COHORTS) {
+      const cnt = META.cohortCounts[c] || 0;
+      ths.push(
+        `<th><div class="th-inner"><span class="cohort-badge ${getCohortClass(c)}">${toFa(c)}</span><span class="th-count">(${toFa(cnt)})</span></div></th>`
+      );
+    }
+    el.tableHead.innerHTML = `<tr>${ths.join("")}</tr>`;
+  }
+
+  function getFilteredFamilies() {
+    const q = state.normQuery;
+    if (!q) return FAMILIES;
+    return FAMILIES.filter((fam) => {
+      if (normalizeFa(getFamilyLabel(fam)).includes(q)) return true;
+      for (const c of COHORTS) {
+        const names = fam.members[c];
+        if (!names) continue;
+        if (names.some((n) => normalizeFa(n).includes(q))) return true;
+      }
+      return false;
+    });
+  }
+
+  function isNameMatch(name) {
+    return state.normQuery.length > 0 && normalizeFa(name).includes(state.normQuery);
+  }
+
+  function isHouseMatch(fam) {
+    return state.normQuery.length > 0 && normalizeFa(getFamilyLabel(fam)).includes(state.normQuery);
+  }
+
+  function renderContent() {
+    const list = getFilteredFamilies();
+    const hasResults = list.length > 0;
+
+    el.emptyState.hidden = hasResults;
+    el.tableView.hidden = !hasResults || state.view !== "table";
+    el.cardsView.hidden = !hasResults || state.view !== "cards";
+
+    el.viewTableBtn.classList.toggle("is-active", state.view === "table");
+    el.viewTableBtn.setAttribute("aria-pressed", String(state.view === "table"));
+    el.viewCardsBtn.classList.toggle("is-active", state.view === "cards");
+    el.viewCardsBtn.setAttribute("aria-pressed", String(state.view === "cards"));
+
+    // Keep table rendered for print even in card view
+    renderTableRows(list);
+    if (state.view === "cards" && hasResults) {
+      renderCards(list);
+    }
+  }
+
+  function renderTableRows(list) {
+    const rowsHtml = list.map((fam) => {
+      const hClass = isHouseMatch(fam) ? " is-house-match" : "";
+      const cells = [`<td class="col-row${hClass}">${escapeHtml(getFamilyShortName(fam))}</td>`];
+      for (const c of COHORTS) {
+        const names = fam.members[c];
+        if (!names || names.length === 0) {
+          cells.push(`<td><span class="cell-empty">—</span></td>`);
+        } else {
+          const buttons = names
+            .map((n) => {
+              const mClass = isNameMatch(n) ? " is-match" : "";
+              return `<button type="button" class="member-btn${mClass}" data-family-id="${fam.id}" data-cohort="${escapeHtml(c)}" data-name="${escapeHtml(n)}">${escapeHtml(n)}</button>`;
+            })
+            .join(`<span class="member-divider" aria-hidden="true"></span>`);
+          cells.push(`<td><div class="member-stack">${buttons}</div></td>`);
+        }
+      }
+      return `<tr data-row-family="${fam.id}">${cells.join("")}</tr>`;
+    });
+    el.tableBody.innerHTML = rowsHtml.join("");
+  }
+
+  function renderCards(list) {
+    const totalPages = Math.max(1, Math.ceil(list.length / CARDS_PER_PAGE));
+    if (state.cardsPage > totalPages) state.cardsPage = totalPages;
+    if (state.cardsPage < 1) state.cardsPage = 1;
+
+    const startIdx = (state.cardsPage - 1) * CARDS_PER_PAGE;
+    const endIdx = Math.min(list.length, startIdx + CARDS_PER_PAGE);
+    const pageSlice = list.slice(startIdx, endIdx);
+
+    const cardsHtml = pageSlice.map((fam) => {
+      const genCount = Object.keys(fam.members).length;
+      const genRows = COHORTS.filter((c) => fam.members[c] && fam.members[c].length > 0)
+        .map((c) => {
+          const btns = fam.members[c]
+            .map((n) => {
+              const mClass = isNameMatch(n) ? " is-match" : "";
+              return `<button type="button" class="member-btn${mClass}" data-family-id="${fam.id}" data-cohort="${escapeHtml(c)}" data-name="${escapeHtml(n)}">${escapeHtml(n)}</button>`;
+            })
+            .join("");
+          return (
+            `<div class="card-gen-row">` +
+              `<span class="cohort-badge ${getCohortClass(c)}">${toFa(c)}</span>` +
+              `<div class="card-gen-names">${btns}</div>` +
+            `</div>`
+          );
+        })
+        .join("");
+
+      return (
+        `<article class="family-card" data-card-family="${fam.id}">` +
+          `<div class="family-card-head">` +
+            `<span class="family-badge">${escapeHtml(getFamilyLabel(fam))}</span>` +
+            `<span class="gen-badge">${toFa(genCount)} نسل</span>` +
+          `</div>` +
+          `<div class="card-members-list">${genRows}</div>` +
+        `</article>`
+      );
+    });
+    el.cardsGrid.innerHTML = cardsHtml.join("");
+
+    if (totalPages <= 1) {
+      el.cardsPagination.hidden = true;
+      el.cardsPagination.innerHTML = "";
+      return;
+    }
+
+    const pageBtns = [];
+    for (let p = 1; p <= totalPages; p += 1) {
+      pageBtns.push(
+        `<button type="button" class="page-btn${p === state.cardsPage ? " is-active" : ""}" data-page="${p}"${p === state.cardsPage ? ' aria-current="page"' : ""}>${toFa(p)}</button>`
+      );
+    }
+
+    el.cardsPagination.innerHTML =
+      `<span class="pagination-info">نمایش ${toFa(startIdx + 1)} تا ${toFa(endIdx)} از ${toFa(list.length)} خانواده</span>` +
+      `<div class="pagination-controls">` +
+        `<button type="button" class="page-btn" data-page="${state.cardsPage - 1}"${state.cardsPage <= 1 ? " disabled" : ""}>قبلی</button>` +
+        pageBtns.join("") +
+        `<button type="button" class="page-btn" data-page="${state.cardsPage + 1}"${state.cardsPage >= totalPages ? " disabled" : ""}>بعدی</button>` +
+      `</div>`;
+    el.cardsPagination.hidden = false;
+  }
+
+  function updateSuggestions() {
+    const q = state.normQuery;
+    if (!q) {
+      state.currentSuggestions = [];
+      state.activeSuggestionIdx = -1;
+      el.suggestions.hidden = true;
+      el.searchInput.setAttribute("aria-expanded", "false");
+      return;
+    }
+
+    const houseHits = [];
+    for (const fam of FAMILIES) {
+      const label = getFamilyLabel(fam);
+      const normLabel = normalizeFa(label);
+      const normShort = normalizeFa(getFamilyShortName(fam));
+      if (normShort.startsWith(q) || normLabel.includes(q)) {
+        const newest = getNewestMember(fam);
+        if (newest) {
+          houseHits.push({
+            type: "house",
+            name: newest.name,
+            cohort: newest.cohort,
+            familyId: fam.id,
+            houseLabel: label,
+            genCount: Object.keys(fam.members).length,
+          });
+        }
+      }
+    }
+
+    const prefixHits = [];
+    const subHits = [];
+    for (const s of STUDENT_INDEX) {
+      if (s.norm.startsWith(q)) {
+        prefixHits.push(s);
+      } else if (s.norm.includes(q)) {
+        subHits.push(s);
+      }
+    }
+    const hits = houseHits.slice(0, 3).concat(prefixHits, subHits).slice(0, 10);
+    state.currentSuggestions = hits;
+    state.activeSuggestionIdx = hits.length > 0 ? 0 : -1;
+
+    if (hits.length === 0) {
+      el.suggestions.innerHTML = `<div class="suggestion-empty">نامی با «${escapeHtml(state.query.trim())}» پیدا نشد</div>`;
+    } else {
+      el.suggestions.innerHTML = hits
+        .map((s, idx) => {
+          if (s.type === "house") {
+            return (
+              `<button type="button" role="option" class="suggestion-item${idx === 0 ? " is-active" : ""}" aria-selected="${idx === 0}" data-idx="${idx}">` +
+                `<span><strong>${escapeHtml(s.houseLabel)}</strong></span>` +
+                `<span class="suggestion-meta">` +
+                  `<span class="gen-badge">${toFa(s.genCount)} نسل</span>` +
+                `</span>` +
+              `</button>`
+            );
+          }
+          const fam = FAMILY_MAP.get(s.familyId);
+          return (
+            `<button type="button" role="option" class="suggestion-item${idx === 0 ? " is-active" : ""}" aria-selected="${idx === 0}" data-idx="${idx}">` +
+              `<span>${escapeHtml(s.name)}</span>` +
+              `<span class="suggestion-meta">` +
+                `<span class="cohort-badge ${getCohortClass(s.cohort)}">${toFa(s.cohort)}</span>` +
+                `<span>${escapeHtml(getFamilyLabel(fam))}</span>` +
+              `</span>` +
+            `</button>`
+          );
+        })
+        .join("");
+    }
+    el.suggestions.hidden = false;
+    el.searchInput.setAttribute("aria-expanded", "true");
+  }
+
+  function hideSuggestions() {
+    el.suggestions.hidden = true;
+    el.searchInput.setAttribute("aria-expanded", "false");
+  }
+
+  function highlightFamilyRow(familyId) {
+    const selector =
+      state.view === "table"
+        ? `[data-row-family="${familyId}"]`
+        : `[data-card-family="${familyId}"]`;
+    const node = document.querySelector(selector);
+    if (!node) return;
+    node.scrollIntoView({ behavior: "smooth", block: "center" });
+    node.classList.remove("is-highlighted");
+    void node.offsetWidth;
+    node.classList.add("is-highlighted");
+  }
+
+  const CANONICAL_SITE_URL = "https://cssasbu.github.io/MathLineage/";
+
+  function buildShareUrl(familyId, cohort, name) {
+    const fam = FAMILY_MAP.get(Number(familyId));
+    const names = (fam && fam.members[cohort]) || [];
+    const idx = names.indexOf(name);
+    const params = new URLSearchParams();
+    params.set("f", String(familyId));
+    params.set("c", String(cohort));
+    if (idx > 0) {
+      params.set("i", String(idx));
+    }
+    const isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+    const base = isHttp ? window.location.origin + window.location.pathname : CANONICAL_SITE_URL;
+    return `${base}?${params.toString()}`;
+  }
+
+  function syncUrlToModal(familyId, cohort, name) {
+    const isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+    if (!isHttp || !window.history || !window.history.replaceState) return;
+    try {
+      const nextUrl = buildShareUrl(familyId, cohort, name);
+      window.history.replaceState(null, "", nextUrl);
+    } catch {}
+  }
+
+  function clearModalUrl() {
+    const isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+    if (!isHttp || !window.history || !window.history.replaceState) return;
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("f");
+      url.searchParams.delete("c");
+      url.searchParams.delete("i");
+      const qs = url.searchParams.toString();
+      window.history.replaceState(null, "", url.pathname + (qs ? "?" + qs : "") + url.hash);
+    } catch {}
+  }
+
+  function openLineageModal(familyId, cohort, name, triggerEl) {
+    const fam = FAMILY_MAP.get(Number(familyId));
+    if (!fam) return;
+
+    if (triggerEl && el.modal.hidden) {
+      state.lastFocused = triggerEl;
+    }
+
+    state.modalFamilyId = fam.id;
+    state.modalCohort = cohort;
+    state.modalName = name;
+
+    const activeAsc = Object.keys(fam.members).sort((a, b) => cohortYearNum(a) - cohortYearNum(b));
+    const genCount = activeAsc.length;
+    const totalInFam = activeAsc.reduce((sum, c) => sum + fam.members[c].length, 0);
+
+    el.modalFamilyBadge.textContent = getFamilyLabel(fam);
+    el.modalGenBadge.textContent = `${toFa(genCount)} نسل · ${toFa(totalInFam)} نفر`;
+    el.modalTitle.textContent = name;
+    el.modalSubtitle.textContent = `ورودی ${toFa(cohort)} · خط نسلی از قدیمی‌ترین تا جدیدترین نسل`;
+
+    const bioEntry = fam.name ? HOUSE_BIOS[fam.name] : null;
+    if (bioEntry && el.modalBioBar) {
+      el.modalBioName.textContent = bioEntry[0];
+      el.modalBioDesc.textContent = bioEntry[1];
+      el.modalBioLink.href =
+        "https://fa.wikipedia.org/w/index.php?search=" + encodeURIComponent(bioEntry[0]) + "&go=Go";
+      el.modalBioBar.hidden = false;
+    } else if (el.modalBioBar) {
+      el.modalBioBar.hidden = true;
+    }
+
+    const timelineHtml = activeAsc
+      .map((c) => {
+        const isSelectedCohort = c === cohort;
+        const names = fam.members[c];
+        const color = getCohortColor(c);
+
+        const memberBtns = names
+          .map((mName) => {
+            const isExact = isSelectedCohort && mName === name;
+            const roleInfo = computeRole(c, cohort, fam, isExact, mName, name);
+            const chipClass = isExact
+              ? "role-chip"
+              : roleInfo.isAdoptive
+                ? "role-chip is-adoptive"
+                : `role-chip ${getCohortClass(c)}`;
+            return (
+              `<button type="button" class="timeline-member${isExact ? " is-current" : ""}" data-switch-cohort="${escapeHtml(c)}" data-switch-name="${escapeHtml(mName)}">` +
+                `<span>${escapeHtml(mName)}</span>` +
+                `<span class="${chipClass}">${escapeHtml(roleInfo.label)}</span>` +
+              `</button>`
+            );
+          })
+          .join("");
+
+        return (
+          `<li class="timeline-item${isSelectedCohort ? " is-selected" : ""}">` +
+            `<span class="timeline-node" style="background:${color.dot}" aria-hidden="true"></span>` +
+            `<div class="timeline-card">` +
+              `<div class="timeline-row-top">` +
+                `<span class="cohort-badge ${getCohortClass(c)}">ورودی ${toFa(c)}</span>` +
+                (names.length > 1 ? `<span class="gen-badge">${toFa(names.length)} هم‌ورودی</span>` : "") +
+              `</div>` +
+              `<div class="timeline-names">${memberBtns}</div>` +
+            `</div>` +
+          `</li>`
+        );
+      })
+      .join("");
+
+    el.modalTimeline.innerHTML = timelineHtml;
+    el.modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    el.modalCloseBtn.focus();
+    syncUrlToModal(fam.id, cohort, name);
+  }
+
+  function closeLineageModal() {
+    if (el.modal.hidden) return;
+    el.modal.hidden = true;
+    document.body.style.overflow = "";
+    clearModalUrl();
+    if (state.lastFocused && typeof state.lastFocused.focus === "function") {
+      if (state.lastFocused === el.searchInput) {
+        state.suppressSuggestionsOnFocus = true;
+      }
+      state.lastFocused.focus();
+      state.lastFocused = null;
+    }
+  }
+
+  function copyLineageText() {
+    const fam = FAMILY_MAP.get(state.modalFamilyId);
+    if (!fam) return;
+    const activeAsc = Object.keys(fam.members).sort((a, b) => cohortYearNum(a) - cohortYearNum(b));
+    const lines = [
+      `درخت خانوادگی دانشکده علوم ریاضی (دانشگاه شهید بهشتی)`,
+      `${getFamilyLabel(fam)} · ${toFa(activeAsc.length)} نسل`,
+      `────────────────────`,
+    ];
+    for (const c of activeAsc) {
+      const names = fam.members[c];
+      const parts = names.map((m) => {
+        const isExact = c === state.modalCohort && m === state.modalName;
+        const roleInfo = computeRole(c, state.modalCohort, fam, isExact, m, state.modalName);
+        return isExact ? `«${m}» (${roleInfo.label})` : `${m} (${roleInfo.label})`;
+      });
+      lines.push(`ورودی ${toFa(c)}: ${parts.join("، ")}`);
+    }
+    const text = lines.join("\n");
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(
+        () => showToast("متن درخت خانوادگی کپی شد."),
+        () => fallbackCopy(text)
+      );
+    } else {
+      fallbackCopy(text);
+    }
+  }
+
+  function copyLineageLink() {
+    if (!state.modalFamilyId) return;
+    const url = buildShareUrl(state.modalFamilyId, state.modalCohort, state.modalName);
+    const okMsg = "لینک مستقیم درخت خانوادگی کپی شد.";
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(
+        () => showToast(okMsg),
+        () => fallbackCopy(url, okMsg)
+      );
+    } else {
+      fallbackCopy(url, okMsg);
+    }
+  }
+
+  function fallbackCopy(text, successMsg) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      showToast(successMsg || "متن درخت خانوادگی کپی شد.");
+    } catch {
+      showToast("کپی خودکار انجام نشد.");
+    }
+    ta.remove();
+  }
+
+  function drawRoundRect(ctx, x, y, w, h, r) {
+    const radius = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + radius, y);
+    ctx.arcTo(x + w, y, x + w, y + h, radius);
+    ctx.arcTo(x + w, y + h, x, y + h, radius);
+    ctx.arcTo(x, y + h, x, y, radius);
+    ctx.arcTo(x, y, x + w, y, radius);
+    ctx.closePath();
+  }
+
+  function fitText(ctx, text, maxWidth) {
+    if (ctx.measureText(text).width <= maxWidth) return text;
+    let t = text;
+    while (t.length > 2 && ctx.measureText(t + "…").width > maxWidth) {
+      t = t.slice(0, -1);
+    }
+    return t + "…";
+  }
+
+  async function exportLineageCard() {
+    const fam = FAMILY_MAP.get(state.modalFamilyId);
+    if (!fam) return;
+
+    const btn = el.downloadCardBtn;
+    const originalHtml = btn.innerHTML;
+    btn.disabled = true;
+
+    try {
+      if (document.fonts && document.fonts.ready) {
+        await document.fonts.ready;
+      }
+
+      const W = 1080;
+      const H = 1350;
+      const canvas = document.createElement("canvas");
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext("2d");
+      ctx.direction = "rtl";
+      ctx.textBaseline = "middle";
+
+      const fontFam = '"IBM Plex Sans Arabic", "Vazirmatn", Tahoma, Arial, sans-serif';
+
+      ctx.fillStyle = "#EAF2F8";
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.fillStyle = "#C6D7E6";
+      const gridStep = 36;
+      for (let gx = 18; gx < W; gx += gridStep) {
+        for (let gy = 18; gy < H; gy += gridStep) {
+          ctx.beginPath();
+          ctx.arc(gx, gy, 1.7, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      function drawSnowflake(cx, cy, r, color) {
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 2;
+        ctx.lineCap = "round";
+        for (let a = 0; a < 3; a += 1) {
+          const ang = (a * Math.PI) / 3;
+          const dx = Math.cos(ang) * r;
+          const dy = Math.sin(ang) * r;
+          ctx.beginPath();
+          ctx.moveTo(cx - dx, cy - dy);
+          ctx.lineTo(cx + dx, cy + dy);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+      drawSnowflake(40, 42, 13, "rgba(28, 102, 72, 0.22)");
+      drawSnowflake(W - 40, 48, 11, "rgba(200, 50, 43, 0.2)");
+      drawSnowflake(42, H - 46, 12, "rgba(200, 50, 43, 0.2)");
+      drawSnowflake(W - 40, H - 42, 14, "rgba(28, 102, 72, 0.22)");
+
+      const cardX = 64;
+      const cardY = 64;
+      const cardW = W - 128;
+      const cardH = H - 128;
+
+      drawRoundRect(ctx, cardX + 10, cardY + 10, cardW, cardH, 16);
+      ctx.fillStyle = "#AEC4D4";
+      ctx.fill();
+
+      drawRoundRect(ctx, cardX, cardY, cardW, cardH, 16);
+      ctx.fillStyle = "#FBFDFF";
+      ctx.fill();
+
+      ctx.save();
+      drawRoundRect(ctx, cardX, cardY, cardW, cardH, 16);
+      ctx.clip();
+      const ribbonY = cardY;
+      const ribbonH = 16;
+      const patternColors = [
+        { c: "#C8322B", w: 34 },
+        { c: "#1C6648", w: 34 },
+        { c: "#F5B727", w: 16 },
+      ];
+      let rx = cardX - 40;
+      let pi = 0;
+      while (rx < cardX + cardW + 40) {
+        const seg = patternColors[pi % patternColors.length];
+        ctx.fillStyle = seg.c;
+        ctx.beginPath();
+        ctx.moveTo(rx, ribbonY + ribbonH);
+        ctx.lineTo(rx + seg.w, ribbonY + ribbonH);
+        ctx.lineTo(rx + seg.w + ribbonH, ribbonY);
+        ctx.lineTo(rx + ribbonH, ribbonY);
+        ctx.closePath();
+        ctx.fill();
+        rx += seg.w;
+        pi += 1;
+      }
+      ctx.restore();
+
+      drawRoundRect(ctx, cardX, cardY, cardW, cardH, 16);
+      ctx.strokeStyle = "#152B22";
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      ctx.save();
+      ctx.beginPath();
+      const sLeft = cardX + 18;
+      const sRight = cardX + cardW - 18;
+      const sBase = cardY + 2;
+      ctx.moveTo(sLeft, sBase);
+      ctx.quadraticCurveTo(sLeft + 34, sBase - 22, sLeft + 76, sBase - 12);
+      ctx.quadraticCurveTo(sLeft + 132, sBase - 34, sLeft + 196, sBase - 14);
+      ctx.quadraticCurveTo(sLeft + 258, sBase - 28, sLeft + 318, sBase - 12);
+      ctx.quadraticCurveTo(sLeft + 382, sBase - 36, sLeft + 448, sBase - 14);
+      ctx.quadraticCurveTo(sLeft + 512, sBase - 26, sLeft + 572, sBase - 11);
+      ctx.quadraticCurveTo(sLeft + 638, sBase - 34, sLeft + 706, sBase - 13);
+      ctx.quadraticCurveTo(sLeft + 772, sBase - 28, sLeft + 838, sBase - 12);
+      ctx.quadraticCurveTo(sRight - 36, sBase - 24, sRight, sBase);
+      ctx.closePath();
+      const snowGrad = ctx.createLinearGradient(0, sBase - 34, 0, sBase);
+      snowGrad.addColorStop(0, "#FFFFFF");
+      snowGrad.addColorStop(0.7, "#F4F9FD");
+      snowGrad.addColorStop(1, "#D8E9F6");
+      ctx.fillStyle = snowGrad;
+      ctx.fill();
+      ctx.strokeStyle = "#88ADC8";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+
+      ctx.save();
+      ctx.strokeStyle = "rgba(139, 181, 212, 0.5)";
+      ctx.lineWidth = 2;
+      ctx.lineCap = "round";
+      const fx = cardX + 2;
+      const fy = cardY + cardH - 2;
+      ctx.beginPath();
+      ctx.moveTo(fx, fy); ctx.lineTo(fx + 56, fy - 24);
+      ctx.moveTo(fx, fy); ctx.lineTo(fx + 38, fy - 46);
+      ctx.moveTo(fx, fy); ctx.lineTo(fx + 22, fy - 64);
+      ctx.moveTo(fx + 28, fy - 12); ctx.lineTo(fx + 40, fy - 22);
+      ctx.moveTo(fx + 20, fy - 24); ctx.lineTo(fx + 36, fy - 26);
+      const frx = cardX + cardW - 2;
+      ctx.moveTo(frx, fy); ctx.lineTo(frx - 56, fy - 24);
+      ctx.moveTo(frx, fy); ctx.lineTo(frx - 38, fy - 46);
+      ctx.moveTo(frx, fy); ctx.lineTo(frx - 22, fy - 64);
+      ctx.moveTo(frx - 28, fy - 12); ctx.lineTo(frx - 40, fy - 22);
+      ctx.moveTo(frx - 20, fy - 24); ctx.lineTo(frx - 36, fy - 26);
+      ctx.stroke();
+      ctx.restore();
+
+      const activeAsc = Object.keys(fam.members).sort((a, b) => cohortYearNum(a) - cohortYearNum(b));
+      const genCount = activeAsc.length;
+      const headerRight = cardX + cardW - 60;
+
+      ctx.font = `700 24px ${fontFam}`;
+      const famText = `${getFamilyLabel(fam)}  ·  ${toFa(genCount)} نسل`;
+      const famPillW = ctx.measureText(famText).width + 40;
+      drawRoundRect(ctx, headerRight - famPillW, cardY + 62, famPillW, 48, 8);
+      ctx.fillStyle = "#E2EAFC";
+      ctx.fill();
+      ctx.strokeStyle = "#ABC4FF";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = "#26428B";
+      ctx.textAlign = "center";
+      ctx.fillText(famText, headerRight - famPillW / 2, cardY + 86);
+
+      ctx.textAlign = "right";
+      ctx.fillStyle = "#152B22";
+      ctx.font = `700 44px ${fontFam}`;
+      ctx.fillText(fitText(ctx, state.modalName, cardW - 120), headerRight, cardY + 162);
+
+      ctx.fillStyle = "#365246";
+      ctx.font = `500 26px ${fontFam}`;
+      ctx.fillText(`ورودی ${toFa(state.modalCohort)}  ·  خط نسلی دانشکده علوم ریاضی`, headerRight, cardY + 218);
+
+      ctx.strokeStyle = "#AEC4D4";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(cardX + 60, cardY + 264);
+      ctx.lineTo(headerRight, cardY + 264);
+      ctx.stroke();
+
+      const tlTop = cardY + 300;
+      const tlBottom = cardY + cardH - 130;
+      const availH = tlBottom - tlTop;
+
+      const weights = activeAsc.map((c) => 1 + (fam.members[c].length - 1) * 0.56);
+      const totalWeight = weights.reduce((a, b) => a + b, 0);
+      const gap = Math.max(12, Math.min(26, Math.floor((availH * 0.14) / Math.max(1, activeAsc.length - 1))));
+      const totalGap = gap * Math.max(0, activeAsc.length - 1);
+      const unitH = Math.min(118, (availH - totalGap) / totalWeight);
+
+      const boxHeights = weights.map((w) => Math.max(76, Math.floor(unitH * w)));
+      const totalContentH = boxHeights.reduce((a, b) => a + b, 0) + totalGap;
+      let cursorY = tlTop + Math.max(0, (availH - totalContentH) / 2);
+
+      const railX = headerRight - 16;
+      const boxRight = railX - 38;
+      const boxLeft = cardX + 60;
+      const boxW = boxRight - boxLeft;
+
+      if (activeAsc.length > 1) {
+        const firstNodeY = cursorY + boxHeights[0] / 2;
+        const lastNodeY = cursorY + totalContentH - boxHeights[boxHeights.length - 1] / 2;
+        ctx.strokeStyle = "#AEC4D4";
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.moveTo(railX, firstNodeY);
+        ctx.lineTo(railX, lastNodeY);
+        ctx.stroke();
+      }
+
+      activeAsc.forEach((c, idx) => {
+        const bh = boxHeights[idx];
+        const by = cursorY;
+        const centerY = by + bh / 2;
+        const names = fam.members[c];
+        const isSelCohort = c === state.modalCohort;
+        const col = getCohortColor(c);
+
+        drawRoundRect(ctx, boxLeft, by, boxW, bh, 10);
+        ctx.fillStyle = isSelCohort ? "#FDF6E9" : "#FFFFFF";
+        ctx.fill();
+        ctx.strokeStyle = isSelCohort ? "#152B22" : "#AEC4D4";
+        ctx.lineWidth = isSelCohort ? 2.5 : 1.5;
+        ctx.stroke();
+
+        const nodeSize = isSelCohort ? 22 : 18;
+        drawRoundRect(ctx, railX - nodeSize / 2, centerY - nodeSize / 2, nodeSize, nodeSize, 5);
+        ctx.fillStyle = col.dot;
+        ctx.fill();
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = "#152B22";
+        ctx.stroke();
+
+        const pillW = 128;
+        const pillH = 40;
+        const pillX = boxRight - 22 - pillW;
+        const pillY = centerY - pillH / 2;
+        drawRoundRect(ctx, pillX, pillY, pillW, pillH, 8);
+        ctx.fillStyle = col.bg;
+        ctx.fill();
+        ctx.strokeStyle = col.border;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.fillStyle = col.fg;
+        ctx.font = `700 22px ${fontFam}`;
+        ctx.textAlign = "center";
+        ctx.fillText(`ورودی ${toFa(c)}`, pillX + pillW / 2, centerY);
+
+        const nameRight = pillX - 24;
+        const innerPadX = 24;
+        const rowStep = bh / names.length;
+
+        names.forEach((mName, mIdx) => {
+          const isExact = isSelCohort && mName === state.modalName;
+          const roleInfo = computeRole(c, state.modalCohort, fam, isExact, mName, state.modalName);
+          const role = roleInfo.label;
+          const my = by + rowStep * mIdx + rowStep / 2;
+
+          if (mIdx > 0) {
+            ctx.strokeStyle = "#D3E1EC";
+            ctx.lineWidth = 1.5;
+            ctx.beginPath();
+            ctx.moveTo(boxLeft + innerPadX, by + rowStep * mIdx);
+            ctx.lineTo(pillX - 20, by + rowStep * mIdx);
+            ctx.stroke();
+          }
+
+          ctx.font = `700 19px ${fontFam}`;
+          const roleW = Math.max(76, ctx.measureText(role).width + 30);
+          const roleH = 34;
+          const roleX = boxLeft + innerPadX;
+          drawRoundRect(ctx, roleX, my - roleH / 2, roleW, roleH, 8);
+          let roleFill = col.bg;
+          let roleStroke = col.border;
+          let roleText = col.fg;
+          if (isExact) {
+            roleFill = "#F5B727"; roleStroke = "#152B22"; roleText = "#152B22";
+          } else if (roleInfo.isAdoptive) {
+            roleFill = "#FEF3D6"; roleStroke = "#E5BE5C"; roleText = "#7C4F00";
+          }
+          ctx.fillStyle = roleFill;
+          ctx.strokeStyle = roleStroke;
+          ctx.fill();
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          ctx.fillStyle = roleText;
+          ctx.textAlign = "center";
+          ctx.fillText(role, roleX + roleW / 2, my);
+
+          const maxNameW = Math.max(120, nameRight - (roleX + roleW + 18));
+          ctx.font = isExact ? `700 28px ${fontFam}` : `600 26px ${fontFam}`;
+          ctx.fillStyle = "#152B22";
+          ctx.textAlign = "right";
+          ctx.fillText(fitText(ctx, mName, maxNameW), nameRight, my);
+        });
+
+        cursorY += bh + gap;
+      });
+
+      const footerY = cardY + cardH - 68;
+      ctx.strokeStyle = "#AEC4D4";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(cardX + 60, footerY - 34);
+      ctx.lineTo(headerRight, footerY - 34);
+      ctx.stroke();
+
+      ctx.fillStyle = "#365246";
+      ctx.font = `600 22px ${fontFam}`;
+      ctx.textAlign = "center";
+      ctx.fillText("❄ درخت خانوادگی دانشکده علوم ریاضی  ·  دانشگاه شهید بهشتی ❄", W / 2, footerY + 2);
+
+      const safeName = state.modalName.replace(/[^\u0600-\u06FFa-zA-Z0-9_-]+/g, "-").replace(/^-+|-+$/g, "") || "card";
+      const dataUrl = canvas.toDataURL("image/png");
+      const link = document.createElement("a");
+      link.download = `family-tree-${safeName}.png`;
+      link.href = dataUrl;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+
+      showToast("کارت تصویری ذخیره شد.");
+    } catch (err) {
+      console.error("Card export failed:", err);
+      showToast("ساخت تصویر با خطا مواجه شد.");
+    } finally {
+      btn.disabled = false;
+      btn.innerHTML = originalHtml;
+    }
+  }
+
+  function bindEvents() {
+    el.searchInput.addEventListener("input", () => {
+      state.query = el.searchInput.value;
+      state.normQuery = normalizeFa(state.query);
+      state.cardsPage = 1;
+      const hasVal = state.query.length > 0;
+      el.searchClear.hidden = !hasVal;
+      el.searchWrapper.classList.toggle("has-value", hasVal);
+      updateSuggestions();
+      renderContent();
+    });
+
+    el.searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        hideSuggestions();
+        el.searchInput.blur();
+        return;
+      }
+      if (el.suggestions.hidden || state.currentSuggestions.length === 0) return;
+
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        state.activeSuggestionIdx = (state.activeSuggestionIdx + 1) % state.currentSuggestions.length;
+        syncActiveSuggestion();
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        state.activeSuggestionIdx =
+          (state.activeSuggestionIdx - 1 + state.currentSuggestions.length) % state.currentSuggestions.length;
+        syncActiveSuggestion();
+      } else if (e.key === "Enter") {
+        e.preventDefault();
+        const picked = state.currentSuggestions[Math.max(0, state.activeSuggestionIdx)];
+        if (picked) {
+          selectSuggestion(picked);
+        }
+      }
+    });
+
+    el.searchInput.addEventListener("focus", () => {
+      if (state.suppressSuggestionsOnFocus) {
+        state.suppressSuggestionsOnFocus = false;
+        return;
+      }
+      if (state.normQuery && state.currentSuggestions.length > 0) {
+        el.suggestions.hidden = false;
+        el.searchInput.setAttribute("aria-expanded", "true");
+      }
+    });
+
+    el.suggestions.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-idx]");
+      if (!btn) return;
+      const picked = state.currentSuggestions[Number(btn.dataset.idx)];
+      if (picked) selectSuggestion(picked);
+    });
+
+    el.searchClear.addEventListener("click", () => {
+      state.query = "";
+      state.normQuery = "";
+      state.cardsPage = 1;
+      el.searchInput.value = "";
+      el.searchClear.hidden = true;
+      el.searchWrapper.classList.remove("has-value");
+      hideSuggestions();
+      renderContent();
+      el.searchInput.focus();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        if (el.sunriseModal && !el.sunriseModal.hidden) {
+          if (sunriseController) sunriseController.close();
+          return;
+        }
+        if (!el.modal.hidden) {
+          closeLineageModal();
+          return;
+        }
+      }
+      if (
+        e.key === "/" &&
+        el.modal.hidden &&
+        (!el.sunriseModal || el.sunriseModal.hidden) &&
+        document.activeElement !== el.searchInput &&
+        !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)
+      ) {
+        e.preventDefault();
+        el.searchInput.focus();
+      }
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!el.searchWrapper.contains(e.target)) {
+        hideSuggestions();
+      }
+    });
+
+    el.viewTableBtn.addEventListener("click", () => {
+      state.view = "table";
+      renderContent();
+    });
+    el.viewCardsBtn.addEventListener("click", () => {
+      state.view = "cards";
+      renderContent();
+    });
+
+    el.resetFiltersBtn.addEventListener("click", () => {
+      state.query = "";
+      state.normQuery = "";
+      state.cardsPage = 1;
+      el.searchInput.value = "";
+      el.searchClear.hidden = true;
+      el.searchWrapper.classList.remove("has-value");
+      hideSuggestions();
+      renderContent();
+      el.searchInput.focus();
+    });
+
+    function handleMemberClick(e) {
+      const btn = e.target.closest("[data-family-id]");
+      if (!btn) return;
+      openLineageModal(btn.dataset.familyId, btn.dataset.cohort, btn.dataset.name, btn);
+    }
+    el.tableBody.addEventListener("click", handleMemberClick);
+    el.cardsGrid.addEventListener("click", handleMemberClick);
+
+    el.cardsPagination.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-page]");
+      if (!btn || btn.disabled) return;
+      const nextPage = Number(btn.dataset.page);
+      if (!Number.isFinite(nextPage) || nextPage === state.cardsPage) return;
+      state.cardsPage = nextPage;
+      renderCards(getFilteredFamilies());
+      const controlsBar = document.getElementById("controls-bar");
+      const offset = (controlsBar ? controlsBar.offsetHeight : 0) + 12;
+      const top = el.cardsView.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    });
+
+    el.modalTimeline.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-switch-name]");
+      if (!btn) return;
+      openLineageModal(state.modalFamilyId, btn.dataset.switchCohort, btn.dataset.switchName);
+    });
+
+    el.modalCloseBtn.addEventListener("click", closeLineageModal);
+    el.modal.addEventListener("click", (e) => {
+      if (e.target === el.modal) closeLineageModal();
+    });
+    el.downloadCardBtn.addEventListener("click", exportLineageCard);
+    el.copyTextBtn.addEventListener("click", copyLineageText);
+    if (el.copyLinkBtn) {
+      el.copyLinkBtn.addEventListener("click", copyLineageLink);
+    }
+  }
+
+  function syncActiveSuggestion() {
+    const items = el.suggestions.querySelectorAll(".suggestion-item");
+    items.forEach((item, idx) => {
+      const active = idx === state.activeSuggestionIdx;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-selected", String(active));
+      if (active) item.scrollIntoView({ block: "nearest" });
+    });
+  }
+
+  function selectSuggestion(student) {
+    hideSuggestions();
+    if (state.view === "cards") {
+      const filtered = getFilteredFamilies();
+      const idx = filtered.findIndex((fam) => fam.id === student.familyId);
+      if (idx !== -1) {
+        state.cardsPage = Math.floor(idx / CARDS_PER_PAGE) + 1;
+        renderContent();
+      }
+    }
+    highlightFamilyRow(student.familyId);
+    openLineageModal(student.familyId, student.cohort, student.name, el.searchInput);
+  }
+
+  function initSnowfall() {
+    const canvas = el.snowCanvas;
+    const toggleBtn = el.snowToggleBtn;
+    if (!canvas || !canvas.getContext) return;
+    const ctx = canvas.getContext("2d");
+    let enabled = true;
+    let rafId = null;
+    let width = 0;
+    let height = 0;
+    let lastGenWidth = 0;
+    let flakes = [];
+    let lastTime = 0;
+
+    function resize() {
+      width = window.innerWidth || document.documentElement.clientWidth || 1024;
+      height = window.innerHeight || document.documentElement.clientHeight || 768;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      canvas.style.width = `${width}px`;
+      canvas.style.height = `${height}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function createFlakes() {
+      const count = width < 640 ? 44 : 72;
+      lastGenWidth = width;
+      flakes = Array.from({ length: count }, (_, i) => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: 1.8 + Math.random() * 2.9,
+        speed: 0.24 + Math.random() * 0.42,
+        swayAmp: 0.22 + Math.random() * 0.38,
+        phase: Math.random() * Math.PI * 2,
+        isStar: i % 7 === 0,
+        alpha: 0.62 + Math.random() * 0.36,
+      }));
+    }
+
+    function drawStarFlake(x, y, r, alpha) {
+      ctx.save();
+      ctx.strokeStyle = `rgba(115, 165, 204, ${alpha})`;
+      ctx.lineWidth = 1.3;
+      ctx.lineCap = "round";
+      for (let a = 0; a < 3; a += 1) {
+        const ang = (a * Math.PI) / 3;
+        const dx = Math.cos(ang) * r;
+        const dy = Math.sin(ang) * r;
+        ctx.beginPath();
+        ctx.moveTo(x - dx, y - dy);
+        ctx.lineTo(x + dx, y + dy);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function startLoop() {
+      if (enabled && rafId === null) {
+        rafId = requestAnimationFrame(tick);
+      }
+    }
+
+    function stopLoop() {
+      if (rafId !== null) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+      lastTime = 0;
+    }
+
+    function tick(now) {
+      rafId = null;
+      if (!enabled) {
+        lastTime = 0;
+        ctx.clearRect(0, 0, width, height);
+        return;
+      }
+      const dt = lastTime && typeof now === "number" ? Math.min(Math.max((now - lastTime) / 16.67, 0.25), 2.5) : 1;
+      lastTime = typeof now === "number" ? now : 0;
+      ctx.clearRect(0, 0, width, height);
+
+      for (const f of flakes) {
+        f.y += f.speed * dt;
+        f.phase += 0.01 * dt;
+        f.x += Math.sin(f.phase) * f.swayAmp * dt;
+        if (f.y > height + 12) {
+          f.y = -12;
+          f.x = Math.random() * width;
+        }
+        if (f.x > width + 12) f.x = -12;
+        if (f.x < -12) f.x = width + 12;
+
+        if (f.isStar) {
+          drawStarFlake(f.x, f.y, f.r + 2.5, f.alpha);
+        } else {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, f.alpha + 0.12)})`;
+          ctx.fill();
+          ctx.strokeStyle = `rgba(96, 148, 188, ${f.alpha * 0.88})`;
+          ctx.lineWidth = 0.95;
+          ctx.stroke();
+        }
+      }
+
+      rafId = requestAnimationFrame(tick);
+    }
+
+    function syncButton() {
+      if (!toggleBtn) return;
+      toggleBtn.classList.toggle("is-active", enabled);
+      toggleBtn.setAttribute("aria-pressed", String(enabled));
+    }
+
+    function setEnabled(next) {
+      enabled = next;
+      syncButton();
+      document.body.classList.toggle("snow-active", enabled);
+      if (enabled) {
+        if (flakes.length === 0) createFlakes();
+        startLoop();
+      } else {
+        stopLoop();
+        ctx.clearRect(0, 0, width, height);
+      }
+    }
+
+    resize();
+    createFlakes();
+    syncButton();
+    requestAnimationFrame(() => {
+      if (enabled) document.body.classList.add("snow-active");
+    });
+    startLoop();
+
+    window.addEventListener("resize", () => {
+      resize();
+      if (flakes.length === 0 || Math.abs(width - lastGenWidth) > 80) {
+        createFlakes();
+      }
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        lastTime = 0;
+      } else if (enabled) {
+        lastTime = 0;
+        startLoop();
+      }
+    });
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        setEnabled(!enabled);
+      });
+    }
+  }
+
+  function initWinterMusic() {
+    const toggleBtn = el.musicToggleBtn;
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!toggleBtn || !AudioCtx) {
+      if (toggleBtn) toggleBtn.hidden = true;
+      return null;
+    }
+
+    const PEAK_GAIN = 0.22;
+    const TEMPO_BPM = 104;
+    const BEAT_SEC = 60 / TEMPO_BPM;
+    const LOOKAHEAD_SEC = 0.25;
+    const TICK_MS = 90;
+
+    const N = {
+      C3: 48, D3: 50, E3: 52, F3: 53, G3: 55, A3: 57, B3: 59,
+      C4: 60, D4: 62, E4: 64, F4: 65, G4: 67, A4: 69, B4: 71,
+      C5: 72, D5: 74, E5: 76, F5: 77, G5: 79, A5: 81, B5: 83,
+      C6: 84, D6: 86, E6: 88, G6: 91,
+    };
+
+    // [beat, midi, durationBeats, velocity, voice]
+    const SCORE = [];
+    function add(beat, midi, dur, vel, voice) {
+      SCORE.push([beat, midi, dur, vel, voice || "melody"]);
+    }
+
+    const melodyA = [
+      [0, N.E5, 1], [1, N.E5, 1], [2, N.E5, 2],
+      [4, N.E5, 1], [5, N.E5, 1], [6, N.E5, 2],
+      [8, N.E5, 1], [9, N.G5, 1], [10, N.C5, 1.5], [11.5, N.D5, 0.5],
+      [12, N.E5, 4],
+      [16, N.F5, 1], [17, N.F5, 1], [18, N.F5, 1.5], [19.5, N.F5, 0.5],
+      [20, N.F5, 1], [21, N.E5, 1], [22, N.E5, 1], [23, N.E5, 0.5], [23.5, N.E5, 0.5],
+      [24, N.E5, 1], [25, N.D5, 1], [26, N.D5, 1], [27, N.E5, 1],
+      [28, N.D5, 2], [30, N.G5, 2],
+      [32, N.E5, 1], [33, N.E5, 1], [34, N.E5, 2],
+      [36, N.E5, 1], [37, N.E5, 1], [38, N.E5, 2],
+      [40, N.E5, 1], [41, N.G5, 1], [42, N.C5, 1.5], [43.5, N.D5, 0.5],
+      [44, N.E5, 4],
+      [48, N.F5, 1], [49, N.F5, 1], [50, N.F5, 1.5], [51.5, N.F5, 0.5],
+      [52, N.F5, 1], [53, N.E5, 1], [54, N.E5, 1], [55, N.E5, 0.5], [55.5, N.E5, 0.5],
+      [56, N.G5, 1], [57, N.G5, 1], [58, N.F5, 1], [59, N.D5, 1],
+      [60, N.C5, 4],
+    ];
+    for (const [b, m, d] of melodyA) {
+      add(b, m, d, 0.52, "melody");
+    }
+
+    const bassBarsA = [
+      [N.C4, N.G4], [N.C4, N.G4], [N.C4, N.G4], [N.C4, N.G4],
+      [N.F3, N.C4], [N.C4, N.G4], [N.G3, N.D4], [N.G3, N.D4],
+      [N.C4, N.G4], [N.C4, N.G4], [N.C4, N.G4], [N.C4, N.G4],
+      [N.F3, N.C4], [N.C4, N.G4], [N.G3, N.D4], [N.C4, N.G4],
+    ];
+    bassBarsA.forEach(([root, fifth], bar) => {
+      const b0 = bar * 4;
+      add(b0, root, 2.2, 0.2, "bass");
+      add(b0 + 2, fifth, 1.8, 0.14, "bass");
+    });
+
+    const lullabyChords = [
+      { root: N.A3, arp: [N.E4, N.A4, N.C5, N.G5, N.E5, N.C5, N.A4, N.E4] },
+      { root: N.F3, arp: [N.C4, N.F4, N.A4, N.E5, N.C5, N.A4, N.F4, N.C4] },
+      { root: N.C4, arp: [N.G4, N.B4, N.E5, N.G5, N.E5, N.B4, N.G4, N.E4] },
+      { root: N.G3, arp: [N.D4, N.G4, N.B4, N.E5, N.D5, N.B4, N.G4, N.D4] },
+      { root: N.A3, arp: [N.E4, N.A4, N.C5, N.E5, N.G5, N.E5, N.C5, N.A4] },
+      { root: N.F3, arp: [N.C4, N.F4, N.A4, N.C5, N.E5, N.C5, N.A4, N.F4] },
+      { root: N.C4, arp: [N.G4, N.C5, N.E5, N.B5, N.G5, N.E5, N.C5, N.G4] },
+      { root: N.G3, arp: [N.D4, N.G4, N.B4, N.D5, N.G5, N.D5, N.B4, N.G4] },
+    ];
+    lullabyChords.forEach((ch, idx) => {
+      const b0 = 64 + idx * 4;
+      add(b0, ch.root, 3.8, 0.21, "bass");
+      ch.arp.forEach((m, step) => {
+        const vel = step === 3 || step === 4 ? 0.36 : 0.26;
+        add(b0 + step * 0.5, m, 1.35, vel, "melody");
+      });
+    });
+
+    SCORE.sort((a, b) => a[0] - b[0]);
+    const TOTAL_BEATS = 96;
+
+    let audioCtx = null;
+    let masterGain = null;
+    let toneFilter = null;
+    let isPlaying = false;
+    let timerId = null;
+    let nextNoteIdx = 0;
+    let loopStartTime = 0;
+    let savedLoopOffsetBeats = 0;
+
+    function midiToHz(midi) {
+      return 440 * Math.pow(2, (midi - 69) / 12);
+    }
+
+    function ensureAudioGraph() {
+      if (audioCtx) return;
+      audioCtx = new AudioCtx();
+
+      masterGain = audioCtx.createGain();
+      masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+      masterGain.connect(audioCtx.destination);
+
+      toneFilter = audioCtx.createBiquadFilter();
+      toneFilter.type = "lowpass";
+      toneFilter.frequency.setValueAtTime(2600, audioCtx.currentTime);
+      toneFilter.Q.setValueAtTime(0.7, audioCtx.currentTime);
+      toneFilter.connect(masterGain);
+
+      const delayNode = audioCtx.createDelay(1.0);
+      delayNode.delayTime.setValueAtTime(0.29, audioCtx.currentTime);
+
+      const delayFilter = audioCtx.createBiquadFilter();
+      delayFilter.type = "lowpass";
+      delayFilter.frequency.setValueAtTime(1800, audioCtx.currentTime);
+
+      const feedbackGain = audioCtx.createGain();
+      feedbackGain.gain.setValueAtTime(0.24, audioCtx.currentTime);
+
+      const wetGain = audioCtx.createGain();
+      wetGain.gain.setValueAtTime(0.26, audioCtx.currentTime);
+
+      toneFilter.connect(delayNode);
+      delayNode.connect(delayFilter);
+      delayFilter.connect(feedbackGain);
+      feedbackGain.connect(delayNode);
+      delayFilter.connect(wetGain);
+      wetGain.connect(masterGain);
+    }
+
+    function playMusicBoxNote(midi, startTime, durationSec, velocity) {
+      if (!audioCtx || !toneFilter) return;
+      const freq = midiToHz(midi);
+      const decay = Math.max(1.2, durationSec * 2.1);
+      const endTime = startTime + decay + 0.08;
+
+      const env = audioCtx.createGain();
+      env.gain.setValueAtTime(0.0001, startTime);
+      env.gain.linearRampToValueAtTime(velocity, startTime + 0.014);
+      env.gain.exponentialRampToValueAtTime(0.0001, startTime + decay);
+      env.connect(toneFilter);
+
+      const osc1 = audioCtx.createOscillator();
+      osc1.type = "sine";
+      osc1.frequency.setValueAtTime(freq, startTime);
+      osc1.connect(env);
+
+      const g2 = audioCtx.createGain();
+      g2.gain.setValueAtTime(0.11, startTime);
+      const osc2 = audioCtx.createOscillator();
+      osc2.type = "triangle";
+      osc2.frequency.setValueAtTime(freq * 2, startTime);
+      osc2.connect(g2);
+      g2.connect(env);
+
+      const g3 = audioCtx.createGain();
+      g3.gain.setValueAtTime(0.03, startTime);
+      const osc3 = audioCtx.createOscillator();
+      osc3.type = "sine";
+      osc3.frequency.setValueAtTime(freq * 3, startTime);
+      osc3.connect(g3);
+      g3.connect(env);
+
+      osc1.onended = () => {
+        try {
+          osc1.disconnect();
+          osc2.disconnect();
+          osc3.disconnect();
+          g2.disconnect();
+          g3.disconnect();
+          env.disconnect();
+        } catch {}
+      };
+
+      osc1.start(startTime);
+      osc2.start(startTime);
+      osc3.start(startTime);
+      osc1.stop(endTime);
+      osc2.stop(endTime);
+      osc3.stop(endTime);
+    }
+
+    function playWarmBass(midi, startTime, durationSec, velocity) {
+      if (!audioCtx || !toneFilter) return;
+      const freq = midiToHz(midi);
+      const decay = Math.max(0.9, durationSec * 1.45);
+      const endTime = startTime + decay + 0.06;
+
+      const env = audioCtx.createGain();
+      env.gain.setValueAtTime(0.0001, startTime);
+      env.gain.linearRampToValueAtTime(velocity, startTime + 0.018);
+      env.gain.exponentialRampToValueAtTime(0.0001, startTime + decay);
+      env.connect(toneFilter);
+
+      const osc = audioCtx.createOscillator();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, startTime);
+      osc.connect(env);
+
+      osc.onended = () => {
+        try {
+          osc.disconnect();
+          env.disconnect();
+        } catch {}
+      };
+
+      osc.start(startTime);
+      osc.stop(endTime);
+    }
+
+    function schedulerTick() {
+      if (!isPlaying || !audioCtx) return;
+      const horizon = audioCtx.currentTime + LOOKAHEAD_SEC;
+      let guard = 0;
+      while (guard < 32) {
+        guard += 1;
+        const ev = SCORE[nextNoteIdx];
+        const noteTime = loopStartTime + ev[0] * BEAT_SEC;
+        if (noteTime > horizon) break;
+        if (noteTime >= audioCtx.currentTime - 0.05) {
+          const t = Math.max(audioCtx.currentTime, noteTime);
+          const durSec = ev[2] * BEAT_SEC;
+          if (ev[4] === "bass") {
+            playWarmBass(ev[1], t, durSec, ev[3]);
+          } else {
+            playMusicBoxNote(ev[1], t, durSec, ev[3]);
+          }
+        }
+        nextNoteIdx += 1;
+        if (nextNoteIdx >= SCORE.length) {
+          nextNoteIdx = 0;
+          loopStartTime += TOTAL_BEATS * BEAT_SEC;
+        }
+      }
+    }
+
+    function stopScheduler() {
+      if (timerId !== null) {
+        clearInterval(timerId);
+        timerId = null;
+      }
+    }
+
+    function syncButton() {
+      toggleBtn.classList.toggle("is-active", isPlaying);
+      toggleBtn.setAttribute("aria-pressed", String(isPlaying));
+    }
+
+    function startMusic() {
+      ensureAudioGraph();
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume().catch(() => {});
+      }
+      const now = audioCtx.currentTime;
+      isPlaying = true;
+      syncButton();
+      loopStartTime = now - savedLoopOffsetBeats * BEAT_SEC;
+      nextNoteIdx = SCORE.findIndex((ev) => ev[0] >= savedLoopOffsetBeats);
+      if (nextNoteIdx === -1) nextNoteIdx = 0;
+
+      masterGain.gain.cancelScheduledValues(now);
+      masterGain.gain.setValueAtTime(Math.max(0.0001, masterGain.gain.value), now);
+      masterGain.gain.linearRampToValueAtTime(PEAK_GAIN, now + 0.35);
+
+      stopScheduler();
+      schedulerTick();
+      timerId = setInterval(schedulerTick, TICK_MS);
+    }
+
+    function stopMusic() {
+      if (!audioCtx) {
+        isPlaying = false;
+        syncButton();
+        return;
+      }
+      const now = audioCtx.currentTime;
+      savedLoopOffsetBeats = ((now - loopStartTime) / BEAT_SEC) % TOTAL_BEATS;
+      if (savedLoopOffsetBeats < 0 || !Number.isFinite(savedLoopOffsetBeats)) {
+        savedLoopOffsetBeats = 0;
+      }
+      isPlaying = false;
+      syncButton();
+      stopScheduler();
+
+      masterGain.gain.cancelScheduledValues(now);
+      masterGain.gain.setValueAtTime(Math.max(0.0001, masterGain.gain.value), now);
+      masterGain.gain.linearRampToValueAtTime(0.0001, now + 0.22);
+    }
+
+    function playSparkleChime() {
+      if (!isPlaying || !audioCtx || audioCtx.state !== "running") return;
+      const notes = [N.C5, N.E5, N.G5, N.B5, N.D6, N.G6];
+      const baseTime = audioCtx.currentTime + 0.01;
+      notes.forEach((m, i) => {
+        playMusicBoxNote(m, baseTime + i * 0.055, 0.9, 0.3);
+      });
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      if (isPlaying) {
+        stopMusic();
+      } else {
+        startMusic();
+      }
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (!audioCtx || !isPlaying) return;
+      if (document.hidden) {
+        stopScheduler();
+        if (audioCtx.state === "running") {
+          audioCtx.suspend().catch(() => {});
+        }
+      } else {
+        audioCtx.resume().catch(() => {});
+        stopScheduler();
+        schedulerTick();
+        timerId = setInterval(schedulerTick, TICK_MS);
+      }
+    });
+
+    syncButton();
+    return { playSparkleChime };
+  }
+
+  function openFromUrlParams() {
+    let params = new URLSearchParams(window.location.search);
+    if (!params.get("f") && window.location.hash && window.location.hash.includes("f=")) {
+      params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+    }
+    const rawFid = params.get("f");
+    if (!rawFid) return;
+    const fid = Number(rawFid);
+    if (!Number.isInteger(fid) || !FAMILY_MAP.has(fid)) return;
+
+    const fam = FAMILY_MAP.get(fid);
+    const reqCohort = params.get("c");
+    let cohort = null;
+    if (reqCohort && Array.isArray(fam.members[reqCohort]) && fam.members[reqCohort].length > 0) {
+      cohort = reqCohort;
+    } else {
+      const newest = getNewestMember(fam);
+      if (!newest) return;
+      cohort = newest.cohort;
+    }
+    const names = fam.members[cohort];
+    const rawIdx = params.get("i");
+    const idx = rawIdx !== null ? Number(rawIdx) : 0;
+    const name = Number.isInteger(idx) && idx >= 0 && idx < names.length ? names[idx] : names[0];
+
+    if (state.view === "cards") {
+      const filtered = getFilteredFamilies();
+      const famIdx = filtered.findIndex((item) => item.id === fam.id);
+      if (famIdx !== -1) {
+        state.cardsPage = Math.floor(famIdx / CARDS_PER_PAGE) + 1;
+        renderContent();
+      }
+    }
+    highlightFamilyRow(fam.id);
+    openLineageModal(fam.id, cohort, name);
+  }
+
+  function initSunriseEasterEgg(musicControllerRef) {
+    const modal = el.sunriseModal;
+    const stage = el.sunriseStage;
+    const canvas = el.sunriseCanvas;
+    if (!modal || !stage || !canvas || !canvas.getContext) return null;
+
+    const ctx = canvas.getContext("2d");
+    const SPEED = 0.68;
+    const END_T = 9.8;
+
+    let W = 0;
+    let H = 0;
+    let COLS = 0;
+    let ROWS = 0;
+    let CW = 0;
+    let CH = 0;
+    let HORIZON_ROW = 0;
+    let HORIZON_Y = 0;
+    let S = 0;
+    let digitSize = 0;
+    let SUN_R = 0;
+    let unit = 0;
+    let left2X = 0;
+    let SUN_CX = 0;
+    let right2X = 0;
+    let lastX = 0;
+    let silScale = 1;
+    let stars = [];
+    let grassBlades = [];
+
+    function clamp01(v) {
+      return v < 0 ? 0 : v > 1 ? 1 : v;
+    }
+
+    function ease(t, a, b) {
+      const x = clamp01((t - a) / (b - a));
+      return x * x * (3 - 2 * x);
+    }
+
+    function lerp(a, b, u) {
+      return a + (b - a) * u;
+    }
+
+    function hash2(x, y) {
+      const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453123;
+      return s - Math.floor(s);
+    }
+
+    function layout() {
+      W = Math.max(300, Math.round(stage.clientWidth || window.innerWidth || 1024));
+      H = Math.max(260, Math.round(stage.clientHeight || window.innerHeight || 768));
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(W * dpr);
+      canvas.height = Math.floor(H * dpr);
+      canvas.style.width = `${W}px`;
+      canvas.style.height = `${H}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const cellSize = Math.max(7, Math.round(Math.min(W, H) / 64));
+      COLS = Math.ceil(W / cellSize);
+      ROWS = Math.ceil(H / cellSize);
+      CW = W / COLS;
+      CH = H / ROWS;
+      HORIZON_ROW = Math.round(ROWS * 0.63);
+      HORIZON_Y = HORIZON_ROW * CH;
+
+      S = Math.min(W * 0.86, H * 0.92);
+      digitSize = Math.round(S * 0.215);
+      SUN_R = Math.round(digitSize * 0.405);
+      unit = digitSize * 0.74;
+      left2X = W * 0.5 - unit * 1.41;
+      SUN_CX = W * 0.5 - unit * 0.39;
+      right2X = W * 0.5 + unit * 0.63;
+      lastX = W * 0.5 + unit * 1.41;
+      silScale = Math.max(0.85, Math.min(1.55, S / 520));
+
+      stars = [];
+      const skyH = Math.max(40, HORIZON_Y - 24);
+      for (let i = 0; i < 90; i += 1) {
+        stars.push({
+          x: hash2(i, 1.3) * W,
+          y: hash2(i, 4.7) * skyH,
+          r: 0.75 + hash2(i, 9.1) * 1.6,
+          phase: hash2(i, 2.9) * Math.PI * 2,
+        });
+      }
+
+      const bladeCount = Math.max(60, Math.round(W / 5.5));
+      grassBlades = [];
+      for (let i = 0; i < bladeCount; i += 1) {
+        const gx = (i / (bladeCount - 1)) * W + (hash2(i, 3.1) - 0.5) * 4;
+        grassBlades.push({
+          x: gx,
+          h: (5 + hash2(i, 6.2) * 11) * silScale,
+          lean: (hash2(i, 8.4) - 0.5) * 7 * silScale,
+        });
+      }
+    }
+
+    let rafId = null;
+    let startMs = 0;
+    let hideTimer = null;
+    let openRafId = null;
+    let isClosing = false;
+
+    function computeSunLevel(t) {
+      if (t < 2.05) {
+        return 1.0 - 1.32 * ease(t, 0.15, 2.0);
+      }
+      if (t < 2.65) {
+        return -0.32;
+      }
+      if (t < 4.35) {
+        return -0.32 + 1.32 * ease(t, 2.65, 4.35);
+      }
+      return 1.0;
+    }
+
+    function drawBackgroundMatrix(t, morningAmt, eveningAmt, nightAmt, sunY) {
+      ctx.clearRect(0, 0, W, H);
+
+      const scaleRatio = Math.max(0.7, S / 480);
+      const glowScale = scaleRatio * scaleRatio;
+      const bloomProgress = t >= 2.6 ? ease(t, 2.65, 4.35) : 0;
+      const maxDist = Math.hypot(Math.max(SUN_CX, W - SUN_CX), Math.max(HORIZON_Y, H - HORIZON_Y));
+      const bloomRadius = bloomProgress * maxDist * 1.1;
+      const bloomFeather = 62 * scaleRatio;
+      const waveAmpBase = 1.3 * scaleRatio;
+
+      for (let row = 0; row < ROWS; row += 1) {
+        const py = row * CH;
+        const cy = py + CH * 0.5;
+        const isWater = row >= HORIZON_ROW;
+        const vSky = isWater ? 1 - (row - HORIZON_ROW) / Math.max(1, ROWS - HORIZON_ROW) : row / Math.max(1, HORIZON_ROW);
+        const waveShift = isWater ? Math.sin(row * 1.15 - t * 2.8) * (waveAmpBase + (row - HORIZON_ROW) * 0.14 * scaleRatio) : 0;
+        const brickOffset = row % 2 === 0 ? 0 : CW * 0.5;
+
+        for (let col = 0; col < COLS; col += 1) {
+          const px = col * CW;
+          const cx = px + CW * 0.5;
+
+          const u = clamp01(vSky);
+          let mr, mg, mb;
+          if (u < 0.42) {
+            const k = u / 0.42;
+            mr = lerp(124, 188, k);
+            mg = lerp(168, 182, k);
+            mb = lerp(224, 222, k);
+          } else if (u < 0.78) {
+            const k = (u - 0.42) / 0.36;
+            mr = lerp(188, 244, k);
+            mg = lerp(182, 178, k);
+            mb = lerp(222, 166, k);
+          } else {
+            const k = (u - 0.78) / 0.22;
+            mr = lerp(244, 254, k);
+            mg = lerp(178, 226, k);
+            mb = lerp(166, 164, k);
+          }
+
+          const cloudWave =
+            Math.sin(((cx + waveShift) * 0.022) / scaleRatio + t * 0.28 + vSky * 3.1) * 0.5 +
+            Math.cos(((cx - waveShift) * 0.041) / scaleRatio - t * 0.18 + vSky * 5.2) * 0.5;
+          const cloudBand = clamp01(cloudWave * 0.7 + 0.18) * (1 - Math.abs(vSky - 0.56) * 1.75);
+          if (cloudBand > 0.08) {
+            const ck = cloudBand * 0.48;
+            mr = lerp(mr, 255, ck);
+            mg = lerp(mg, 220, ck);
+            mb = lerp(mb, 212, ck);
+          }
+
+          const dxSun = Math.abs(cx + waveShift - SUN_CX);
+          const dySun = Math.abs(cy - sunY);
+          const sunGlow = Math.exp(-(dxSun * dxSun + dySun * dySun * 1.45) / ((isWater ? 15500 : 13000) * glowScale));
+          mr = lerp(mr, 255, sunGlow * 0.62);
+          mg = lerp(mg, 232, sunGlow * 0.5);
+          mb = lerp(mb, 162, sunGlow * 0.28);
+
+          if (isWater) {
+            const depth = (row - HORIZON_ROW) / Math.max(1, ROWS - HORIZON_ROW);
+            const ripple = Math.sin(row * 1.8 + Math.sin((cx * 0.055) / scaleRatio + t * 2.1) * 1.6);
+            const pillar = Math.exp(-(dxSun * dxSun) / ((950 + depth * 6200) * glowScale));
+            const shimmer = clamp01(pillar * (0.45 + 0.55 * Math.max(0, ripple)));
+            mr = lerp(mr * (0.94 - depth * 0.18), 255, shimmer * 0.75);
+            mg = lerp(mg * (0.9 - depth * 0.18), 232, shimmer * 0.65);
+            mb = lerp(mb * (0.96 - depth * 0.12), 185, shimmer * 0.42);
+            if (ripple < -0.55) {
+              mr *= 0.86; mg *= 0.86; mb *= 0.9;
+            }
+          }
+
+          const distFromSun = Math.hypot(cx - SUN_CX, cy - HORIZON_Y);
+          const radialEdge = bloomRadius > 0 ? clamp01((bloomRadius - distFromSun) / bloomFeather) : 0;
+          const cellBloom = morningAmt > 0.01 ? radialEdge * Math.min(1, morningAmt * 1.15) : 0;
+
+          if (cellBloom > 0.86) {
+            ctx.fillStyle = `rgba(${mr | 0},${mg | 0},${mb | 0},0.84)`;
+            const tx = px - (brickOffset > 0 && col === 0 ? CW * 0.5 : 0);
+            ctx.fillRect(px, py, CW + 0.3, CH + 0.3);
+            ctx.fillStyle = "rgba(42, 34, 62, 0.12)";
+            ctx.fillRect(px, py + CH - 1, CW + 0.3, 1);
+            ctx.fillRect(tx + CW - 0.85, py, 0.85, CH);
+            continue;
+          }
+
+          ctx.fillStyle = "rgba(7, 8, 13, 0.82)";
+          ctx.fillRect(px, py, CW + 0.3, CH + 0.3);
+
+          const ev = eveningAmt * (0.52 + 0.48 * Math.sin(row * 0.42 + col * 0.08 + t * 0.9));
+          let er = 236 * u + 44 * (1 - u);
+          let eg = 104 * (u * 0.85) + 34 * (1 - u) + sunGlow * 86;
+          let eb = 102 * (u * 0.55) + 64 * (1 - u) + sunGlow * 32;
+          if (isWater) {
+            const depth = (row - HORIZON_ROW) / Math.max(1, ROWS - HORIZON_ROW);
+            const wRipple = Math.sin(row * 1.7 + Math.sin((cx * 0.05) / scaleRatio + t * 2.0) * 1.4);
+            const pillar = Math.exp(-(dxSun * dxSun) / ((1250 + depth * 5600) * glowScale));
+            const nr = 105 + pillar * 130;
+            const ng = 122 + pillar * 90;
+            const nb = 162 + pillar * 40;
+            er = lerp(nr, er, eveningAmt);
+            eg = lerp(ng, eg, eveningAmt);
+            eb = lerp(nb, eb, eveningAmt);
+            const density = clamp01(0.18 + (1 - depth) * 0.38 + (wRipple > 0.2 ? 0.28 : 0) + pillar * 0.42);
+            const barW = Math.max(1.5, (CW - 1.0) * density);
+            const barH = Math.max(2, CH * 0.26);
+            const alpha = clamp01(0.22 + eveningAmt * 0.55 + nightAmt * 0.36 + pillar * 0.32);
+            ctx.fillStyle = `rgba(${er | 0},${eg | 0},${eb | 0},${alpha.toFixed(2)})`;
+            ctx.fillRect(px + (CW - barW) * 0.5, py + CH * 0.37, barW, barH);
+            continue;
+          }
+
+          if (cellBloom > 0.08) {
+            const ditherSize = clamp01(cellBloom) * (CW - 0.8);
+            const ditherH = clamp01(cellBloom) * (CH - 1.0);
+            ctx.fillStyle = `rgba(${mr | 0},${mg | 0},${mb | 0},0.86)`;
+            ctx.fillRect(px + (CW - ditherSize) * 0.5, py + (CH - ditherH) * 0.5, ditherSize, ditherH);
+          } else if (ev > 0.06) {
+            const scanBand = (Math.sin(row * 0.75 + t * 0.5) * 0.35 + 0.65) * clamp01(ev + sunGlow * 0.55);
+            const density = clamp01(scanBand * (0.28 + u * 0.72));
+            if (density > 0.14) {
+              const barW = (CW - 1.0) * density;
+              const barH = density > 0.62 ? Math.max(2.6, CH * 0.3) : Math.max(1.8, CH * 0.21);
+              const alpha = clamp01(density * 0.88);
+              ctx.fillStyle = `rgba(${er | 0},${eg | 0},${eb | 0},${alpha.toFixed(2)})`;
+              ctx.fillRect(px + (CW - barW) * 0.5, py + (CH - barH) * 0.5, barW, barH);
+            }
+          }
+        }
+      }
+    }
+
+    function drawStars(t, nightAmt) {
+      if (nightAmt <= 0.06) return;
+      for (const s of stars) {
+        const tw = 0.45 + 0.55 * Math.sin(t * 2.4 + s.phase);
+        const alpha = nightAmt * tw * 0.92;
+        ctx.fillStyle = `rgba(241, 245, 255, ${alpha.toFixed(2)})`;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function drawSun(sunY, morningAmt) {
+      if (sunY - SUN_R > HORIZON_Y + 6) return;
+      ctx.save();
+      ctx.globalAlpha = 0.96;
+      ctx.beginPath();
+      ctx.rect(0, 0, W, HORIZON_Y + 1);
+      ctx.clip();
+
+      const glowR = SUN_R * (morningAmt > 0.4 ? 2.6 : 1.95);
+      const glow = ctx.createRadialGradient(SUN_CX, sunY, SUN_R * 0.4, SUN_CX, sunY, glowR);
+      if (morningAmt > 0.45) {
+        glow.addColorStop(0, "rgba(255, 248, 224, 0.92)");
+        glow.addColorStop(0.45, "rgba(254, 214, 140, 0.45)");
+        glow.addColorStop(1, "rgba(254, 214, 140, 0)");
+      } else {
+        glow.addColorStop(0, "rgba(255, 198, 134, 0.8)");
+        glow.addColorStop(0.5, "rgba(240, 120, 102, 0.28)");
+        glow.addColorStop(1, "rgba(240, 120, 102, 0)");
+      }
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(SUN_CX, sunY, glowR, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(SUN_CX, sunY, SUN_R, 0, Math.PI * 2);
+      ctx.clip();
+
+      const sunGrad = ctx.createLinearGradient(0, sunY - SUN_R, 0, sunY + SUN_R);
+      if (morningAmt > 0.35) {
+        sunGrad.addColorStop(0, "#fffdf2");
+        sunGrad.addColorStop(0.58, "#ffefc1");
+        sunGrad.addColorStop(1, "#ffca78");
+      } else {
+        sunGrad.addColorStop(0, "#ffe4b5");
+        sunGrad.addColorStop(0.6, "#ffad70");
+        sunGrad.addColorStop(1, "#ee6c63");
+      }
+      ctx.fillStyle = sunGrad;
+      ctx.fillRect(SUN_CX - SUN_R, sunY - SUN_R, SUN_R * 2, SUN_R * 2);
+
+      const stripeStep = Math.max(4, Math.round(5 * silScale));
+      ctx.fillStyle = morningAmt > 0.5 ? "rgba(235, 178, 102, 0.24)" : "rgba(42, 22, 34, 0.36)";
+      for (let sy = sunY - SUN_R; sy < sunY + SUN_R; sy += stripeStep) {
+        const stripeH = (morningAmt > 0.5 ? 1.1 : 1.7) * silScale;
+        ctx.fillRect(SUN_CX - SUN_R, sy, SUN_R * 2, stripeH);
+      }
+
+      ctx.restore();
+    }
+
+    function drawYearDigits(t, morningAmt) {
+      const baselineY = HORIZON_Y - Math.round(digitSize * 0.1);
+      const fontSpec = `700 ${digitSize}px "Times New Roman", "Liberation Serif", serif`;
+      ctx.save();
+      ctx.font = fontSpec;
+      ctx.textBaseline = "alphabetic";
+      ctx.textAlign = "center";
+
+      const strokeW = Math.max(3, Math.round(digitSize * 0.036));
+      const hatchHalfW = digitSize * 0.38;
+      const hatchTop = baselineY - digitSize * 0.78;
+      const hatchStep = Math.max(3.5, digitSize * 0.036);
+      const hatchH = Math.max(1.2, digitSize * 0.012);
+
+      function paintGlyph(ch, x, alpha) {
+        if (alpha <= 0.01) return;
+        ctx.save();
+        ctx.globalAlpha = alpha * 0.96;
+        if (morningAmt < 0.52) {
+          ctx.lineWidth = strokeW;
+          ctx.strokeStyle = "#080b14";
+          ctx.strokeText(ch, x, baselineY);
+          ctx.fillStyle = "#d8dee9";
+          ctx.fillText(ch, x, baselineY);
+          ctx.fillStyle = "rgba(8, 11, 20, 0.34)";
+          for (let hy = hatchTop; hy < baselineY + 4; hy += hatchStep) {
+            ctx.fillRect(x - hatchHalfW, hy, hatchHalfW * 2, hatchH);
+          }
+        } else {
+          const blend = ease(morningAmt, 0.52, 0.9);
+          const r = Math.round(lerp(216, 38, blend));
+          const g = Math.round(lerp(222, 52, blend));
+          const b = Math.round(lerp(233, 86, blend));
+          ctx.fillStyle = `rgb(${r},${g},${b})`;
+          ctx.fillText(ch, x, baselineY);
+        }
+        ctx.restore();
+      }
+
+      paintGlyph("2", left2X, 1);
+      paintGlyph("2", right2X, 1);
+
+      if (t < 1.65) {
+        paintGlyph("6", lastX, 1);
+      } else if (t < 2.2) {
+        const u = ease(t, 1.65, 2.2);
+        paintGlyph("6", lastX, 1 - u);
+        paintGlyph("7", lastX, u);
+      } else {
+        paintGlyph("7", lastX, 1);
+      }
+
+      if (morningAmt > 0.35) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(0, HORIZON_Y, W, digitSize * 0.78);
+        ctx.clip();
+        ctx.translate(0, HORIZON_Y * 2 - Math.round(digitSize * 0.19));
+        ctx.scale(1, -0.58);
+        ctx.globalAlpha = (morningAmt - 0.35) * 0.24;
+        ctx.fillStyle = "#314266";
+        ctx.fillText("2", left2X, baselineY);
+        ctx.fillText("2", right2X, baselineY);
+        ctx.fillText(t < 1.9 ? "6" : "7", lastX, baselineY);
+        ctx.restore();
+      }
+
+      ctx.restore();
+    }
+
+    function drawMessages(t) {
+      const enText = "Happy New Year";
+      const enSize = Math.round(S * 0.088);
+      ctx.save();
+      ctx.font = `700 ${enSize}px Georgia, "Times New Roman", serif`;
+      ctx.textBaseline = "middle";
+      ctx.textAlign = "left";
+      const totalEnW = ctx.measureText(enText).width;
+      let cursorX = (W - totalEnW) * 0.5;
+      const enY = Math.max(enSize * 1.4, HORIZON_Y - digitSize * 1.48);
+
+      for (let i = 0; i < enText.length; i += 1) {
+        const ch = enText[i];
+        const on = ease(t, 3.35 + i * 0.042, 3.85 + i * 0.042);
+        const cw = ctx.measureText(ch).width;
+        if (on > 0.02) {
+          ctx.globalAlpha = on * 0.96;
+          ctx.fillStyle = "rgba(255,255,255,0.48)";
+          ctx.fillText(ch, cursorX, enY + 1);
+          ctx.fillStyle = "#1c2744";
+          ctx.fillText(ch, cursorX, enY);
+        }
+        cursorX += cw;
+      }
+
+      ctx.restore();
+    }
+
+    function drawBirds(t, morningAmt) {
+      if (morningAmt < 0.55 || t < 4.4 || t > 8.6) return;
+      const p = (t - 4.4) / 4.2;
+      const baseBirdY = HORIZON_Y - digitSize * 0.92;
+      ctx.save();
+      ctx.strokeStyle = `rgba(28, 39, 68, ${clamp01(morningAmt * 0.78 * (1 - Math.abs(p * 2 - 1) * 0.35)).toFixed(2)})`;
+      ctx.lineWidth = Math.max(1.5, 1.8 * silScale);
+      ctx.lineCap = "round";
+      const flock = [
+        { ox: -30, oy: 0, spd: 1.0, span: 7 },
+        { ox: -56, oy: -14, spd: 1.0, span: 6 },
+        { ox: -78, oy: 8, spd: 0.96, span: 5.5 },
+        { ox: -108, oy: -22, spd: 1.04, span: 6 },
+        { ox: -134, oy: -4, spd: 0.98, span: 5 },
+      ];
+      const travel = W + 240 * silScale;
+      for (let i = 0; i < flock.length; i += 1) {
+        const b = flock[i];
+        const span = b.span * silScale;
+        const bx = b.ox * silScale + p * travel * b.spd;
+        const by = baseBirdY + b.oy * silScale + Math.sin(t * 1.8 + i) * (5 * silScale);
+        const flap = Math.sin(t * 8.5 + i * 1.3) * (4.2 * silScale);
+        ctx.beginPath();
+        ctx.moveTo(bx - span, by - flap);
+        ctx.quadraticCurveTo(bx - span * 0.45, by - 4 * silScale - flap * 0.5, bx, by);
+        ctx.quadraticCurveTo(bx + span * 0.45, by - 4 * silScale - flap * 0.5, bx + span, by - flap);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function drawForegroundSilhouettes(t) {
+      const leanAmt = ease(t, 5.5, 6.4);
+      const ridgeY = H - Math.max(26, H * 0.045);
+
+      ctx.save();
+      ctx.fillStyle = "rgba(8, 10, 18, 0.92)";
+      ctx.beginPath();
+      ctx.moveTo(0, H);
+      ctx.lineTo(0, ridgeY + 5);
+      ctx.quadraticCurveTo(W * 0.22, ridgeY - 8 * silScale, W * 0.42, ridgeY - 2 * silScale);
+      ctx.quadraticCurveTo(W * 0.72, ridgeY + 5 * silScale, W, ridgeY - 5 * silScale);
+      ctx.lineTo(W, H);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.strokeStyle = "rgba(8, 10, 18, 0.92)";
+      ctx.lineWidth = Math.max(1.2, 1.4 * silScale);
+      for (const b of grassBlades) {
+        ctx.beginPath();
+        ctx.moveTo(b.x, ridgeY + 4);
+        ctx.lineTo(b.x + b.lean, ridgeY + 4 - b.h);
+        ctx.stroke();
+      }
+
+      const lx = W * 0.5 - 21 * silScale;
+      const ly = ridgeY - 2 * silScale;
+      ctx.fillStyle = "rgba(8, 10, 18, 0.92)";
+      ctx.beginPath();
+      ctx.moveTo(lx - 26 * silScale, ly + 8 * silScale);
+      ctx.quadraticCurveTo(lx - 24 * silScale, ly - 32 * silScale, lx - 11 * silScale, ly - 38 * silScale);
+      ctx.lineTo(lx + 11 * silScale, ly - 38 * silScale);
+      ctx.quadraticCurveTo(lx + 22 * silScale, ly - 32 * silScale, lx + 24 * silScale, ly + 8 * silScale);
+      ctx.closePath();
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(lx, ly - 52 * silScale, 13.5 * silScale, 16 * silScale, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      const rx = lx + 42 * silScale;
+      const ry = ridgeY - 1 * silScale;
+      ctx.save();
+      ctx.translate(rx, ry);
+      ctx.rotate(-leanAmt * 0.16);
+      ctx.beginPath();
+      ctx.moveTo(-22 * silScale, 8 * silScale);
+      ctx.quadraticCurveTo(-20 * silScale, -28 * silScale, -9 * silScale, -34 * silScale);
+      ctx.lineTo(10 * silScale, -34 * silScale);
+      ctx.quadraticCurveTo(22 * silScale, -28 * silScale, 24 * silScale, 8 * silScale);
+      ctx.closePath();
+      ctx.fill();
+      ctx.translate(-leanAmt * 6 * silScale, 0);
+      ctx.rotate(-leanAmt * 0.14);
+      ctx.beginPath();
+      ctx.ellipse(0, -48 * silScale, 12.5 * silScale, 14.5 * silScale, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+
+      ctx.restore();
+    }
+
+    function renderFrame(now) {
+      rafId = null;
+      if (modal.hidden) return;
+      if (!startMs) startMs = now;
+      const rawT = ((now - startMs) / 1000) * SPEED;
+      const t = Math.min(rawT, END_T);
+
+      const sunLevel = computeSunLevel(t);
+      const sunY = HORIZON_Y - sunLevel * (SUN_R * 1.24);
+      const evClamped = clamp01(1 - ease(t, 0.25, 2.25));
+      const morningAmt = ease(t, 2.6, 4.35);
+      const nightAmt = clamp01(1 - evClamped - morningAmt);
+
+      drawBackgroundMatrix(t, morningAmt, evClamped, nightAmt, sunY);
+      drawStars(t, nightAmt);
+      drawSun(sunY, morningAmt);
+      drawYearDigits(t, morningAmt);
+      drawBirds(t, morningAmt);
+      drawMessages(t);
+      drawForegroundSilhouettes(t);
+
+      if (rawT >= END_T) {
+        close();
+        return;
+      }
+
+      rafId = requestAnimationFrame(renderFrame);
+    }
+
+    function open() {
+      clearTimeout(hideTimer);
+      if (openRafId !== null) {
+        cancelAnimationFrame(openRafId);
+        openRafId = null;
+      }
+      isClosing = false;
+      startMs = 0;
+      modal.hidden = false;
+      modal.classList.remove("is-leaving", "is-open");
+      layout();
+      void modal.offsetHeight;
+      openRafId = requestAnimationFrame(() => {
+        openRafId = null;
+        if (!modal.hidden && !isClosing) {
+          modal.classList.add("is-open");
+        }
+      });
+      if (musicControllerRef && typeof musicControllerRef.playSparkleChime === "function") {
+        musicControllerRef.playSparkleChime();
+      }
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(renderFrame);
+    }
+
+    function close() {
+      if (modal.hidden || isClosing) return;
+      if (openRafId !== null) {
+        cancelAnimationFrame(openRafId);
+        openRafId = null;
+      }
+      if (rafId !== null) {
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+      clearTimeout(hideTimer);
+      isClosing = true;
+      modal.classList.remove("is-open");
+      modal.classList.add("is-leaving");
+      hideTimer = setTimeout(() => {
+        modal.hidden = true;
+        modal.classList.remove("is-leaving");
+        isClosing = false;
+        if (el.treeStarTrigger && typeof el.treeStarTrigger.focus === "function") {
+          el.treeStarTrigger.focus();
+        }
+      }, 620);
+    }
+
+    modal.addEventListener("click", () => close());
+    window.addEventListener("resize", () => {
+      if (!modal.hidden) layout();
+    });
+
+    return { open, close };
+  }
+
+  renderHeader();
+  renderTableHead();
+  renderContent();
+  bindEvents();
+  openFromUrlParams();
+  initSnowfall();
+  const musicController = initWinterMusic();
+  const sunriseController = initSunriseEasterEgg(musicController);
+
+  if (el.treeStarTrigger && sunriseController) {
+    function fireStarEasterEgg() {
+      el.treeStarTrigger.classList.remove("is-sparkling");
+      void el.treeStarTrigger.getBoundingClientRect();
+      el.treeStarTrigger.classList.add("is-sparkling");
+      sunriseController.open();
+    }
+
+    el.treeStarTrigger.addEventListener("click", fireStarEasterEgg);
+    el.treeStarTrigger.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        fireStarEasterEgg();
+      }
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
