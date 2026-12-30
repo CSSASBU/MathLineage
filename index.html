@@ -162,6 +162,7 @@
           </div>
         </div>
       </div>
+    </div>
 
     <main class="container main-content">
       <div class="print-header">
@@ -289,26 +290,9 @@
     </div>
   </div>
 
-  <div id="hny-overlay" class="hny-overlay no-print" role="status" aria-live="polite" hidden>
-    <div class="hny-card">
-      <div class="hny-decor-row" aria-hidden="true">
-        <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
-          <path d="M11 24 L11 10 C11 4.8 19 4.8 19 10" stroke="#152b22" stroke-width="5.6" stroke-linecap="round"/>
-          <path d="M11 24 L11 10 C11 4.8 19 4.8 19 10" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
-          <path d="M9.4 19.5 L12.6 16.8 M9.4 14 L12.6 11.4 M12.8 6.8 L16.6 8.2" stroke="#c8322b" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-        <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
-          <polygon points="14,2 17.2,9.8 25.6,10.5 19.2,16.1 21.1,24.4 14,19.9 6.9,24.4 8.8,16.1 2.4,10.5 10.8,9.8" fill="#f5b727" stroke="#152b22" stroke-width="1.6" stroke-linejoin="round"/>
-        </svg>
-        <svg viewBox="0 0 28 28" width="26" height="26" fill="none" style="transform: scaleX(-1);">
-          <path d="M11 24 L11 10 C11 4.8 19 4.8 19 10" stroke="#152b22" stroke-width="5.6" stroke-linecap="round"/>
-          <path d="M11 24 L11 10 C11 4.8 19 4.8 19 10" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
-          <path d="M9.4 19.5 L12.6 16.8 M9.4 14 L12.6 11.4 M12.8 6.8 L16.6 8.2" stroke="#c8322b" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <div class="hny-eyebrow">HAPPY NEW YEAR 2027</div>
-      <div class="hny-title">سال نو شادباش!</div>
-      <div class="hny-sub">با آرزوی سالی پُر از کامیابی</div>
+  <div id="sunrise-modal" class="sunrise-curtain no-print" role="dialog" aria-modal="true" aria-label="Happy New Year 2027" hidden>
+    <div id="sunrise-stage" class="sunrise-stage">
+      <canvas id="sunrise-canvas" class="sunrise-canvas"></canvas>
     </div>
   </div>
 
