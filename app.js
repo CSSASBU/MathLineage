@@ -767,7 +767,7 @@
     if (!fam) return;
     const activeAsc = Object.keys(fam.members).sort((a, b) => cohortYearNum(a) - cohortYearNum(b));
     const lines = [
-      `شجره‌نامه دانشکده علوم ریاضی (دانشگاه شهید بهشتی)`,
+      `درخت خانوادگی دانشکده علوم ریاضی (دانشگاه شهید بهشتی)`,
       `${getFamilyLabel(fam)} · ${toFa(activeAsc.length)} نسل`,
       `────────────────────`,
     ];
@@ -784,7 +784,7 @@
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(
-        () => showToast("متن شجره‌نامه کپی شد."),
+        () => showToast("متن درخت خانوادگی کپی شد."),
         () => fallbackCopy(text)
       );
     } else {
@@ -795,7 +795,7 @@
   function copyLineageLink() {
     if (!state.modalFamilyId) return;
     const url = buildShareUrl(state.modalFamilyId, state.modalCohort, state.modalName);
-    const okMsg = "لینک مستقیم شجره‌نامه کپی شد.";
+    const okMsg = "لینک مستقیم درخت خانوادگی کپی شد.";
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(
         () => showToast(okMsg),
@@ -815,7 +815,7 @@
     ta.select();
     try {
       document.execCommand("copy");
-      showToast(successMsg || "متن شجره‌نامه کپی شد.");
+      showToast(successMsg || "متن درخت خانوادگی کپی شد.");
     } catch {
       showToast("کپی خودکار انجام نشد.");
     }
@@ -1157,12 +1157,12 @@
       ctx.fillStyle = "#365246";
       ctx.font = `600 22px ${fontFam}`;
       ctx.textAlign = "center";
-      ctx.fillText("❄ شجره‌نامه دانشکده علوم ریاضی  ·  دانشگاه شهید بهشتی ❄", W / 2, footerY + 2);
+      ctx.fillText("❄ درخت خانوادگی دانشکده علوم ریاضی  ·  دانشگاه شهید بهشتی ❄", W / 2, footerY + 2);
 
       const safeName = state.modalName.replace(/[^\u0600-\u06FFa-zA-Z0-9_-]+/g, "-").replace(/^-+|-+$/g, "") || "card";
       const dataUrl = canvas.toDataURL("image/png");
       const link = document.createElement("a");
-      link.download = `shajareh-${safeName}.png`;
+      link.download = `family-tree-${safeName}.png`;
       link.href = dataUrl;
       document.body.appendChild(link);
       link.click();

@@ -3,7 +3,7 @@
 // No student IDs, suffixes, or personal metadata are included.
 window.MATH_LINEAGE_DATA = {
   "meta": {
-    "title": "شجره‌نامه دانشکده علوم ریاضی",
+    "title": "درخت خانوادگی دانشکده علوم ریاضی",
     "subtitle": "دانشگاه شهید بهشتی · دوره کارشناسی",
     "cohorts": [
       "405",
